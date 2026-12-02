@@ -125,7 +125,7 @@ The Model Context Protocol (MCP) standardizes how hosts, clients, and servers ex
 | [Agent Scan (formerly mcp-scan)](https://github.com/snyk/agent-scan) | Security scanner | Tooling for inspecting MCP server exposures before adoption. |
 | [Cisco MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) | Security scanner | Multi-engine scanner for MCP servers and tools. |
 | [HOL Guard](https://github.com/hashgraph-online/hol-guard) | Open-source agent security tool | HOL-maintained Apache-2.0 software for scanning supported agent components and applying allow, block, or approval policies to covered MCP tool calls. Coverage depends on supported integration hooks, not all MCP activity. |
-| [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) | Security scanner | Apache-2.0 scanner for MCP source code, npm and PyPI packages, and live servers; traces tool inputs to command, file, and network sinks and reports what it could not check. |
+| [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) | Security scanner | Apache-2.0 scanner for MCP servers: traces tool inputs to command, file, and network sinks in source code and npm/PyPI packages, checks authentication on live servers, and reports what it could not check. |
 
 Before connecting a server, establish source provenance, transport, identities, requested scopes, filesystem and network access, whether it can read/write/execute, logging behavior, dependency posture, and approval steps for consequential actions. See the [MCP Security Guide](docs/MCP_SECURITY.md).
 
