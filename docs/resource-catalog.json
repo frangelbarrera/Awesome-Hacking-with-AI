@@ -4,7 +4,7 @@
     "docs/RESOURCE_CATALOG.md",
     "docs/RESOURCE_CATALOG_SUPPLEMENT.md"
   ],
-  "entry_count": 155,
+  "entry_count": 157,
   "entries": [
     {
       "name": "OWASP GenAI LLM Top 10",
@@ -1265,6 +1265,17 @@
       "terms_and_status": "License and current status not verified at review date",
       "effects": "Read / local analysis, configuration-dependent",
       "adoption_boundary": "Analyze review copies first; validate findings and control any uploaded configuration or source data."
+    },
+    {
+      "name": "DevLab MCP Scanner",
+      "canonical_url": "https://github.com/devlab-group/mcp-scanner",
+      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
+      "catalog_section": "Additional MCP Discovery and Review Resources",
+      "type": "MCP security scanner",
+      "maintainer_source": "DevLab",
+      "terms_and_status": "Apache-2.0 per repository; active at review date (2026-12-01)",
+      "effects": "Read / local static analysis of source trees and packages; connects to a live server only when given one; stdio mode starts the target server locally",
+      "adoption_boundary": "Scan review copies first and validate findings in the code; run stdio targets only for trusted servers or in an isolated environment."
     },
     {
       "name": "MCP Servers",
