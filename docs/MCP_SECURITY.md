@@ -143,7 +143,7 @@ Use this checklist whenever an MCP server is proposed for a security workflow.
 ## References
 
 [1]: https://modelcontextprotocol.io/specification/2026-07-28 "MCP Specification"
-[2]: https://owasp.org/www-project-mcp-top-10/ "OWASP MCP Top 10"
+[2]: https://owasp.org/projects/mcp-top-10 "OWASP MCP Top 10"
 [3]: https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices "MCP Security Best Practices"
 [4]: https://blog.cloudflare.com/mcp-v2/ "The next generation of MCP"
 [5]: https://registry.modelcontextprotocol.io/ "MCP Registry"
