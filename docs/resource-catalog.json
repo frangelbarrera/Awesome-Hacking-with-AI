@@ -86,7 +86,7 @@
     },
     {
       "name": "OWASP MCP Top 10",
-      "canonical_url": "https://owasp.org/www-project-mcp-top-10/",
+      "canonical_url": "https://owasp.org/projects/mcp-top-10",
       "catalog_source": "docs/RESOURCE_CATALOG.md",
       "catalog_section": "Primary Guidance and Threat Knowledge",
       "type": "Threat model",
@@ -95,7 +95,7 @@
       "status": "Beta at review time",
       "effects": "Knowledge",
       "adoption_boundary": "Treat as evolving guidance; pair with the current protocol security guidance.",
-      "evidence": "[OWASP project](https://owasp.org/www-project-mcp-top-10/)"
+      "evidence": "[OWASP project](https://owasp.org/projects/mcp-top-10)"
     },
     {
       "name": "Promptfoo",
@@ -1468,7 +1468,7 @@
     },
     {
       "name": "MLSecOps Top 10",
-      "canonical_url": "https://ethical.institute/security.html",
+      "canonical_url": "https://ethical.institute/security.html/",
       "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Practice guide",
@@ -1732,25 +1732,25 @@
     },
     {
       "name": "Crucible",
-      "canonical_url": "https://crucible.dreadnode.io/",
+      "canonical_url": "https://app.dreadnode.io/",
       "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
       "catalog_section": "Practice Arenas and Learning Environments",
       "type": "AI security CTF platform",
       "maintainer_source": "Dreadnode",
-      "terms_and_status": "Site terms; reachable at 2026-10-25 review",
+      "terms_and_status": "Sign-in required; new registrations closed at 2026-12-06 check",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Use challenges as practice material; follow platform rules and do not export techniques against unrelated systems."
+      "adoption_boundary": "Access is currently unavailable to new users; use any available challenges only within the platform rules and its explicit scope."
     },
     {
-      "name": "Gandalf",
-      "canonical_url": "https://gandalf.lakera.ai/",
+      "name": "Agent Breaker (formerly Gandalf)",
+      "canonical_url": "https://play.lakera.ai/agent-breaker",
       "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
       "catalog_section": "Practice Arenas and Learning Environments",
       "type": "Prompt-injection game",
       "maintainer_source": "Lakera",
-      "terms_and_status": "Site terms; reachable at 2026-10-25 review",
+      "terms_and_status": "Site terms; reachable at 2026-12-06 check",
       "effects": "Knowledge",
-      "adoption_boundary": "Learning material only; constrained to the platform's chatbot."
+      "adoption_boundary": "Learning material only; use the platform's constrained challenges."
     },
     {
       "name": "Prompt Airlines",
@@ -1820,12 +1820,12 @@
     },
     {
       "name": "Joseph Thacker",
-      "canonical_url": "https://www.josephthacker.com/",
+      "canonical_url": "https://josephthacker.com/",
       "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
       "catalog_section": "Community Voices and Continuing Coverage",
       "type": "Practitioner site",
       "maintainer_source": "Joseph Thacker",
-      "terms_and_status": "Publisher terms; reachable at 2026-10-25 review",
+      "terms_and_status": "Publisher terms; reachable at 2026-12-06 check",
       "effects": "Knowledge",
       "adoption_boundary": "Use as a practitioner perspective on AI-assisted security work."
     }

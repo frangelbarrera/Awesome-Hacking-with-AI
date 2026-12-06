@@ -8,7 +8,7 @@
 
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-blue.svg)](https://github.com/frangelbarrera/Awesome-Hacking-with-AI/pulls)
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re/)
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 [![Stars](https://img.shields.io/github/stars/frangelbarrera/Awesome-Hacking-with-AI?style=social)](https://github.com/frangelbarrera/Awesome-Hacking-with-AI)
 [![Last Updated](https://img.shields.io/github/last-commit/frangelbarrera/Awesome-Hacking-with-AI)](https://github.com/frangelbarrera/Awesome-Hacking-with-AI/commits/main)
 
@@ -80,7 +80,7 @@ Security work involving AI benefits from a shared vocabulary, a lifecycle view, 
 | [NIST Adversarial ML Taxonomy](https://csrc.nist.gov/pubs/ai/100/2/e2023/final) | Taxonomy | Shared terminology for adversarial ML threats and mitigations. |
 | [AI Incident Database](https://incidentdatabase.ai/) | Incident resource | Documented AI incidents to inform risk discovery and governance exercises. |
 | [AVID Taxonomy](https://avidml.org/taxonomy/) | Risk taxonomy | Structured vocabulary for AI risk identification and documentation. |
-| [MLSecOps Top 10](https://ethical.institute/security.html) | Practice guide | Security perspective on the ML lifecycle and operational controls. |
+| [MLSecOps Top 10](https://ethical.institute/security.html/) | Practice guide | Security perspective on the ML lifecycle and operational controls. |
 | [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) | Incident resource | Open database of AI agent security incidents (prompt injection, agent supply chain, MCP, rogue agent actions); each record links at least one primary source and labels confirmed harm and AI involvement. Classifications are the editors', not official findings. |
 
 ## Security for AI Systems
@@ -117,7 +117,7 @@ The Model Context Protocol (MCP) standardizes how hosts, clients, and servers ex
 | [MCP Specification](https://modelcontextprotocol.io/specification/2026-07-28) | Protocol | Canonical concepts and trust-and-safety principles for resources, prompts, tools, authorization, and user interaction. Pin review to the deployed specification version.[5] |
 | [MCP Security Best Practices](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices) | Technical guidance | Covers authorization, consent, token passthrough, SSRF, state handling, and local-server compromise.[6] |
 | [MCP Security Bench (MSB)](https://github.com/dongsenzhang/MSB) | Research benchmark | End-to-end evaluation of MCP-specific attacks across planning, invocation, and response handling. Use only in controlled evaluation and report both security and task-performance conditions.[23] |
-| [OWASP MCP Top 10](https://owasp.org/www-project-mcp-top-10/) | Threat model | OWASP project in beta covering token exposure, scope creep, tool poisoning, supply chain, execution, and telemetry.[7] |
+| [OWASP MCP Top 10](https://owasp.org/projects/mcp-top-10) | Threat model | OWASP project in beta covering token exposure, scope creep, tool poisoning, supply chain, execution, and telemetry.[7] |
 | [OWASP Third-Party MCP Guide](https://genai.owasp.org/resource/cheatsheet-a-practical-guide-for-securely-using-third-party-mcp-servers-1-0/) | Consumer guidance | Secure discovery, authentication, authorization, sandboxing, least privilege, and human oversight.[8] |
 | [MCP OAuth 401/403 troubleshooting](https://praesidia.ai/blog/mcp-oauth-troubleshooting-401-403) | Technical guide and local lab | Explains invalid-token and insufficient-scope responses with a synthetic HTTP fixture; not an MCP server or OAuth implementation. |
 | [MCP Security Checklist](https://github.com/slowmist/MCP-Security-Checklist) | Checklist | Community review aid; validate its advice against protocol guidance and the local environment. |
@@ -266,8 +266,8 @@ Legal practice environments are a safe way to build offensive and defensive AI-s
 
 | Resource | Format | Description |
 |---|---|---|
-| [Crucible](https://crucible.dreadnode.io/) | AI security CTF platform | Challenge platform from Dreadnode covering prompt injection, agent abuse, and AI-exploitation tasks with public leaderboards. |
-| [Gandalf](https://gandalf.lakera.ai/) | Prompt-injection game | Guided levels that teach prompt-injection offense and defense against a deliberately constrained chatbot. |
+| [Crucible](https://app.dreadnode.io/) | AI security CTF platform | Dreadnode-hosted AI security challenge platform for prompt-injection and agent-security practice; login is required and new registrations are currently closed (checked 2026-12-06). |
+| [Agent Breaker (formerly Gandalf)](https://play.lakera.ai/agent-breaker) | Prompt-injection game | Interactive Lakera challenges for testing prompt-injection skills in a constrained environment. |
 | [Prompt Airlines](https://promptairlines.com/) | Gamified training | Scenario-based game from Dreadnode for practicing prompt-injection techniques in a controlled setting. |
 | [DreadGOAD](https://github.com/dreadnode/DreadGOAD) | Deliberately vulnerable lab | Active Directory lab configuration purpose-built for evaluating AI agents against a realistic corporate attack surface. |
 | [Damn Vulnerable MCP Server](https://github.com/harishsg993010/damn-vulnerable-MCP-server) | Training lab | Intentionally vulnerable MCP implementation for studying MCP-specific weaknesses in a disposable environment. |
@@ -328,15 +328,15 @@ The AI-security field moves faster than any curated list. These practitioner-mai
 | [Embrace The Red](https://embracethered.com/) | Johann Rehberger's research blog on prompt injection, agentic attacks, and exfiltration techniques, with reproducible experiments. |
 | [Simon Willison's Weblog](https://simonwillison.net/) | Continuing analysis of LLM security incidents, prompt-injection research, and tool-use risks. |
 | [Dreadnode](https://dreadnode.io/) | Security-for-AI research team behind Crucible and open offensive tooling; blog, releases, and training material. |
-| [Joseph Thacker](https://www.josephthacker.com/) | Bug hunter and AI-security practitioner sharing research, tooling, and conference talks on AI-assisted offense. |
+| [Joseph Thacker](https://josephthacker.com/) | Bug hunter and AI-security practitioner sharing research, tooling, and conference talks on AI-assisted offense. |
 
 ## Learning Path
 
 | Stage | Focus | Suggested starting resources | Outcome |
 |---|---|---|---|
 | 1. Foundations | Application security, ML concepts, threat modeling | [OWASP](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/), [NIST](https://airc.nist.gov/airmf-resources/), [NCSC](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development), [ATT&CK](https://attack.mitre.org/)/[ATLAS](https://atlas.mitre.org/) | Vocabulary for risks, assets, controls, and evidence. |
-| 2. Secure AI applications | LLM, RAG, prompts, tools, and data flows | [OWASP GenAI](https://genai.owasp.org/), [Promptfoo](https://github.com/promptfoo/promptfoo), [Garak](https://github.com/NVIDIA/garak), [PyRIT](https://github.com/Azure/PyRIT), [Crucible](https://crucible.dreadnode.io/), [Gandalf](https://gandalf.lakera.ai/) | A test plan for an AI application and integrations, tested in legal practice environments. |
-| 3. Agents and MCP | Permissions, memory, tools, isolation, logs | [MCP specification](https://modelcontextprotocol.io/specification/2026-07-28), [MCP guidance](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices), [OWASP MCP](https://owasp.org/www-project-mcp-top-10/) | A least-privilege architecture and review checklist. |
+| 2. Secure AI applications | LLM, RAG, prompts, tools, and data flows | [OWASP GenAI](https://genai.owasp.org/), [Promptfoo](https://github.com/promptfoo/promptfoo), [Garak](https://github.com/NVIDIA/garak), [PyRIT](https://github.com/Azure/PyRIT), [Crucible](https://app.dreadnode.io/), [Agent Breaker (formerly Gandalf)](https://play.lakera.ai/agent-breaker) | A test plan for an AI application and integrations, tested in legal practice environments. |
+| 3. Agents and MCP | Permissions, memory, tools, isolation, logs | [MCP specification](https://modelcontextprotocol.io/specification/2026-07-28), [MCP guidance](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices), [OWASP MCP](https://owasp.org/projects/mcp-top-10) | A least-privilege architecture and review checklist. |
 | 4. AI-assisted AppSec | Code analysis, fuzzing, validation, remediation | [Semgrep](https://github.com/semgrep/semgrep), [CodeQL](https://github.com/github/codeql), [OSS-Fuzz](https://github.com/google/oss-fuzz), [AIxCC](https://aicyberchallenge.com/) | Reproducible, reviewable findings. |
 | 5. Adaptation | RAG, SFT, PEFT, domain adaptation, safety | [Primus](https://arxiv.org/abs/2502.11191), [Foundation-Sec](https://huggingface.co/fdtn-ai/Foundation-Sec-8B), [DAP research](https://arxiv.org/html/2507.02964v1) | A documented retrieval-versus-tuning decision. |
 | 6. Evaluation | Benchmarks, ranges, cost, failure analysis | [CyBench](https://cybench.github.io/), [CyberGym](https://arxiv.org/abs/2506.02548), [VLoc Bench](https://github.com/cisco-foundation-ai/vulnerability-localization-benchmark) | An evaluation plan with limitations. |
@@ -366,13 +366,13 @@ Every proposed entry should include a canonical URL, resource type, neutral desc
 
 ## References
 
-[1]: https://owasp.org/www-project-top-10-for-large-language-model-applications/ "OWASP Top 10 for Large Language Model Applications"
+[1]: https://owasp.org/projects/top-10-for-large-language-model-applications "OWASP Top 10 for Large Language Model Applications"
 [2]: https://airc.nist.gov/airmf-resources/ "NIST AI Risk Management Framework"
 [3]: https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development "NCSC Secure AI System Development"
 [4]: https://atlas.mitre.org/ "MITRE ATLAS"
 [5]: https://modelcontextprotocol.io/specification/2026-07-28 "MCP Specification"
 [6]: https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices "MCP Security Best Practices"
-[7]: https://owasp.org/www-project-mcp-top-10/ "OWASP MCP Top 10"
+[7]: https://owasp.org/projects/mcp-top-10 "OWASP MCP Top 10"
 [8]: https://genai.owasp.org/resource/cheatsheet-a-practical-guide-for-securely-using-third-party-mcp-servers-1-0/ "OWASP Third-Party MCP Guide"
 [9]: https://aws.amazon.com/blogs/security/inside-aws-security-agent-a-multi-agent-architecture-for-automated-penetration-testing/ "AWS Security Agent"
 [10]: https://blog.cloudflare.com/build-your-own-vulnerability-harness/ "Cloudflare Vulnerability Harness"

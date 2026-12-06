@@ -26,7 +26,7 @@ This catalog supplements the discovery tables in the README. It gives selected h
 | [OWASP AI Security Verification Standard (AISVS)](https://github.com/OWASP/AISVS) | Verification standard | OWASP | CC BY-SA 4.0 | Stable v1.0 at review time | Knowledge | Select an assurance level that matches the local risk profile; retain version-qualified requirement identifiers in evidence. | [Project README](https://github.com/OWASP/AISVS) |
 | [MITRE ATLAS](https://atlas.mitre.org/) | Threat knowledge base | MITRE | MITRE terms | Living knowledge base | Knowledge | Use the technique and mitigation context; do not turn taxonomy labels into unscoped test instructions. | [ATLAS](https://atlas.mitre.org/) |
 | [MCP Specification](https://modelcontextprotocol.io/specification/2026-07-28) | Protocol | Model Context Protocol project | Specification / project terms | Versioned | Knowledge | Match implementation behavior to the exact protocol version; record lifecycle and migration choices. | [Official specification](https://modelcontextprotocol.io/specification/2026-07-28) |
-| [OWASP MCP Top 10](https://owasp.org/www-project-mcp-top-10/) | Threat model | OWASP | OWASP site terms | Beta at review time | Knowledge | Treat as evolving guidance; pair with the current protocol security guidance. | [OWASP project](https://owasp.org/www-project-mcp-top-10/) |
+| [OWASP MCP Top 10](https://owasp.org/projects/mcp-top-10) | Threat model | OWASP | OWASP site terms | Beta at review time | Knowledge | Treat as evolving guidance; pair with the current protocol security guidance. | [OWASP project](https://owasp.org/projects/mcp-top-10) |
 
 ## AI-Application Security Evaluation
 
