@@ -4,6 +4,23 @@ The Markdown catalogs are the human-readable source of truth for promoted resour
 
 > **Goal:** every promoted resource remains traceable to a canonical source and carries enough context for readers to assess its status, effects, and safe adoption boundary.
 
+
+
+## Canonical Record Schema
+
+Both Markdown source files use one identical ten-column schema:
+
+`Resource`, `Type`, `Maintainer / source`, `Maturity`, `License / conditions`, `Status`, `Last reviewed`, `Effects`, `Evidence`, and `Usage limits`.
+
+- **Maturity** is a controlled, conservative label: `Established guidance`, `Stable`, `Research artifact`, `Training environment`, `Experimental`, `Archived`, `Historical`, or `Not assessed`. It must not be inferred from popularity or stars.
+- **License / conditions** records the actual published license or applicable site, publisher, model-card, dataset-card, and access conditions. Unknown terms must say they are not independently verified; do not use “no license” unless the source explicitly says so.
+- **Status** records the upstream lifecycle or access state at the review date. Distinguish “reachable” from “actively maintained”; do not infer the latter from a successful link check.
+- **Last reviewed** is an ISO date for the last documented source/metadata review. Preserve the source-specific historical date when normalizing rows; the date of a schema-only edit must not be substituted for a source review.
+- **Evidence** must contain at least one canonical or primary-source link. Keep specific license, documentation, or paper links when they support the record. Performance and security claims require evidence beyond a generic project homepage.
+- **Usage limits** state the key authorization, scope, isolation, data-handling, or adoption boundary. A generic “use responsibly” is insufficient.
+
+The 156 catalog records correspond one-to-one with the 156 canonical resource URLs promoted in the README. Evidence links are supporting references, not additional resource records. Supplement-only context links are kept outside the canonical tables until promoted into the README.
+
 ## 1. Update Procedure
 
 When adding, changing, or retiring a resource, update the applicable row in `docs/RESOURCE_CATALOG.md` or `docs/RESOURCE_CATALOG_SUPPLEMENT.md` first. Then regenerate and validate the JSON artifact from the repository root.
@@ -15,12 +32,12 @@ python3 scripts/validate_catalog_integrity.py
 python3 scripts/validate_catalog_coverage.py
 ```
 
-The first command regenerates `docs/resource-catalog.json`. The remaining commands verify that the committed JSON exactly matches the Markdown source tables, that its count and required fields are internally consistent, and that README discovery resources have catalog metadata.
+The first command regenerates `docs/resource-catalog.json`. The remaining commands verify that the committed JSON exactly matches the Markdown source tables, that every record has the same complete metadata schema, that the 156 canonical resource URLs match the 156 promoted README resource URLs, and that required fields, dates, maturity labels, evidence links, and URL uniqueness are valid.
 
 | Source artifact | Role | Editing rule |
 |---|---|---|
-| `docs/RESOURCE_CATALOG.md` | Detailed metadata for high-impact resources. | Update directly when an entry is promoted, materially revised, or retired. |
-| `docs/RESOURCE_CATALOG_SUPPLEMENT.md` | Metadata for discovery resources not yet promoted to the detailed catalog. | Update directly for secondary or discovery-stage entries. |
+| `docs/RESOURCE_CATALOG.md` | Canonical metadata for primary and high-impact resources. | Use the shared ten-column schema; update directly when an entry is promoted, materially revised, or retired. |
+| `docs/RESOURCE_CATALOG_SUPPLEMENT.md` | Canonical metadata for the remaining README discovery resources. | Use exactly the same ten-column schema and controlled maturity labels as the main catalog. |
 | `docs/resource-catalog.json` | Machine-readable export of the two Markdown catalogs. | Regenerate only with `scripts/export_catalog.py`; never hand-edit. |
 | `README.md` | Discovery and navigation layer. | Promote a resource only after an appropriate catalog row exists. |
 

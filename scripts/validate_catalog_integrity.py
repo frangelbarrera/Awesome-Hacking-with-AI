@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Validate integrity of the generated resource catalog artifact."""
+"""Validate schema, completeness, dates, evidence, and uniqueness of the catalog."""
 from __future__ import annotations
 
 import json
+import re
 import sys
+from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -18,7 +20,27 @@ REQUIRED_FIELDS = {
     "canonical_url",
     "catalog_source",
     "catalog_section",
+    "type",
+    "maintainer_source",
+    "maturity",
+    "license_conditions",
+    "status",
+    "last_reviewed",
+    "effects",
+    "evidence",
+    "usage_limits",
 }
+MATURITY_VALUES = {
+    "Established guidance",
+    "Stable",
+    "Research artifact",
+    "Training environment",
+    "Experimental",
+    "Archived",
+    "Historical",
+    "Not assessed",
+}
+EVIDENCE_LINK = re.compile(r"\[[^\]]+\]\((https?://[^)]+)\)")
 
 
 def fail(message: str) -> None:
@@ -34,8 +56,8 @@ try:
 except json.JSONDecodeError as error:
     fail(f"invalid JSON: {error}")
 
-if document.get("schema_version") != "1.0":
-    fail("unsupported or missing schema_version")
+if document.get("schema_version") != "2.0":
+    fail("unsupported schema_version; expected 2.0")
 if set(document.get("generated_from", [])) != EXPECTED_SOURCES:
     fail("generated_from does not list the canonical catalog Markdown sources")
 
@@ -44,14 +66,39 @@ if not isinstance(entries, list):
     fail("entries must be an array")
 if document.get("entry_count") != len(entries):
     fail(f"entry_count={document.get('entry_count')} does not match entries={len(entries)}")
+if len(entries) != 156:
+    fail(f"expected 156 canonical records; found {len(entries)}")
 
 seen_urls: set[str] = set()
+seen_names: set[str] = set()
 for index, entry in enumerate(entries, start=1):
     if not isinstance(entry, dict):
         fail(f"entry {index} is not an object")
-    missing = sorted(REQUIRED_FIELDS - entry.keys())
-    if missing:
-        fail(f"entry {index} is missing required fields: {', '.join(missing)}")
+    if set(entry) != REQUIRED_FIELDS:
+        missing = sorted(REQUIRED_FIELDS - entry.keys())
+        unexpected = sorted(entry.keys() - REQUIRED_FIELDS)
+        detail = []
+        if missing:
+            detail.append("missing: " + ", ".join(missing))
+        if unexpected:
+            detail.append("unexpected: " + ", ".join(unexpected))
+        fail(f"entry {index} has a non-uniform schema ({'; '.join(detail)})")
+
+    for field in REQUIRED_FIELDS:
+        value = entry[field]
+        if not isinstance(value, str) or not value.strip():
+            fail(f"entry {index} has an empty or non-string {field}")
+
+    if entry["catalog_source"] not in EXPECTED_SOURCES:
+        fail(f"entry {index} has an unknown catalog_source")
+    if entry["maturity"] not in MATURITY_VALUES:
+        fail(f"entry {index} has unsupported maturity: {entry['maturity']!r}")
+
+    try:
+        date.fromisoformat(entry["last_reviewed"])
+    except ValueError:
+        fail(f"entry {index} has an invalid last_reviewed date: {entry['last_reviewed']!r}")
+
     url = entry["canonical_url"]
     parsed = urlparse(url)
     if parsed.scheme not in {"http", "https"} or not parsed.netloc:
@@ -60,4 +107,20 @@ for index, entry in enumerate(entries, start=1):
         fail(f"duplicate canonical_url: {url}")
     seen_urls.add(url)
 
-print(f"Catalog integrity passed: {len(entries)} entries with unique canonical URLs.")
+    name = entry["name"].casefold()
+    if name in seen_names:
+        fail(f"duplicate resource name: {entry['name']}")
+    seen_names.add(name)
+
+    evidence_urls = EVIDENCE_LINK.findall(entry["evidence"])
+    if not evidence_urls:
+        fail(f"entry {index} has no linked evidence source")
+    for evidence_url in evidence_urls:
+        evidence_parsed = urlparse(evidence_url)
+        if evidence_parsed.scheme not in {"http", "https"} or not evidence_parsed.netloc:
+            fail(f"entry {index} has an invalid evidence URL: {evidence_url!r}")
+
+print(
+    f"Catalog integrity passed: {len(entries)} records; "
+    "uniform metadata schema, dates, evidence, maturity labels, and canonical URLs verified."
+)

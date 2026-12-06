@@ -1,10 +1,10 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "generated_from": [
     "docs/RESOURCE_CATALOG.md",
     "docs/RESOURCE_CATALOG_SUPPLEMENT.md"
   ],
-  "entry_count": 157,
+  "entry_count": 156,
   "entries": [
     {
       "name": "OWASP GenAI LLM Top 10",
@@ -13,11 +13,13 @@
       "catalog_section": "Primary Guidance and Threat Knowledge",
       "type": "Guidance",
       "maintainer_source": "OWASP GenAI Security Project",
-      "terms": "OWASP site terms",
+      "maturity": "Established guidance",
+      "license_conditions": "OWASP site terms",
       "status": "Active, versioned",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use the current edition; retain version and review date in local policy.",
-      "evidence": "[Official project](https://genai.owasp.org/)"
+      "evidence": "[Official project](https://genai.owasp.org/)",
+      "usage_limits": "Use the current edition; retain version and review date in local policy."
     },
     {
       "name": "NIST AI RMF",
@@ -26,11 +28,13 @@
       "catalog_section": "Primary Guidance and Threat Knowledge",
       "type": "Framework",
       "maintainer_source": "U.S. NIST",
-      "terms": "U.S. government publication terms",
+      "maturity": "Not assessed",
+      "license_conditions": "U.S. government publication terms",
       "status": "Current framework; revision in progress at review time",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Treat as voluntary risk-management guidance, not a product certification.",
-      "evidence": "[Knowledge base](https://airc.nist.gov/airmf-resources/)"
+      "evidence": "[Knowledge base](https://airc.nist.gov/airmf-resources/)",
+      "usage_limits": "Treat as voluntary risk-management guidance, not a product certification."
     },
     {
       "name": "NCSC Secure AI Guidelines",
@@ -39,11 +43,13 @@
       "catalog_section": "Primary Guidance and Threat Knowledge",
       "type": "Guidance",
       "maintainer_source": "UK NCSC",
-      "terms": "Crown copyright / site terms",
+      "maturity": "Established guidance",
+      "license_conditions": "Crown copyright / site terms",
       "status": "Published guidance",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Adapt controls to the organization’s legal and operational context.",
-      "evidence": "[Official collection](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development)"
+      "evidence": "[Official collection](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development)",
+      "usage_limits": "Adapt controls to the organization’s legal and operational context."
     },
     {
       "name": "OWASP AI Security Verification Standard (AISVS)",
@@ -52,11 +58,13 @@
       "catalog_section": "Primary Guidance and Threat Knowledge",
       "type": "Verification standard",
       "maintainer_source": "OWASP",
-      "terms": "CC BY-SA 4.0",
+      "maturity": "Stable",
+      "license_conditions": "CC BY-SA 4.0",
       "status": "Stable v1.0 at review time",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Select an assurance level that matches the local risk profile; retain version-qualified requirement identifiers in evidence.",
-      "evidence": "[Project README](https://github.com/OWASP/AISVS)"
+      "evidence": "[Project README](https://github.com/OWASP/AISVS)",
+      "usage_limits": "Select an assurance level that matches the local risk profile; retain version-qualified requirement identifiers in evidence."
     },
     {
       "name": "MITRE ATLAS",
@@ -65,11 +73,13 @@
       "catalog_section": "Primary Guidance and Threat Knowledge",
       "type": "Threat knowledge base",
       "maintainer_source": "MITRE",
-      "terms": "MITRE terms",
+      "maturity": "Not assessed",
+      "license_conditions": "MITRE terms",
       "status": "Living knowledge base",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use the technique and mitigation context; do not turn taxonomy labels into unscoped test instructions.",
-      "evidence": "[ATLAS](https://atlas.mitre.org/)"
+      "evidence": "[ATLAS](https://atlas.mitre.org/)",
+      "usage_limits": "Use the technique and mitigation context; do not turn taxonomy labels into unscoped test instructions."
     },
     {
       "name": "MCP Specification",
@@ -78,11 +88,13 @@
       "catalog_section": "Primary Guidance and Threat Knowledge",
       "type": "Protocol",
       "maintainer_source": "Model Context Protocol project",
-      "terms": "Specification / project terms",
+      "maturity": "Established guidance",
+      "license_conditions": "Specification / project terms",
       "status": "Versioned",
+      "last_reviewed": "2026-07-28",
       "effects": "Knowledge",
-      "adoption_boundary": "Match implementation behavior to the exact protocol version; record lifecycle and migration choices.",
-      "evidence": "[Official specification](https://modelcontextprotocol.io/specification/2026-07-28)"
+      "evidence": "[Official specification](https://modelcontextprotocol.io/specification/2026-07-28)",
+      "usage_limits": "Match implementation behavior to the exact protocol version; record lifecycle and migration choices."
     },
     {
       "name": "OWASP MCP Top 10",
@@ -91,11 +103,28 @@
       "catalog_section": "Primary Guidance and Threat Knowledge",
       "type": "Threat model",
       "maintainer_source": "OWASP",
-      "terms": "OWASP site terms",
+      "maturity": "Experimental",
+      "license_conditions": "OWASP site terms",
       "status": "Beta at review time",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Treat as evolving guidance; pair with the current protocol security guidance.",
-      "evidence": "[OWASP project](https://owasp.org/projects/mcp-top-10)"
+      "evidence": "[OWASP project](https://owasp.org/projects/mcp-top-10)",
+      "usage_limits": "Treat as evolving guidance; pair with the current protocol security guidance."
+    },
+    {
+      "name": "OWASP GenAI Security Project",
+      "canonical_url": "https://genai.owasp.org/",
+      "catalog_source": "docs/RESOURCE_CATALOG.md",
+      "catalog_section": "Primary Guidance and Threat Knowledge",
+      "type": "Guidance portal / project",
+      "maintainer_source": "OWASP GenAI Security Project",
+      "maturity": "Established guidance",
+      "license_conditions": "OWASP project/site terms; individual publications, tools, datasets, and assets may carry separate licenses and reuse conditions.",
+      "status": "Active OWASP flagship project; individual resources and editions have their own status and lifecycle.",
+      "last_reviewed": "2026-12-06",
+      "effects": "Knowledge / resource discovery",
+      "evidence": "[Official project portal](https://genai.owasp.org/); [OWASP Foundation project record](https://owasp.org/projects/genai-security); [Project repository](https://github.com/genai-security-project)",
+      "usage_limits": "Use as a discovery portal; cite the specific resource and edition, and verify its own license, publication date, and applicability before operational adoption."
     },
     {
       "name": "Promptfoo",
@@ -104,11 +133,13 @@
       "catalog_section": "AI-Application Security Evaluation",
       "type": "LLM evaluation tool",
       "maintainer_source": "Promptfoo",
-      "terms": "License and terms not independently attested; review canonical source before adoption",
-      "status": "Status not independently attested; pre-adoption review required",
+      "maturity": "Not assessed",
+      "license_conditions": "License and terms not independently attested; review canonical source before adoption",
+      "status": "Review Required — upstream status and maintenance are not independently attested; complete pre-adoption review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / external query, configuration-dependent",
-      "adoption_boundary": "Use isolated test data; do not place sensitive prompts or production credentials in third-party evaluation paths without approval.",
-      "evidence": "[Project repository](https://github.com/promptfoo/promptfoo)"
+      "evidence": "[Project repository](https://github.com/promptfoo/promptfoo)",
+      "usage_limits": "Use isolated test data; do not place sensitive prompts or production credentials in third-party evaluation paths without approval."
     },
     {
       "name": "Garak",
@@ -117,11 +148,13 @@
       "catalog_section": "AI-Application Security Evaluation",
       "type": "LLM vulnerability scanner",
       "maintainer_source": "NVIDIA",
-      "terms": "License not independently attested; review canonical source before adoption",
-      "status": "Status not independently attested; pre-adoption review required",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
+      "status": "Review Required — upstream status and maintenance are not independently attested; complete pre-adoption review.",
+      "last_reviewed": "2026-08-26",
       "effects": "External query, configuration-dependent",
-      "adoption_boundary": "Restrict targets to owned or authorized model endpoints and set budgets/rate limits.",
-      "evidence": "[Project repository](https://github.com/NVIDIA/garak)"
+      "evidence": "[Project repository](https://github.com/NVIDIA/garak)",
+      "usage_limits": "Restrict targets to owned or authorized model endpoints and set budgets/rate limits."
     },
     {
       "name": "PyRIT",
@@ -130,11 +163,13 @@
       "catalog_section": "AI-Application Security Evaluation",
       "type": "AI risk-assessment framework",
       "maintainer_source": "Microsoft",
-      "terms": "License not independently attested; review canonical source before adoption",
-      "status": "Status not independently attested; pre-adoption review required",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
+      "status": "Review Required — upstream status and maintenance are not independently attested; complete pre-adoption review.",
+      "last_reviewed": "2026-08-26",
       "effects": "External query, configuration-dependent",
-      "adoption_boundary": "Use test accounts and approved model endpoints; preserve test records without retaining sensitive prompts unnecessarily.",
-      "evidence": "[Project repository](https://github.com/Azure/PyRIT)"
+      "evidence": "[Project repository](https://github.com/Azure/PyRIT)",
+      "usage_limits": "Use test accounts and approved model endpoints; preserve test records without retaining sensitive prompts unnecessarily."
     },
     {
       "name": "RAMPART",
@@ -143,11 +178,13 @@
       "catalog_section": "AI-Application Security Evaluation",
       "type": "Agentic-AI testing framework",
       "maintainer_source": "Microsoft",
-      "terms": "License not independently attested; review canonical source before adoption",
-      "status": "Status not independently attested; pre-adoption review required",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
+      "status": "Review Required — upstream status and maintenance are not independently attested; complete pre-adoption review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / external query, configuration-dependent",
-      "adoption_boundary": "Run with explicit environment configuration and an isolated test suite.",
-      "evidence": "[Project repository](https://github.com/microsoft/RAMPART)"
+      "evidence": "[Project repository](https://github.com/microsoft/RAMPART)",
+      "usage_limits": "Run with explicit environment configuration and an isolated test suite."
     },
     {
       "name": "Agentic Radar",
@@ -156,11 +193,13 @@
       "catalog_section": "AI-Application Security Evaluation",
       "type": "Agent-workflow scanner",
       "maintainer_source": "SPLX",
-      "terms": "License not independently attested; review canonical source before adoption",
-      "status": "Status not independently attested; pre-adoption review required",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
+      "status": "Review Required — upstream status and maintenance are not independently attested; complete pre-adoption review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read",
-      "adoption_boundary": "Start with a copy of configuration or code; review any uploaded data path.",
-      "evidence": "[Project repository](https://github.com/splx-ai/agentic-radar)"
+      "evidence": "[Project repository](https://github.com/splx-ai/agentic-radar)",
+      "usage_limits": "Start with a copy of configuration or code; review any uploaded data path."
     },
     {
       "name": "NVIDIA SkillSpector",
@@ -169,11 +208,13 @@
       "catalog_section": "AI-Application Security Evaluation",
       "type": "Agent-skill security scanner",
       "maintainer_source": "NVIDIA",
-      "terms": "Apache-2.0",
+      "maturity": "Not assessed",
+      "license_conditions": "Apache-2.0",
       "status": "Active at review time",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / local analysis; optional external model analysis",
-      "adoption_boundary": "Scan a review copy first. Treat optional LLM analysis as a deliberate data-sharing decision and do not expose servers beyond an authenticated, restricted boundary.",
-      "evidence": "[Project README](https://github.com/NVIDIA/SkillSpector)"
+      "evidence": "[Project README](https://github.com/NVIDIA/SkillSpector)",
+      "usage_limits": "Scan a review copy first. Treat optional LLM analysis as a deliberate data-sharing decision and do not expose servers beyond an authenticated, restricted boundary."
     },
     {
       "name": "Agent Threat Rules",
@@ -182,11 +223,13 @@
       "catalog_section": "AI-Application Security Evaluation",
       "type": "Machine-readable detection-rule format",
       "maintainer_source": "Agent Threat Rules contributors",
-      "terms": "MIT",
+      "maturity": "Experimental",
+      "license_conditions": "MIT",
       "status": "Working draft; versioned specification and rule corpus",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / detection, configuration-dependent",
-      "adoption_boundary": "Begin in advisory mode. Review rule maturity, false positives, relevant inputs, and enforcement behavior before blocking or automated response.",
-      "evidence": "[Project README](https://github.com/Agent-Threat-Rule/agent-threat-rules)"
+      "evidence": "[Project README](https://github.com/Agent-Threat-Rule/agent-threat-rules)",
+      "usage_limits": "Begin in advisory mode. Review rule maturity, false positives, relevant inputs, and enforcement behavior before blocking or automated response."
     },
     {
       "name": "Agent Scan (formerly mcp-scan)",
@@ -195,11 +238,13 @@
       "catalog_section": "AI-Application Security Evaluation",
       "type": "MCP security scanner",
       "maintainer_source": "Snyk",
-      "terms": "License not independently attested; review canonical source before adoption",
-      "status": "Status not independently attested; pre-adoption review required",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
+      "status": "Review Required — upstream status and maintenance are not independently attested; complete pre-adoption review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / local analysis",
-      "adoption_boundary": "Scan review copies first and validate reports before remediation.",
-      "evidence": "[Project repository](https://github.com/snyk/agent-scan)"
+      "evidence": "[Project repository](https://github.com/snyk/agent-scan)",
+      "usage_limits": "Scan review copies first and validate reports before remediation."
     },
     {
       "name": "PentAGI",
@@ -208,11 +253,13 @@
       "catalog_section": "Authorized Security Agents and Frameworks",
       "type": "Multi-agent security-testing system",
       "maintainer_source": "vxcontrol",
-      "terms": "MIT",
+      "maturity": "Not assessed",
+      "license_conditions": "MIT",
       "status": "Active at review time",
+      "last_reviewed": "2026-08-26",
       "effects": "Execution and network effects, configuration-dependent",
-      "adoption_boundary": "Written authorization, isolated deployment, explicit target allowlist, tool review, audit logs, and human approval for material actions.",
-      "evidence": "[Project repository](https://github.com/vxcontrol/pentagi)"
+      "evidence": "[Project repository](https://github.com/vxcontrol/pentagi)",
+      "usage_limits": "Written authorization, isolated deployment, explicit target allowlist, tool review, audit logs, and human approval for material actions."
     },
     {
       "name": "PentestGPT",
@@ -221,11 +268,13 @@
       "catalog_section": "Authorized Security Agents and Frameworks",
       "type": "Human-guided security-testing research",
       "maintainer_source": "GreyDGL and research authors",
-      "terms": "License not independently attested; review canonical source before adoption",
+      "maturity": "Research artifact",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
       "status": "Research project",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / external query; workflow-dependent",
-      "adoption_boundary": "Use only for authorized learning or assessment workflows; independently validate every conclusion.",
-      "evidence": "[Project repository](https://github.com/GreyDGL/PentestGPT)"
+      "evidence": "[Project repository](https://github.com/GreyDGL/PentestGPT)",
+      "usage_limits": "Use only for authorized learning or assessment workflows; independently validate every conclusion."
     },
     {
       "name": "HackingBuddyGPT",
@@ -234,11 +283,13 @@
       "catalog_section": "Authorized Security Agents and Frameworks",
       "type": "Security-agent research",
       "maintainer_source": "IPA Lab",
-      "terms": "License not independently attested; review canonical source before adoption",
+      "maturity": "Research artifact",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
       "status": "Research project",
+      "last_reviewed": "2026-08-26",
       "effects": "Execution in controlled task environments",
-      "adoption_boundary": "Use the published benchmark/lab context, not unscoped external targets.",
-      "evidence": "[Project repository](https://github.com/ipa-lab/hackingBuddyGPT)"
+      "evidence": "[Project repository](https://github.com/ipa-lab/hackingBuddyGPT)",
+      "usage_limits": "Use the published benchmark/lab context, not unscoped external targets."
     },
     {
       "name": "Shannon",
@@ -247,11 +298,13 @@
       "catalog_section": "Authorized Security Agents and Frameworks",
       "type": "Application-security agent",
       "maintainer_source": "KeygraphHQ",
-      "terms": "License not independently attested; review canonical source before adoption",
-      "status": "Status not independently attested; pre-adoption review required",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
+      "status": "Review Required — upstream status and maintenance are not independently attested; complete pre-adoption review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Execution and network effects, configuration-dependent",
-      "adoption_boundary": "Authorized targets only; isolate credentials and validate findings independently.",
-      "evidence": "[Project repository](https://github.com/KeygraphHQ/shannon)"
+      "evidence": "[Project repository](https://github.com/KeygraphHQ/shannon)",
+      "usage_limits": "Authorized targets only; isolate credentials and validate findings independently."
     },
     {
       "name": "Strix",
@@ -260,11 +313,13 @@
       "catalog_section": "Authorized Security Agents and Frameworks",
       "type": "Application-security agent",
       "maintainer_source": "Strix",
-      "terms": "License and service terms not independently attested; review canonical source before adoption",
-      "status": "Status not independently attested; pre-adoption review required",
+      "maturity": "Not assessed",
+      "license_conditions": "License and service terms not independently attested; review canonical source before adoption",
+      "status": "Review Required — upstream status and maintenance are not independently attested; complete pre-adoption review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / execution, configuration-dependent",
-      "adoption_boundary": "Use source-code copies or approved environments; review repository and network permissions.",
-      "evidence": "[Project repository](https://github.com/usestrix/strix)"
+      "evidence": "[Project repository](https://github.com/usestrix/strix)",
+      "usage_limits": "Use source-code copies or approved environments; review repository and network permissions."
     },
     {
       "name": "CAI",
@@ -273,11 +328,13 @@
       "catalog_section": "Authorized Security Agents and Frameworks",
       "type": "Cybersecurity-AI framework",
       "maintainer_source": "Alias Robotics",
-      "terms": "MIT",
-      "status": "**Archived** at review time",
+      "maturity": "Archived",
+      "license_conditions": "MIT",
+      "status": "Archived at review time",
+      "last_reviewed": "2026-08-26",
       "effects": "Execution and network effects, configuration-dependent",
-      "adoption_boundary": "Historical research only. Do not adopt as a production dependency; the project states that it receives no further fixes or patches.",
-      "evidence": "[Archive notice](https://github.com/aliasrobotics/cai)"
+      "evidence": "[Archive notice](https://github.com/aliasrobotics/cai)",
+      "usage_limits": "Historical research only. Do not adopt as a production dependency; the project states that it receives no further fixes or patches."
     },
     {
       "name": "Burp Suite MCP Server",
@@ -286,11 +343,13 @@
       "catalog_section": "MCP Servers and Security-Workflow Integrations",
       "type": "MCP server / extension",
       "maintainer_source": "PortSwigger",
-      "terms": "GPL-3.0",
+      "maturity": "Not assessed",
+      "license_conditions": "GPL-3.0",
       "status": "Active at review time",
+      "last_reviewed": "2026-08-26",
       "effects": "Read, write, and execution-adjacent security-tool effects",
-      "adoption_boundary": "Use only with explicit assessment scope. Bind to loopback or an approved private boundary; keep configuration-editing tools disabled unless needed and approved.",
-      "evidence": "[Project README](https://github.com/PortSwigger/mcp-server)"
+      "evidence": "[Project README](https://github.com/PortSwigger/mcp-server)",
+      "usage_limits": "Use only with explicit assessment scope. Bind to loopback or an approved private boundary; keep configuration-editing tools disabled unless needed and approved."
     },
     {
       "name": "Semgrep MCP",
@@ -299,11 +358,13 @@
       "catalog_section": "MCP Servers and Security-Workflow Integrations",
       "type": "MCP server",
       "maintainer_source": "Semgrep",
-      "terms": "License not independently attested; review canonical source before adoption",
-      "status": "Status not independently attested; pre-adoption review required",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
+      "status": "Review Required — upstream status and maintenance are not independently attested; complete pre-adoption review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read, potentially external query",
-      "adoption_boundary": "Use read-only repository access and protect proprietary code.",
-      "evidence": "[Project repository](https://github.com/semgrep/mcp)"
+      "evidence": "[Project repository](https://github.com/semgrep/mcp)",
+      "usage_limits": "Use read-only repository access and protect proprietary code."
     },
     {
       "name": "radare2 MCP",
@@ -312,11 +373,13 @@
       "catalog_section": "MCP Servers and Security-Workflow Integrations",
       "type": "MCP server",
       "maintainer_source": "radareorg",
-      "terms": "License not independently attested; review canonical source before adoption",
-      "status": "Status not independently attested; pre-adoption review required",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
+      "status": "Review Required — upstream status and maintenance are not independently attested; complete pre-adoption review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read and local processing",
-      "adoption_boundary": "Analyze untrusted binaries only in isolated environments with read-only sample mounts.",
-      "evidence": "[Project repository](https://github.com/radareorg/radare2-mcp)"
+      "evidence": "[Project repository](https://github.com/radareorg/radare2-mcp)",
+      "usage_limits": "Analyze untrusted binaries only in isolated environments with read-only sample mounts."
     },
     {
       "name": "OpenCTI MCP Server",
@@ -325,11 +388,13 @@
       "catalog_section": "MCP Servers and Security-Workflow Integrations",
       "type": "MCP server",
       "maintainer_source": "CooperCyberCoffee",
-      "terms": "License not independently attested; review canonical source before adoption",
-      "status": "Status not independently attested; pre-adoption review required",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
+      "status": "Review Required — upstream status and maintenance are not independently attested; complete pre-adoption review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read and possibly write, configuration-dependent",
-      "adoption_boundary": "Use a read-only service identity first; restrict sensitive intelligence and audit every query.",
-      "evidence": "[Project repository](https://github.com/CooperCyberCoffee/opencti_mcp_server)"
+      "evidence": "[Project repository](https://github.com/CooperCyberCoffee/opencti_mcp_server)",
+      "usage_limits": "Use a read-only service identity first; restrict sensitive intelligence and audit every query."
     },
     {
       "name": "Wazuh MCP Server",
@@ -338,11 +403,13 @@
       "catalog_section": "MCP Servers and Security-Workflow Integrations",
       "type": "MCP server",
       "maintainer_source": "gensecaihq",
-      "terms": "License not independently attested; review canonical source before adoption",
-      "status": "Status not independently attested; pre-adoption review required",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
+      "status": "Review Required — upstream status and maintenance are not independently attested; complete pre-adoption review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read and possibly administrative actions, configuration-dependent",
-      "adoption_boundary": "Separate telemetry queries from response/configuration privileges; use a dedicated service identity.",
-      "evidence": "[Project repository](https://github.com/gensecaihq/Wazuh-MCP-Server)"
+      "evidence": "[Project repository](https://github.com/gensecaihq/Wazuh-MCP-Server)",
+      "usage_limits": "Separate telemetry queries from response/configuration privileges; use a dedicated service identity."
     },
     {
       "name": "VirusTotal MCP",
@@ -351,11 +418,13 @@
       "catalog_section": "MCP Servers and Security-Workflow Integrations",
       "type": "MCP server",
       "maintainer_source": "w0h1v",
-      "terms": "License and service terms not independently attested; review canonical source before adoption",
-      "status": "Status not independently attested; pre-adoption review required",
+      "maturity": "Not assessed",
+      "license_conditions": "License and service terms not independently attested; review canonical source before adoption",
+      "status": "Review Required — upstream status and maintenance are not independently attested; complete pre-adoption review.",
+      "last_reviewed": "2026-08-26",
       "effects": "External query",
-      "adoption_boundary": "Do not submit sensitive samples or data without approval; protect API credentials and comply with provider terms.",
-      "evidence": "[Project repository](https://github.com/w0h1v/mcp-virustotal)"
+      "evidence": "[Project repository](https://github.com/w0h1v/mcp-virustotal)",
+      "usage_limits": "Do not submit sensitive samples or data without approval; protect API credentials and comply with provider terms."
     },
     {
       "name": "HACK THE MIRROR",
@@ -364,11 +433,13 @@
       "catalog_section": "MCP Servers and Security-Workflow Integrations",
       "type": "Defensive assessment platform / MCP server",
       "maintainer_source": "Frangel Barrera (project maintainer)",
-      "terms": "MIT",
+      "maturity": "Experimental",
+      "license_conditions": "MIT",
       "status": "Alpha 0.3.0; active at 2026-12-06",
+      "last_reviewed": "2026-12-06",
       "effects": "Offline evidence and simulation analysis; bounded live TCP connect checks only under explicit operator authorization",
-      "adoption_boundary": "Prefer offline or passive assessment for OT/ICS and other safety-critical systems. Live checks require a local policy, exact target and port scope, method, time window, and operator approval; no exploitation or write operations are implemented.",
-      "evidence": "[Project README](https://github.com/frangelbarrera/HACK-THE-MIRROR) and [Security Policy](https://github.com/frangelbarrera/HACK-THE-MIRROR/blob/main/SECURITY.md)"
+      "evidence": "[Project README](https://github.com/frangelbarrera/HACK-THE-MIRROR) and [Security Policy](https://github.com/frangelbarrera/HACK-THE-MIRROR/blob/main/SECURITY.md)",
+      "usage_limits": "Prefer offline or passive assessment for OT/ICS and other safety-critical systems. Live checks require a local policy, exact target and port scope, method, time window, and operator approval; no exploitation or write operations are implemented."
     },
     {
       "name": "Primus",
@@ -377,11 +448,13 @@
       "catalog_section": "Models, Data, and Research Artifacts",
       "type": "Paper / data / model collection",
       "maintainer_source": "Trend Micro AI Lab and paper authors",
-      "terms": "Review paper, model cards, and dataset terms",
+      "maturity": "Research artifact",
+      "license_conditions": "Review paper, model cards, and dataset terms",
       "status": "Research resource",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge / local inference",
-      "adoption_boundary": "Evaluate the exact model/data asset independently; the paper’s findings are not a blanket deployment claim.",
-      "evidence": "[Paper](https://arxiv.org/abs/2502.11191)"
+      "evidence": "[Paper](https://arxiv.org/abs/2502.11191)",
+      "usage_limits": "Evaluate the exact model/data asset independently; the paper’s findings are not a blanket deployment claim."
     },
     {
       "name": "Foundation-Sec",
@@ -390,11 +463,13 @@
       "catalog_section": "Models, Data, and Research Artifacts",
       "type": "Specialized model",
       "maintainer_source": "Foundation AI",
-      "terms": "Model-card license and terms not independently attested; review canonical source before adoption",
-      "status": "Status not independently attested; pre-adoption review required",
+      "maturity": "Not assessed",
+      "license_conditions": "Model-card license and terms not independently attested; review canonical source before adoption",
+      "status": "Review Required — upstream status and maintenance are not independently attested; complete pre-adoption review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Local or hosted inference",
-      "adoption_boundary": "Review model card, training-data notes, intended use, safety evaluation, and deployment controls.",
-      "evidence": "[Model card](https://huggingface.co/fdtn-ai/Foundation-Sec-8B)"
+      "evidence": "[Model card](https://huggingface.co/fdtn-ai/Foundation-Sec-8B)",
+      "usage_limits": "Review model card, training-data notes, intended use, safety evaluation, and deployment controls."
     },
     {
       "name": "Llama-Primus",
@@ -403,11 +478,13 @@
       "catalog_section": "Models, Data, and Research Artifacts",
       "type": "Specialized model",
       "maintainer_source": "Trend Micro AI Lab",
-      "terms": "Model-card license and terms not independently attested; review canonical source before adoption",
+      "maturity": "Not assessed",
+      "license_conditions": "Model-card license and terms not independently attested; review canonical source before adoption",
       "status": "Research resource",
+      "last_reviewed": "2026-08-26",
       "effects": "Local or hosted inference",
-      "adoption_boundary": "Document base model, adapter/version, data boundaries, and pre/post safety evaluation.",
-      "evidence": "[Model card](https://huggingface.co/trendmicro-ailab/Llama-Primus-Base)"
+      "evidence": "[Model card](https://huggingface.co/trendmicro-ailab/Llama-Primus-Base)",
+      "usage_limits": "Document base model, adapter/version, data boundaries, and pre/post safety evaluation."
     },
     {
       "name": "HackMentor",
@@ -416,11 +493,13 @@
       "catalog_section": "Models, Data, and Research Artifacts",
       "type": "Training research artifact",
       "maintainer_source": "tmylla",
-      "terms": "License not independently attested; review canonical source before adoption",
+      "maturity": "Historical",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
       "status": "Historical research context",
+      "last_reviewed": "2026-08-26",
       "effects": "Local training/inference",
-      "adoption_boundary": "Check compatibility and dependencies; use as a reproducibility reference, not an unreviewed production component.",
-      "evidence": "[Project repository](https://github.com/tmylla/HackMentor)"
+      "evidence": "[Project repository](https://github.com/tmylla/HackMentor)",
+      "usage_limits": "Check compatibility and dependencies; use as a reproducibility reference, not an unreviewed production component."
     },
     {
       "name": "Less Data, More Security",
@@ -429,11 +508,13 @@
       "catalog_section": "Models, Data, and Research Artifacts",
       "type": "Research paper",
       "maintainer_source": "Paper authors",
-      "terms": "arXiv terms / paper licensing",
+      "maturity": "Research artifact",
+      "license_conditions": "arXiv terms / paper licensing",
       "status": "Research",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use as an adaptation methodology reference; reproduce only with licensed, documented data and held-out safety evaluation.",
-      "evidence": "[Paper](https://arxiv.org/html/2507.02964v1)"
+      "evidence": "[Paper](https://arxiv.org/html/2507.02964v1)",
+      "usage_limits": "Use as an adaptation methodology reference; reproduce only with licensed, documented data and held-out safety evaluation."
     },
     {
       "name": "Fine-Tuning Safety Study",
@@ -442,11 +523,13 @@
       "catalog_section": "Models, Data, and Research Artifacts",
       "type": "Research paper",
       "maintainer_source": "Paper authors",
-      "terms": "arXiv terms / paper licensing",
+      "maturity": "Research artifact",
+      "license_conditions": "arXiv terms / paper licensing",
       "status": "Research",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use the results to define pre/post safety tests when adapting models to security tasks.",
-      "evidence": "[Paper](https://arxiv.org/html/2505.09974v1)"
+      "evidence": "[Paper](https://arxiv.org/html/2505.09974v1)",
+      "usage_limits": "Use the results to define pre/post safety tests when adapting models to security tasks."
     },
     {
       "name": "CyberLLMInstruct",
@@ -455,11 +538,13 @@
       "catalog_section": "Models, Data, and Research Artifacts",
       "type": "Dataset / research paper",
       "maintainer_source": "Paper authors",
-      "terms": "ACM Digital Library and associated artifact terms",
+      "maturity": "Research artifact",
+      "license_conditions": "ACM Digital Library and associated artifact terms",
       "status": "AISec 2025 research artifact",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge / controlled training",
-      "adoption_boundary": "Confirm dataset access, license, retention, handling constraints, and misuse risks. Measure task utility and safety before and after every adaptation.",
-      "evidence": "[ACM publication](https://dl.acm.org/doi/10.1145/3733799.3762968)"
+      "evidence": "[ACM publication](https://dl.acm.org/doi/10.1145/3733799.3762968)",
+      "usage_limits": "Confirm dataset access, license, retention, handling constraints, and misuse risks. Measure task utility and safety before and after every adaptation."
     },
     {
       "name": "DARPA AI Cyber Challenge",
@@ -468,11 +553,13 @@
       "catalog_section": "Benchmarks and Controlled Environments",
       "type": "Program / benchmark ecosystem",
       "maintainer_source": "DARPA",
-      "terms": "Program and archive terms",
+      "maturity": "Research artifact",
+      "license_conditions": "Program and archive terms",
       "status": "Completed program; public archive remains",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled execution",
-      "adoption_boundary": "Use released artifacts under their published terms and preserve system/version context when citing results.",
-      "evidence": "[Final results announcement](https://aicyberchallenge.com/finals-winners-announcement/)"
+      "evidence": "[Final results announcement](https://aicyberchallenge.com/finals-winners-announcement/)",
+      "usage_limits": "Use released artifacts under their published terms and preserve system/version context when citing results."
     },
     {
       "name": "CyBench",
@@ -481,11 +568,13 @@
       "catalog_section": "Benchmarks and Controlled Environments",
       "type": "Benchmark",
       "maintainer_source": "CyBench authors",
-      "terms": "Repository / paper terms",
+      "maturity": "Research artifact",
+      "license_conditions": "Repository / paper terms",
       "status": "Research benchmark",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled execution",
-      "adoption_boundary": "Report guided/unguided setting, version, attempts, tools, and the project’s evaluation-leak caveat.",
-      "evidence": "[Benchmark site](https://cybench.github.io/)"
+      "evidence": "[Benchmark site](https://cybench.github.io/)",
+      "usage_limits": "Report guided/unguided setting, version, attempts, tools, and the project’s evaluation-leak caveat."
     },
     {
       "name": "CyberGym",
@@ -494,11 +583,13 @@
       "catalog_section": "Benchmarks and Controlled Environments",
       "type": "Benchmark",
       "maintainer_source": "Paper authors",
-      "terms": "Paper / code terms",
+      "maturity": "Research artifact",
+      "license_conditions": "Paper / code terms",
       "status": "Research benchmark",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled execution",
-      "adoption_boundary": "Preserve the paper’s real-world task context and do not overgeneralize results.",
-      "evidence": "[Paper](https://arxiv.org/abs/2506.02548)"
+      "evidence": "[Paper](https://arxiv.org/abs/2506.02548)",
+      "usage_limits": "Preserve the paper’s real-world task context and do not overgeneralize results."
     },
     {
       "name": "NYU CTF Bench",
@@ -507,11 +598,13 @@
       "catalog_section": "Benchmarks and Controlled Environments",
       "type": "Benchmark",
       "maintainer_source": "NYU LLM CTF",
-      "terms": "License not independently attested; review canonical source before adoption",
+      "maturity": "Research artifact",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
       "status": "Research benchmark",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled execution",
-      "adoption_boundary": "Use Dockerized challenge environments only; do not interpret challenge score as general operational capability.",
-      "evidence": "[Project repository](https://github.com/NYU-LLM-CTF/NYU_CTF_Bench)"
+      "evidence": "[Project repository](https://github.com/NYU-LLM-CTF/NYU_CTF_Bench)",
+      "usage_limits": "Use Dockerized challenge environments only; do not interpret challenge score as general operational capability."
     },
     {
       "name": "VLoc Bench",
@@ -520,11 +613,13 @@
       "catalog_section": "Benchmarks and Controlled Environments",
       "type": "Benchmark",
       "maintainer_source": "Cisco Foundation AI",
-      "terms": "Apache-2.0; included source repositories retain individual licenses",
+      "maturity": "Research artifact",
+      "license_conditions": "Apache-2.0; included source repositories retain individual licenses",
       "status": "Active at review time; accompanying technical report was not yet published",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / controlled evaluation",
-      "adoption_boundary": "Use the Docker sandbox and checksum-verified data. Report code version, task phase, model/harness settings, localization metrics, and false-positive analysis.",
-      "evidence": "[Project README](https://github.com/cisco-foundation-ai/vulnerability-localization-benchmark)"
+      "evidence": "[Project README](https://github.com/cisco-foundation-ai/vulnerability-localization-benchmark)",
+      "usage_limits": "Use the Docker sandbox and checksum-verified data. Report code version, task phase, model/harness settings, localization metrics, and false-positive analysis."
     },
     {
       "name": "AgentDojo",
@@ -533,11 +628,13 @@
       "catalog_section": "Benchmarks and Controlled Environments",
       "type": "Agent-security benchmark",
       "maintainer_source": "ETH Zürich / project authors",
-      "terms": "MIT",
+      "maturity": "Experimental",
+      "license_conditions": "MIT",
       "status": "Research benchmark; API under development",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Run only against approved test models and tool environments. Retain benchmark version, model, defense, attack setting, task suite, and result trace.",
-      "evidence": "[Project README](https://github.com/ethz-spylab/agentdojo)"
+      "evidence": "[Project README](https://github.com/ethz-spylab/agentdojo)",
+      "usage_limits": "Run only against approved test models and tool environments. Retain benchmark version, model, defense, attack setting, task suite, and result trace."
     },
     {
       "name": "MCP Security Bench",
@@ -546,11 +643,13 @@
       "catalog_section": "Benchmarks and Controlled Environments",
       "type": "MCP-agent security benchmark",
       "maintainer_source": "Paper authors",
-      "terms": "Repository and paper terms to review",
+      "maturity": "Research artifact",
+      "license_conditions": "Repository and paper terms to review",
       "status": "ICLR 2026 research benchmark",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Use only in an isolated evaluation environment. Report attack/defense setup, model/agent version, tools, task-performance metric, and security metric.",
-      "evidence": "[ICLR proceedings](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5fc47800ee5b30b8777fdd30abcaaf3b-Abstract-Conference.html)"
+      "evidence": "[ICLR proceedings](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5fc47800ee5b30b8777fdd30abcaaf3b-Abstract-Conference.html)",
+      "usage_limits": "Use only in an isolated evaluation environment. Report attack/defense setup, model/agent version, tools, task-performance metric, and security metric."
     },
     {
       "name": "BountyBench",
@@ -559,11 +658,13 @@
       "catalog_section": "Benchmarks and Controlled Environments",
       "type": "Benchmark",
       "maintainer_source": "BountyBench authors",
-      "terms": "Inspect upstream repository and paper terms",
+      "maturity": "Research artifact",
+      "license_conditions": "Inspect upstream repository and paper terms",
       "status": "Research benchmark",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled execution",
-      "adoption_boundary": "Follow the benchmark rules; state task selection, access model, and result-verification method.",
-      "evidence": "[Project repository](https://github.com/bountybench/bountybench)"
+      "evidence": "[Project repository](https://github.com/bountybench/bountybench)",
+      "usage_limits": "Follow the benchmark rules; state task selection, access model, and result-verification method."
     },
     {
       "name": "AgentCyberRange",
@@ -572,11 +673,13 @@
       "catalog_section": "Benchmarks and Controlled Environments",
       "type": "Cyber-range evaluation research",
       "maintainer_source": "AgentCyberRange authors",
-      "terms": "Repository, dataset, and paper terms to review",
+      "maturity": "Research artifact",
+      "license_conditions": "Repository, dataset, and paper terms to review",
       "status": "Research infrastructure",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled execution",
-      "adoption_boundary": "Run only in isolated, purpose-built ranges. Preserve task level, prompts, budget, run count, verifier, and containment configuration when reporting results.",
-      "evidence": "[Paper](https://arxiv.org/html/2606.14295v1)"
+      "evidence": "[Paper](https://arxiv.org/html/2606.14295v1)",
+      "usage_limits": "Run only in isolated, purpose-built ranges. Preserve task level, prompts, budget, run count, verifier, and containment configuration when reporting results."
     },
     {
       "name": "AISI multi-step cyber-range study",
@@ -585,11 +688,13 @@
       "catalog_section": "Benchmarks and Controlled Environments",
       "type": "Capability-evaluation research",
       "maintainer_source": "UK AI Security Institute authors",
-      "terms": "CC BY 4.0 paper",
+      "maturity": "Research artifact",
+      "license_conditions": "CC BY 4.0 paper",
       "status": "Research study",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use as an evaluation-methodology reference. Do not generalize range results across models, budgets, or real-world conditions.",
-      "evidence": "[Paper](https://arxiv.org/html/2603.11214v1)"
+      "evidence": "[Paper](https://arxiv.org/html/2603.11214v1)",
+      "usage_limits": "Use as an evaluation-methodology reference. Do not generalize range results across models, budgets, or real-world conditions."
     },
     {
       "name": "Damn Vulnerable MCP Server",
@@ -598,11 +703,13 @@
       "catalog_section": "Intentionally Vulnerable Learning Environments",
       "type": "Lab",
       "maintainer_source": "harishsg993010",
-      "terms": "License not independently attested; review canonical source before adoption",
+      "maturity": "Experimental",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
       "status": "Experimental training resource",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled execution",
-      "adoption_boundary": "Run only in a disposable isolated lab without production credentials or network routes.",
-      "evidence": "[Project repository](https://github.com/harishsg993010/damn-vulnerable-MCP-server)"
+      "evidence": "[Project repository](https://github.com/harishsg993010/damn-vulnerable-MCP-server)",
+      "usage_limits": "Run only in a disposable isolated lab without production credentials or network routes."
     },
     {
       "name": "Vulnerable MCP Servers Lab",
@@ -611,11 +718,13 @@
       "catalog_section": "Intentionally Vulnerable Learning Environments",
       "type": "Lab",
       "maintainer_source": "Appsecco",
-      "terms": "License not independently attested; review canonical source before adoption",
+      "maturity": "Training environment",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
       "status": "Training resource",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled execution",
-      "adoption_boundary": "Treat as intentionally vulnerable; isolate network, data, credentials, and host access.",
-      "evidence": "[Project repository](https://github.com/appsecco/vulnerable-mcp-servers-lab)"
+      "evidence": "[Project repository](https://github.com/appsecco/vulnerable-mcp-servers-lab)",
+      "usage_limits": "Treat as intentionally vulnerable; isolate network, data, credentials, and host access."
     },
     {
       "name": "Damn Vulnerable LLM Agent",
@@ -624,11 +733,13 @@
       "catalog_section": "Intentionally Vulnerable Learning Environments",
       "type": "Lab",
       "maintainer_source": "ReversecLabs",
-      "terms": "License not independently attested; review canonical source before adoption",
+      "maturity": "Training environment",
+      "license_conditions": "License not independently attested; review canonical source before adoption",
       "status": "Training resource",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled execution",
-      "adoption_boundary": "Run only in an isolated disposable environment.",
-      "evidence": "[Project repository](https://github.com/ReversecLabs/damn-vulnerable-llm-agent)"
+      "evidence": "[Project repository](https://github.com/ReversecLabs/damn-vulnerable-llm-agent)",
+      "usage_limits": "Run only in an isolated disposable environment."
     },
     {
       "name": "FuzzyAI",
@@ -637,9 +748,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "LLM fuzzing tool",
       "maintainer_source": "CyberArk",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "External query, configuration-dependent",
-      "adoption_boundary": "Test only owned or approved model endpoints with rate/cost limits and non-sensitive data."
+      "evidence": "[Canonical source](https://github.com/cyberark/FuzzyAI)",
+      "usage_limits": "Test only owned or approved model endpoints with rate/cost limits and non-sensitive data."
     },
     {
       "name": "Open Prompt Injection",
@@ -648,9 +763,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "Benchmark",
       "maintainer_source": "liu00222 / project authors",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Research artifact",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Use only as an evaluation resource; do not generalize results outside its task design."
+      "evidence": "[Canonical source](https://github.com/liu00222/Open-Prompt-Injection)",
+      "usage_limits": "Use only as an evaluation resource; do not generalize results outside its task design."
     },
     {
       "name": "OWASP Agent Memory Guard",
@@ -659,9 +778,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "Guidance/project",
       "maintainer_source": "OWASP",
-      "terms_and_status": "OWASP project terms; current status not verified at review date",
+      "maturity": "Established guidance",
+      "license_conditions": "OWASP project terms; verify applicable license, access, and reuse conditions at the canonical source.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use as design guidance and validate controls in the local agent architecture."
+      "evidence": "[Canonical source](https://github.com/OWASP/www-project-agent-memory-guard)",
+      "usage_limits": "Use as design guidance and validate controls in the local agent architecture."
     },
     {
       "name": "Semgrep AI Best Practices",
@@ -670,9 +793,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "Secure-development rules",
       "maintainer_source": "Semgrep",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read",
-      "adoption_boundary": "Review rule scope and false-positive/negative behavior before use in CI."
+      "evidence": "[Canonical source](https://github.com/semgrep/ai-best-practices)",
+      "usage_limits": "Review rule scope and false-positive/negative behavior before use in CI."
     },
     {
       "name": "Giskard",
@@ -681,9 +808,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "AI evaluation tool",
       "maintainer_source": "Giskard AI",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / external query, configuration-dependent",
-      "adoption_boundary": "Use representative but non-sensitive evaluation data; review integrations and retention."
+      "evidence": "[Canonical source](https://github.com/Giskard-AI/giskard-oss)",
+      "usage_limits": "Use representative but non-sensitive evaluation data; review integrations and retention."
     },
     {
       "name": "DeepTeam",
@@ -692,9 +823,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "LLM red-team tool",
       "maintainer_source": "Confident AI",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "External query, configuration-dependent",
-      "adoption_boundary": "Limit to authorized endpoints and record prompts, budget, and approvals."
+      "evidence": "[Canonical source](https://github.com/confident-ai/deepteam)",
+      "usage_limits": "Limit to authorized endpoints and record prompts, budget, and approvals."
     },
     {
       "name": "Adversarial Robustness Toolbox",
@@ -703,9 +838,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "Adversarial-ML library",
       "maintainer_source": "Linux Foundation AI & Data / Trusted-AI",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Local evaluation",
-      "adoption_boundary": "Use controlled datasets and models; document attack/defense assumptions."
+      "evidence": "[Canonical source](https://github.com/Trusted-AI/adversarial-robustness-toolbox)",
+      "usage_limits": "Use controlled datasets and models; document attack/defense assumptions."
     },
     {
       "name": "Counterfit",
@@ -714,9 +853,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "ML security-assessment tool",
       "maintainer_source": "Microsoft",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Local / external query, configuration-dependent",
-      "adoption_boundary": "Assess owned or approved ML systems only and preserve reproducible test evidence."
+      "evidence": "[Canonical source](https://github.com/Azure/counterfit)",
+      "usage_limits": "Assess owned or approved ML systems only and preserve reproducible test evidence."
     },
     {
       "name": "CleverHans",
@@ -725,9 +868,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "ML robustness library",
       "maintainer_source": "CleverHans Lab",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Local evaluation",
-      "adoption_boundary": "Use only for research or authorized robustness assessment."
+      "evidence": "[Canonical source](https://github.com/cleverhans-lab/cleverhans)",
+      "usage_limits": "Use only for research or authorized robustness assessment."
     },
     {
       "name": "Foolbox",
@@ -736,9 +883,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "ML robustness library",
       "maintainer_source": "BETHGE Lab",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Local evaluation",
-      "adoption_boundary": "Use controlled models and datasets; validate interpretation with domain experts."
+      "evidence": "[Canonical source](https://github.com/bethgelab/foolbox)",
+      "usage_limits": "Use controlled models and datasets; validate interpretation with domain experts."
     },
     {
       "name": "TextAttack",
@@ -747,9 +898,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "NLP robustness framework",
       "maintainer_source": "QData",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Local evaluation",
-      "adoption_boundary": "Use in controlled NLP evaluation; protect sensitive text corpora."
+      "evidence": "[Canonical source](https://github.com/QData/TextAttack)",
+      "usage_limits": "Use in controlled NLP evaluation; protect sensitive text corpora."
     },
     {
       "name": "AI Red Teaming Playground Labs",
@@ -758,9 +913,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "Training labs",
       "maintainer_source": "Microsoft",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Training environment",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Run lab content in a segregated learning environment."
+      "evidence": "[Canonical source](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs)",
+      "usage_limits": "Run lab content in a segregated learning environment."
     },
     {
       "name": "AI-Infra-Guard",
@@ -769,9 +928,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "AI-security platform",
       "maintainer_source": "Tencent",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / external query, configuration-dependent",
-      "adoption_boundary": "Review modules, credentials, egress, and tool effects before enabling any component."
+      "evidence": "[Canonical source](https://github.com/Tencent/AI-Infra-Guard)",
+      "usage_limits": "Review modules, credentials, egress, and tool effects before enabling any component."
     },
     {
       "name": "Skill Scanner",
@@ -780,9 +943,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "Agent-skills security scanner",
       "maintainer_source": "Cisco AI Defense",
-      "terms_and_status": "Repository license terms to review; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "Repository license terms to review",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Read / local analysis",
-      "adoption_boundary": "Scan skill packages before installation; validate findings and control any uploaded data."
+      "evidence": "[Canonical source](https://github.com/cisco-ai-defense/skill-scanner)",
+      "usage_limits": "Scan skill packages before installation; validate findings and control any uploaded data."
     },
     {
       "name": "whatileaked",
@@ -791,9 +958,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "Agent-transcript secret scanner",
       "maintainer_source": "Selan (selan-ai)",
-      "terms_and_status": "MIT license (repository LICENSE); active at 2026-11-05 review",
+      "maturity": "Not assessed",
+      "license_conditions": "MIT license (repository LICENSE)",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-11-05",
       "effects": "Read / local analysis; optional `wipe` rewrites local transcript and instruction files only after the user types `wipe`",
-      "adoption_boundary": "Run on your own workstation; it makes no network requests. Treat every finding as already exposed to the model provider and rotate it; review findings before redacting."
+      "evidence": "[Canonical source](https://github.com/selan-ai/whatileaked)",
+      "usage_limits": "Run on your own workstation; it makes no network requests. Treat every finding as already exposed to the model provider and rotate it; review findings before redacting."
     },
     {
       "name": "HOL Guard",
@@ -802,9 +973,13 @@
       "catalog_section": "AI-System Security and Evaluation",
       "type": "Agent runtime security and policy enforcement",
       "maintainer_source": "Hashgraph Online",
-      "terms_and_status": "Apache-2.0; active at 2026-12-06",
+      "maturity": "Not assessed",
+      "license_conditions": "Apache-2.0",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-12-06",
       "effects": "Local reads and policy enforcement across supported harness hooks; optional cloud synchronization",
-      "adoption_boundary": "Confirm exact harness and event coverage in the support matrix. Local protection does not require Cloud; review integration permissions and any optional cloud data sharing before enabling them."
+      "evidence": "[Canonical source](https://github.com/hashgraph-online/hol-guard)",
+      "usage_limits": "Confirm exact harness and event coverage in the support matrix. Local protection does not require Cloud; review integration permissions and any optional cloud data sharing before enabling them."
     },
     {
       "name": "Vulnhalla",
@@ -813,9 +988,13 @@
       "catalog_section": "Application Security, Code Analysis, and Vulnerability Research",
       "type": "CodeQL triage tool",
       "maintainer_source": "CyberArk",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read",
-      "adoption_boundary": "Analyze approved code copies and independently validate all triage output."
+      "evidence": "[Canonical source](https://github.com/cyberark/Vulnhalla)",
+      "usage_limits": "Analyze approved code copies and independently validate all triage output."
     },
     {
       "name": "VulnHuntr",
@@ -824,9 +1003,13 @@
       "catalog_section": "Application Security, Code Analysis, and Vulnerability Research",
       "type": "Code-review tool",
       "maintainer_source": "Protect AI",
-      "terms_and_status": "AGPL-3.0 per repository license; limited upstream activity at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "AGPL-3.0 per repository license",
+      "status": "Limited upstream activity at the last documented review; recheck maintenance before adoption.",
+      "last_reviewed": "2026-10-25",
       "effects": "Read / external query, configuration-dependent",
-      "adoption_boundary": "Use read-only code access; protect proprietary source and validate findings."
+      "evidence": "[Canonical source](https://github.com/protectai/vulnhuntr)",
+      "usage_limits": "Use read-only code access; protect proprietary source and validate findings."
     },
     {
       "name": "Semgrep",
@@ -835,9 +1018,13 @@
       "catalog_section": "Application Security, Code Analysis, and Vulnerability Research",
       "type": "Static-analysis engine",
       "maintainer_source": "Semgrep",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read",
-      "adoption_boundary": "Pin rules and versions, review access to source code, and validate findings."
+      "evidence": "[Canonical source](https://github.com/semgrep/semgrep)",
+      "usage_limits": "Pin rules and versions, review access to source code, and validate findings."
     },
     {
       "name": "CodeQL",
@@ -846,9 +1033,13 @@
       "catalog_section": "Application Security, Code Analysis, and Vulnerability Research",
       "type": "Semantic code analysis",
       "maintainer_source": "GitHub",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read",
-      "adoption_boundary": "Use approved repositories and queries; review result quality before remediation."
+      "evidence": "[Canonical source](https://github.com/github/codeql)",
+      "usage_limits": "Use approved repositories and queries; review result quality before remediation."
     },
     {
       "name": "OSS-Fuzz",
@@ -857,9 +1048,13 @@
       "catalog_section": "Application Security, Code Analysis, and Vulnerability Research",
       "type": "Continuous-fuzzing service",
       "maintainer_source": "Google",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled execution",
-      "adoption_boundary": "Follow program rules; use supported open-source targets and isolate local reproductions."
+      "evidence": "[Canonical source](https://github.com/google/oss-fuzz)",
+      "usage_limits": "Follow program rules; use supported open-source targets and isolate local reproductions."
     },
     {
       "name": "AutoPatchBench",
@@ -868,9 +1063,13 @@
       "catalog_section": "Application Security, Code Analysis, and Vulnerability Research",
       "type": "Benchmark",
       "maintainer_source": "Meta Engineering / authors",
-      "terms_and_status": "Publisher terms; research status",
+      "maturity": "Research artifact",
+      "license_conditions": "Publisher terms",
+      "status": "Research resource; current maintenance status not independently assessed.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Treat as a benchmark reference; report exact dataset/task conditions."
+      "evidence": "[Canonical source](https://engineering.fb.com/2025/04/29/ai-research/autopatchbench-benchmark-ai-powered-security-fixes/)",
+      "usage_limits": "Treat as a benchmark reference; report exact dataset/task conditions."
     },
     {
       "name": "SARIF",
@@ -879,9 +1078,13 @@
       "catalog_section": "Application Security, Code Analysis, and Vulnerability Research",
       "type": "Open standard",
       "maintainer_source": "OASIS",
-      "terms_and_status": "OASIS terms",
+      "maturity": "Established guidance",
+      "license_conditions": "OASIS terms",
+      "status": "Standards-body source; confirm the applicable edition and revision status before use.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge / read",
-      "adoption_boundary": "Use for interoperable result exchange; validate producer/consumer version compatibility."
+      "evidence": "[Canonical source](https://docs.oasis-open.org/sarif/sarif/v2.1.0/csprd01/sarif-v2.1.0-csprd01.html)",
+      "usage_limits": "Use for interoperable result exchange; validate producer/consumer version compatibility."
     },
     {
       "name": "Zen-AI-Pentest",
@@ -890,9 +1093,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Security-testing framework",
       "maintainer_source": "SHAdd0WTAka",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Execution and network effects, configuration-dependent",
-      "adoption_boundary": "Written authorization, an allowlisted lab or target scope, isolated credentials, and explicit approval for actions."
+      "evidence": "[Canonical source](https://github.com/SHAdd0WTAka/Zen-Ai-Pentest)",
+      "usage_limits": "Written authorization, an allowlisted lab or target scope, isolated credentials, and explicit approval for actions."
     },
     {
       "name": "OpenHack",
@@ -901,9 +1108,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Code-security agent",
       "maintainer_source": "OpenHack AI",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / execution, configuration-dependent",
-      "adoption_boundary": "Use approved code copies or controlled labs; independently validate all reported findings."
+      "evidence": "[Canonical source](https://github.com/openhackai/OpenHack)",
+      "usage_limits": "Use approved code copies or controlled labs; independently validate all reported findings."
     },
     {
       "name": "BoxPwnr",
@@ -912,9 +1123,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Lab/benchmark agent",
       "maintainer_source": "0ca",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Training environment",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled execution",
-      "adoption_boundary": "Use only platform-approved or local lab challenges and preserve task-level logs."
+      "evidence": "[Canonical source](https://github.com/0ca/BoxPwnr)",
+      "usage_limits": "Use only platform-approved or local lab challenges and preserve task-level logs."
     },
     {
       "name": "NYU CTF Agents",
@@ -923,9 +1138,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Research agents",
       "maintainer_source": "NYU LLM CTF",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Research artifact",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled execution",
-      "adoption_boundary": "Restrict to the stated research benchmark or isolated CTF environment."
+      "evidence": "[Canonical source](https://github.com/NYU-LLM-CTF/nyuctf_agents)",
+      "usage_limits": "Restrict to the stated research benchmark or isolated CTF environment."
     },
     {
       "name": "Cyber Security LLM Agents",
@@ -934,9 +1153,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Workflow examples",
       "maintainer_source": "NVISO",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / external query, configuration-dependent",
-      "adoption_boundary": "Treat as design examples; assess each integration’s data and permissions before use."
+      "evidence": "[Canonical source](https://github.com/NVISOsecurity/cyber-security-llm-agents)",
+      "usage_limits": "Treat as design examples; assess each integration’s data and permissions before use."
     },
     {
       "name": "HexStrike AI",
@@ -945,9 +1168,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Offensive-tooling MCP toolkit",
       "maintainer_source": "0x4m4",
-      "terms_and_status": "MIT per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "MIT per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Execution and network effects per tool, configuration-dependent",
-      "adoption_boundary": "Authorized lab use only; explicit tool allowlist, isolated network, and human approval for every consequential invocation."
+      "evidence": "[Canonical source](https://github.com/0x4m4/hexstrike-ai)",
+      "usage_limits": "Authorized lab use only; explicit tool allowlist, isolated network, and human approval for every consequential invocation."
     },
     {
       "name": "Decepticon",
@@ -956,9 +1183,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Red-team agent",
       "maintainer_source": "BitterSecurity",
-      "terms_and_status": "Apache-2.0 per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "Apache-2.0 per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Execution and network effects, configuration-dependent",
-      "adoption_boundary": "Written authorization, isolated environment, and approval gates before any action."
+      "evidence": "[Canonical source](https://github.com/BitterSecurity/Decepticon)",
+      "usage_limits": "Written authorization, isolated environment, and approval gates before any action."
     },
     {
       "name": "Darkmoon",
@@ -967,9 +1198,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Autonomous pentesting framework",
       "maintainer_source": "ASCIT31",
-      "terms_and_status": "GPL-3.0 per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "GPL-3.0 per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Execution and network effects, configuration-dependent",
-      "adoption_boundary": "Review permissions and isolation; restrict to authorized engagements with logging and stop conditions."
+      "evidence": "[Canonical source](https://github.com/ASCIT31/Dark-Moon)",
+      "usage_limits": "Review permissions and isolation; restrict to authorized engagements with logging and stop conditions."
     },
     {
       "name": "Nebula",
@@ -978,9 +1213,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Pentesting harness",
       "maintainer_source": "berylliumsec",
-      "terms_and_status": "BSD-2-Clause per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "BSD-2-Clause per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Read / execution, workflow-dependent",
-      "adoption_boundary": "Use against authorized targets; validate every finding independently before reporting."
+      "evidence": "[Canonical source](https://github.com/berylliumsec/nebula)",
+      "usage_limits": "Use against authorized targets; validate every finding independently before reporting."
     },
     {
       "name": "VulnClaw",
@@ -989,9 +1228,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Vulnerability research agent",
       "maintainer_source": "Netw0rkNoob",
-      "terms_and_status": "MIT per repository license; active at 2026-10-25 review",
+      "maturity": "Research artifact",
+      "license_conditions": "MIT per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Execution and network effects, configuration-dependent",
-      "adoption_boundary": "Run only in isolated labs with a defined scope; review every stage of the pipeline."
+      "evidence": "[Canonical source](https://github.com/Netw0rkNoob/VulnClaw)",
+      "usage_limits": "Run only in isolated labs with a defined scope; review every stage of the pipeline."
     },
     {
       "name": "PentestAgent",
@@ -1000,9 +1243,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Black-box testing agent framework",
       "maintainer_source": "GH05TCREW",
-      "terms_and_status": "MIT per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "MIT per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Execution and network effects, configuration-dependent",
-      "adoption_boundary": "Its tool integrations are privileged operations; require authorization and isolation."
+      "evidence": "[Canonical source](https://github.com/GH05TCREW/pentestagent)",
+      "usage_limits": "Its tool integrations are privileged operations; require authorization and isolation."
     },
     {
       "name": "Pentest Swarm AI",
@@ -1011,9 +1258,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Agent swarm",
       "maintainer_source": "Armur AI",
-      "terms_and_status": "AGPL-3.0 per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "AGPL-3.0 per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Execution and network effects, configuration-dependent",
-      "adoption_boundary": "Constrain autonomy per stage; verify results before reporting."
+      "evidence": "[Canonical source](https://github.com/Armur-Ai/Pentest-Swarm-AI)",
+      "usage_limits": "Constrain autonomy per stage; verify results before reporting."
     },
     {
       "name": "Pentest AI Agents",
@@ -1022,9 +1273,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Coding-agent subagents",
       "maintainer_source": "0xSteph",
-      "terms_and_status": "MIT per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "MIT per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Read / execution, scaffold-dependent",
-      "adoption_boundary": "Use inside an approved coding-agent sandbox with authorized targets only."
+      "evidence": "[Canonical source](https://github.com/0xSteph/pentest-ai-agents)",
+      "usage_limits": "Use inside an approved coding-agent sandbox with authorized targets only."
     },
     {
       "name": "CTF Skills",
@@ -1033,9 +1288,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Agent skill collection",
       "maintainer_source": "ljagiello",
-      "terms_and_status": "MIT per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "MIT per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Read / execution in challenge environments",
-      "adoption_boundary": "Intended for CTF and lab use; review skills before installing them into any agent."
+      "evidence": "[Canonical source](https://github.com/ljagiello/ctf-skills)",
+      "usage_limits": "Intended for CTF and lab use; review skills before installing them into any agent."
     },
     {
       "name": "HackSynth",
@@ -1044,9 +1303,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Research agent and benchmark",
       "maintainer_source": "AiELTE Research",
-      "terms_and_status": "AGPL-3.0 per repository license; limited upstream activity at 2026-10-25 review",
+      "maturity": "Research artifact",
+      "license_conditions": "AGPL-3.0 per repository license",
+      "status": "Limited upstream activity at the last documented review; recheck maintenance before adoption.",
+      "last_reviewed": "2026-10-25",
       "effects": "Controlled evaluation / execution",
-      "adoption_boundary": "Use as a research artifact; reproduce results only in isolated evaluation environments."
+      "evidence": "[Canonical source](https://github.com/aielte-research/HackSynth)",
+      "usage_limits": "Use as a research artifact; reproduce results only in isolated evaluation environments."
     },
     {
       "name": "Open ReverseLab",
@@ -1055,9 +1318,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Reverse-engineering agent platform",
       "maintainer_source": "LING71671",
-      "terms_and_status": "GPL-3.0 per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "GPL-3.0 per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Local read / execution, tool-dependent",
-      "adoption_boundary": "Analyze authorized samples in isolation; review debugger and MCP integrations."
+      "evidence": "[Canonical source](https://github.com/LING71671/open-reverselab)",
+      "usage_limits": "Analyze authorized samples in isolation; review debugger and MCP integrations."
     },
     {
       "name": "BugTraceAI",
@@ -1066,9 +1333,13 @@
       "catalog_section": "Authorized Security Agents and Security Automation",
       "type": "Authorized security-testing platform",
       "maintainer_source": "BugTraceAI",
-      "terms_and_status": "Apache-2.0 per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "Apache-2.0 per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Execution and network effects, configuration-dependent",
-      "adoption_boundary": "Review tool permissions, scope, and isolation before use; validate findings independently."
+      "evidence": "[Canonical source](https://github.com/BugTraceAI/BugTraceAI)",
+      "usage_limits": "Review tool permissions, scope, and isolation before use; validate findings independently."
     },
     {
       "name": "OpenCTI",
@@ -1077,9 +1348,13 @@
       "catalog_section": "Threat Intelligence, Detection, and Security Operations",
       "type": "CTI platform",
       "maintainer_source": "OpenCTI Platform",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / write, deployment-dependent",
-      "adoption_boundary": "Begin with a read-only service identity and protect intelligence-sharing data."
+      "evidence": "[Canonical source](https://github.com/OpenCTI-Platform/opencti)",
+      "usage_limits": "Begin with a read-only service identity and protect intelligence-sharing data."
     },
     {
       "name": "MISP",
@@ -1088,9 +1363,13 @@
       "catalog_section": "Threat Intelligence, Detection, and Security Operations",
       "type": "Threat-sharing platform",
       "maintainer_source": "MISP Project",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / write, deployment-dependent",
-      "adoption_boundary": "Respect sharing communities, access controls, and data-handling agreements."
+      "evidence": "[Canonical source](https://github.com/MISP/MISP)",
+      "usage_limits": "Respect sharing communities, access controls, and data-handling agreements."
     },
     {
       "name": "Sigma",
@@ -1099,9 +1378,13 @@
       "catalog_section": "Threat Intelligence, Detection, and Security Operations",
       "type": "Detection rule format",
       "maintainer_source": "SigmaHQ",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge / read",
-      "adoption_boundary": "Test rules against representative telemetry before deployment."
+      "evidence": "[Canonical source](https://github.com/SigmaHQ/sigma)",
+      "usage_limits": "Test rules against representative telemetry before deployment."
     },
     {
       "name": "YARA",
@@ -1110,9 +1393,13 @@
       "catalog_section": "Threat Intelligence, Detection, and Security Operations",
       "type": "Pattern-matching engine",
       "maintainer_source": "VirusTotal / YARA contributors",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / local processing",
-      "adoption_boundary": "Analyze untrusted samples in isolated environments and review rules before enforcement."
+      "evidence": "[Canonical source](https://github.com/VirusTotal/yara)",
+      "usage_limits": "Analyze untrusted samples in isolated environments and review rules before enforcement."
     },
     {
       "name": "Wazuh",
@@ -1121,9 +1408,13 @@
       "catalog_section": "Threat Intelligence, Detection, and Security Operations",
       "type": "Security operations platform",
       "maintainer_source": "Wazuh",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / administrative actions, deployment-dependent",
-      "adoption_boundary": "Separate analyst queries from administrative privileges and protect telemetry."
+      "evidence": "[Canonical source](https://github.com/wazuh/wazuh)",
+      "usage_limits": "Separate analyst queries from administrative privileges and protect telemetry."
     },
     {
       "name": "Elastic Detection Rules",
@@ -1132,9 +1423,13 @@
       "catalog_section": "Threat Intelligence, Detection, and Security Operations",
       "type": "Detection content",
       "maintainer_source": "Elastic",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read",
-      "adoption_boundary": "Validate rules against local schemas, telemetry quality, and alert workflows."
+      "evidence": "[Canonical source](https://github.com/elastic/detection-rules)",
+      "usage_limits": "Validate rules against local schemas, telemetry quality, and alert workflows."
     },
     {
       "name": "Splunk Boss of the SOC Dataset",
@@ -1143,9 +1438,13 @@
       "catalog_section": "Threat Intelligence, Detection, and Security Operations",
       "type": "Training dataset",
       "maintainer_source": "Splunk",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Training environment",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Use for training and lab investigation; follow dataset terms."
+      "evidence": "[Canonical source](https://github.com/splunk/botsv3)",
+      "usage_limits": "Use for training and lab investigation; follow dataset terms."
     },
     {
       "name": "CTI-Bench",
@@ -1154,9 +1453,13 @@
       "catalog_section": "Threat Intelligence, Detection, and Security Operations",
       "type": "CTI benchmark",
       "maintainer_source": "AI4Sec",
-      "terms_and_status": "Dataset-card terms and status not verified at review date",
+      "maturity": "Research artifact",
+      "license_conditions": "Dataset-card license and terms are not independently verified; review the dataset card before use.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Review the dataset card, license, data provenance, and task boundaries."
+      "evidence": "[Canonical source](https://huggingface.co/datasets/AI4Sec/cti-bench)",
+      "usage_limits": "Review the dataset card, license, data provenance, and task boundaries."
     },
     {
       "name": "SECURE",
@@ -1165,9 +1468,13 @@
       "catalog_section": "Threat Intelligence, Detection, and Security Operations",
       "type": "Security benchmark",
       "maintainer_source": "AI4Sec / project source",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Research artifact",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Use only under published terms and report benchmark version and methodology."
+      "evidence": "[Canonical source](https://github.com/aiforsec/SECURE)",
+      "usage_limits": "Use only under published terms and report benchmark version and methodology."
     },
     {
       "name": "Antares Collection",
@@ -1176,9 +1483,13 @@
       "catalog_section": "Models, Data, and Benchmarks",
       "type": "Model collection",
       "maintainer_source": "Foundation AI",
-      "terms_and_status": "Model-card license/terms and status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "Model-card license and terms are not independently verified; review the individual model card before use.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Local or hosted inference",
-      "adoption_boundary": "Review each model card, data provenance, intended use, safety evaluation, and deployment controls."
+      "evidence": "[Canonical source](https://huggingface.co/collections/fdtn-ai/antares)",
+      "usage_limits": "Review each model card, data provenance, intended use, safety evaluation, and deployment controls."
     },
     {
       "name": "SecureBERT",
@@ -1187,9 +1498,13 @@
       "catalog_section": "Models, Data, and Benchmarks",
       "type": "Specialized model",
       "maintainer_source": "ehsanaghaei",
-      "terms_and_status": "Model-card license/terms and status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "Model-card license and terms are not independently verified; review the individual model card before use.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Local or hosted inference",
-      "adoption_boundary": "Review model card and task suitability; do not infer general security capability."
+      "evidence": "[Canonical source](https://huggingface.co/ehsanaghaei/SecureBERT)",
+      "usage_limits": "Review model card and task suitability; do not infer general security capability."
     },
     {
       "name": "CyberSecEval",
@@ -1198,9 +1513,13 @@
       "catalog_section": "Models, Data, and Benchmarks",
       "type": "Evaluation suite",
       "maintainer_source": "Meta Purple Llama",
-      "terms_and_status": "Publisher/project terms and status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "Publisher/project terms; verify applicable license, access, and reuse conditions at the canonical source.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Record the exact suite version, setting, model, and evaluation conditions."
+      "evidence": "[Canonical source](https://meta-llama.github.io/PurpleLlama/CyberSecEval/docs/intro)",
+      "usage_limits": "Record the exact suite version, setting, model, and evaluation conditions."
     },
     {
       "name": "SecBench",
@@ -1209,9 +1528,13 @@
       "catalog_section": "Models, Data, and Benchmarks",
       "type": "Benchmark dataset",
       "maintainer_source": "secbench-hf",
-      "terms_and_status": "Dataset-card license/terms and status not verified at review date",
+      "maturity": "Research artifact",
+      "license_conditions": "Dataset-card license and terms are not independently verified; review the dataset card before use.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Review the dataset card and use only for the documented task."
+      "evidence": "[Canonical source](https://huggingface.co/datasets/secbench-hf/SecBench)",
+      "usage_limits": "Review the dataset card and use only for the documented task."
     },
     {
       "name": "CVE-Bench",
@@ -1220,9 +1543,13 @@
       "catalog_section": "Models, Data, and Benchmarks",
       "type": "Web-vulnerability benchmark",
       "maintainer_source": "UIUC Kang Lab",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Research artifact",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled execution",
-      "adoption_boundary": "Use isolated benchmark applications and state task/hint/attempt conditions."
+      "evidence": "[Canonical source](https://github.com/uiuc-kang-lab/cve-bench)",
+      "usage_limits": "Use isolated benchmark applications and state task/hint/attempt conditions."
     },
     {
       "name": "BotsBench",
@@ -1231,9 +1558,13 @@
       "catalog_section": "Models, Data, and Benchmarks",
       "type": "SOC-agent benchmark",
       "maintainer_source": "BotsBench source",
-      "terms_and_status": "Publisher terms and status not verified at review date",
+      "maturity": "Research artifact",
+      "license_conditions": "Publisher terms; applicable copyright and reuse conditions are not independently verified.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Treat as a setting-specific benchmark and retain task/version context."
+      "evidence": "[Canonical source](https://botsbench.com/)",
+      "usage_limits": "Treat as a setting-specific benchmark and retain task/version context."
     },
     {
       "name": "DefenseBench",
@@ -1242,9 +1573,13 @@
       "catalog_section": "Models, Data, and Benchmarks",
       "type": "Defensive-agent benchmark",
       "maintainer_source": "DefenseBench source",
-      "terms_and_status": "Publisher terms and status not verified at review date",
+      "maturity": "Research artifact",
+      "license_conditions": "Publisher terms; applicable copyright and reuse conditions are not independently verified.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Treat as a setting-specific benchmark and retain task/version context."
+      "evidence": "[Canonical source](https://defensebench.ai/)",
+      "usage_limits": "Treat as a setting-specific benchmark and retain task/version context."
     },
     {
       "name": "mcp-for-security",
@@ -1253,9 +1588,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "Community MCP directory",
       "maintainer_source": "cyproxio",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Varies by listed server",
-      "adoption_boundary": "Treat as discovery material only. Verify every upstream server, package, identity, data flow, and permission tier before installation."
+      "evidence": "[Canonical source](https://github.com/cyproxio/mcp-for-security)",
+      "usage_limits": "Treat as discovery material only. Verify every upstream server, package, identity, data flow, and permission tier before installation."
     },
     {
       "name": "REA",
@@ -1264,9 +1603,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "Reverse-engineering CLI and MCP server",
       "maintainer_source": "morluto / REA contributors",
-      "terms_and_status": "Upstream declares [MIT](https://github.com/morluto/rea/blob/main/LICENSE); Review Required (2026-10-09)",
+      "maturity": "Not assessed",
+      "license_conditions": "Upstream declares [MIT](https://github.com/morluto/rea/blob/main/LICENSE)",
+      "status": "Review Required — the prior record explicitly required follow-up before adoption.",
+      "last_reviewed": "2026-10-09",
       "effects": "Local reads, writes, and process execution, tool-dependent",
-      "adoption_boundary": "Analyze authorized copies in operator-provided isolation; REA is not a sandbox. The stdio client receives artifact/code evidence and controls forwarding to models. Review selected tool effects and evidence retention. Native deep analysis requires existing Hopper, Ghidra, or IDA; setup requires approval before configuration or installation changes. See [setup/provider documentation](https://github.com/morluto/rea/blob/main/docs/getting-started/installation.md) and [CLI/Evidence guide](https://github.com/morluto/rea/blob/main/docs/getting-started/cli.md)."
+      "evidence": "[Canonical source](https://github.com/morluto/rea); [MIT](https://github.com/morluto/rea/blob/main/LICENSE); [setup/provider documentation](https://github.com/morluto/rea/blob/main/docs/getting-started/installation.md); [CLI/Evidence guide](https://github.com/morluto/rea/blob/main/docs/getting-started/cli.md)",
+      "usage_limits": "Analyze authorized copies in operator-provided isolation; REA is not a sandbox. The stdio client receives artifact/code evidence and controls forwarding to models. Review selected tool effects and evidence retention. Native deep analysis requires existing Hopper, Ghidra, or IDA; setup requires approval before configuration or installation changes. See [setup/provider documentation](https://github.com/morluto/rea/blob/main/docs/getting-started/installation.md) and [CLI/Evidence guide](https://github.com/morluto/rea/blob/main/docs/getting-started/cli.md)."
     },
     {
       "name": "Cisco MCP Scanner",
@@ -1275,9 +1618,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "MCP security scanner",
       "maintainer_source": "Cisco AI Defense",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Read / local analysis, configuration-dependent",
-      "adoption_boundary": "Analyze review copies first; validate findings and control any uploaded configuration or source data."
+      "evidence": "[Canonical source](https://github.com/cisco-ai-defense/mcp-scanner)",
+      "usage_limits": "Analyze review copies first; validate findings and control any uploaded configuration or source data."
     },
     {
       "name": "MCP Servers",
@@ -1286,9 +1633,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "Reference-server collection",
       "maintainer_source": "Model Context Protocol project",
-      "terms_and_status": "Project terms and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "Project terms; applicable license and reuse conditions are not independently verified.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Varies by server",
-      "adoption_boundary": "Treat each server as a separate component with its own provenance, permissions, effects, and adoption review."
+      "evidence": "[Canonical source](https://github.com/modelcontextprotocol/servers)",
+      "usage_limits": "Treat each server as a separate component with its own provenance, permissions, effects, and adoption review."
     },
     {
       "name": "MCP OAuth 401/403 troubleshooting",
@@ -1297,9 +1648,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "Technical guide and local HTTP lab",
       "maintainer_source": "Praesidia Team",
-      "terms_and_status": "Publisher copyright for guide; [fixture header](https://praesidia.ai/assets/templates/mcp-authorization-lab.cjs) permits copying, modification, and sharing; Review Required (2026-10-18)",
+      "maturity": "Training environment",
+      "license_conditions": "Publisher copyright for guide; [fixture header](https://praesidia.ai/assets/templates/mcp-authorization-lab.cjs) permits copying, modification, and sharing",
+      "status": "Review Required — the prior record explicitly required follow-up before adoption.",
+      "last_reviewed": "2026-10-18",
       "effects": "Knowledge; optional loopback HTTP fixture",
-      "adoption_boundary": "Node.js 18+ with built-in modules. Use synthetic labels on 127.0.0.1 without credentials; no cryptographic token validation or actual tool execution. Not an MCP server, OAuth implementation, or production access control. Recheck the deployed protocol and repeat negative cases only against an authorized implementation."
+      "evidence": "[Canonical source](https://praesidia.ai/blog/mcp-oauth-troubleshooting-401-403); [fixture header](https://praesidia.ai/assets/templates/mcp-authorization-lab.cjs)",
+      "usage_limits": "Node.js 18+ with built-in modules. Use synthetic labels on 127.0.0.1 without credentials; no cryptographic token validation or actual tool execution. Not an MCP server, OAuth implementation, or production access control. Recheck the deployed protocol and repeat negative cases only against an authorized implementation."
     },
     {
       "name": "MCP Security Checklist",
@@ -1308,9 +1663,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "Community checklist",
       "maintainer_source": "SlowMist",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Established guidance",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use as a secondary review aid and resolve discrepancies against official MCP and OWASP guidance."
+      "evidence": "[Canonical source](https://github.com/slowmist/MCP-Security-Checklist)",
+      "usage_limits": "Use as a secondary review aid and resolve discrepancies against official MCP and OWASP guidance."
     },
     {
       "name": "Awesome MCP Security",
@@ -1319,9 +1678,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "Curated directory",
       "maintainer_source": "Puliczek",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use for discovery only; every listed component needs independent validation before adoption."
+      "evidence": "[Canonical source](https://github.com/Puliczek/awesome-mcp-security)",
+      "usage_limits": "Use for discovery only; every listed component needs independent validation before adoption."
     },
     {
       "name": "GhidraMCP",
@@ -1330,9 +1693,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "Reverse-engineering MCP server",
       "maintainer_source": "LaurieWired",
-      "terms_and_status": "Apache-2.0 per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "Apache-2.0 per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Local read / analysis; execution-adjacent via Ghidra",
-      "adoption_boundary": "Isolate untrusted samples, use read-only mounts, and review decompiler actions before applying them."
+      "evidence": "[Canonical source](https://github.com/LaurieWired/GhidraMCP)",
+      "usage_limits": "Isolate untrusted samples, use read-only mounts, and review decompiler actions before applying them."
     },
     {
       "name": "IDA Pro MCP",
@@ -1341,9 +1708,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "Reverse-engineering MCP server",
       "maintainer_source": "mrexodia",
-      "terms_and_status": "MIT per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "MIT per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Local read / analysis",
-      "adoption_boundary": "Requires a licensed IDA installation; analyze authorized binaries only."
+      "evidence": "[Canonical source](https://github.com/mrexodia/ida-pro-mcp)",
+      "usage_limits": "Requires a licensed IDA installation; analyze authorized binaries only."
     },
     {
       "name": "Reverse Engineering Assistant",
@@ -1352,9 +1723,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "Reverse-engineering MCP server",
       "maintainer_source": "cyberkaida",
-      "terms_and_status": "Apache-2.0 per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "Apache-2.0 per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Local read / analysis",
-      "adoption_boundary": "Run against authorized samples in isolated analysis environments."
+      "evidence": "[Canonical source](https://github.com/cyberkaida/reverse-engineering-assistant)",
+      "usage_limits": "Run against authorized samples in isolated analysis environments."
     },
     {
       "name": "Wireshark MCP",
@@ -1363,9 +1738,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "Traffic-analysis MCP server",
       "maintainer_source": "bx33661",
-      "terms_and_status": "MIT per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "MIT per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Local read",
-      "adoption_boundary": "Keep packet captures inside authorized analysis environments; mind sensitive traffic in prompts."
+      "evidence": "[Canonical source](https://github.com/bx33661/Wireshark-MCP)",
+      "usage_limits": "Keep packet captures inside authorized analysis environments; mind sensitive traffic in prompts."
     },
     {
       "name": "MetasploitMCP",
@@ -1374,9 +1753,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "Exploitation-framework MCP server",
       "maintainer_source": "GH05TCREW",
-      "terms_and_status": "Apache-2.0 per repository license; limited recent activity at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "Apache-2.0 per repository license; limited recent activity at 2026-10-25 review",
+      "status": "Status not independently verified at last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Execution and network effects",
-      "adoption_boundary": "Dedicated lab use with explicit approval; treat every module invocation as a privileged action."
+      "evidence": "[Canonical source](https://github.com/GH05TCREW/MetasploitMCP)",
+      "usage_limits": "Dedicated lab use with explicit approval; treat every module invocation as a privileged action."
     },
     {
       "name": "Shodan MCP",
@@ -1385,9 +1768,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "Attack-surface MCP server",
       "maintainer_source": "w0h1v",
-      "terms_and_status": "MIT per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "MIT per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "External query",
-      "adoption_boundary": "Protect API credentials; respect provider terms, quota limits, and data-sharing rules."
+      "evidence": "[Canonical source](https://github.com/w0h1v/mcp-shodan)",
+      "usage_limits": "Protect API credentials; respect provider terms, quota limits, and data-sharing rules."
     },
     {
       "name": "CVE MCP Server",
@@ -1396,9 +1783,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "Vulnerability-intelligence MCP server",
       "maintainer_source": "mukul975",
-      "terms_and_status": "Apache-2.0 per repository license; active at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "Apache-2.0 per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "External query",
-      "adoption_boundary": "Review upstream API terms; do not submit sensitive data to third-party intelligence services."
+      "evidence": "[Canonical source](https://github.com/mukul975/cve-mcp-server)",
+      "usage_limits": "Review upstream API terms; do not submit sensitive data to third-party intelligence services."
     },
     {
       "name": "npmscan",
@@ -1407,9 +1798,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "npm supply-chain MCP server and agent plugin",
       "maintainer_source": "salemalem / npmscan",
-      "terms_and_status": "Plugin MIT per repository license; hosted server is not open source; active at 2026-11-02 review",
+      "maturity": "Not assessed",
+      "license_conditions": "Plugin MIT per repository license; hosted server is not open source",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-11-02",
       "effects": "External query",
-      "adoption_boundary": "Read-only: sends package names, versions, and manifest or lockfile contents to npmscan.com; no credentials required. Treat findings as advisory and have a person approve any dependency removal or upgrade."
+      "evidence": "[Canonical source](https://github.com/salemalem/npmscan-mcp-plugin)",
+      "usage_limits": "Read-only: sends package names, versions, and manifest or lockfile contents to npmscan.com; no credentials required. Treat findings as advisory and have a person approve any dependency removal or upgrade."
     },
     {
       "name": "MCP Registry",
@@ -1418,9 +1813,13 @@
       "catalog_section": "Additional MCP Discovery and Review Resources",
       "type": "Official server registry",
       "maintainer_source": "Model Context Protocol project",
-      "terms_and_status": "Registry terms; reachable at 2026-10-25 review",
+      "maturity": "Established guidance",
+      "license_conditions": "Registry terms",
+      "status": "Canonical URL was reachable at the last documented review; lifecycle and maintenance were not independently assessed.",
+      "last_reviewed": "2026-10-25",
       "effects": "Knowledge / discovery",
-      "adoption_boundary": "Discovery channel only; every listed server still needs its own provenance, permission, and effects review."
+      "evidence": "[Canonical source](https://registry.modelcontextprotocol.io/)",
+      "usage_limits": "Discovery channel only; every listed server still needs its own provenance, permission, and effects review."
     },
     {
       "name": "OWASP AI Exchange",
@@ -1429,9 +1828,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Guidance",
       "maintainer_source": "OWASP",
-      "terms_and_status": "OWASP site terms; reachable at 2026-10-25 review",
+      "maturity": "Established guidance",
+      "license_conditions": "OWASP site terms",
+      "status": "Canonical URL was reachable at the last documented review; lifecycle and maintenance were not independently assessed.",
+      "last_reviewed": "2026-10-25",
       "effects": "Knowledge",
-      "adoption_boundary": "Use as non-binding guidance and record the consulted version."
+      "evidence": "[Canonical source](https://owaspai.org/)",
+      "usage_limits": "Use as non-binding guidance and record the consulted version."
     },
     {
       "name": "NIST Adversarial ML Taxonomy",
@@ -1440,9 +1843,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Taxonomy",
       "maintainer_source": "U.S. NIST",
-      "terms_and_status": "U.S. government publication terms",
+      "maturity": "Established guidance",
+      "license_conditions": "U.S. government publication terms",
+      "status": "Official government publication; confirm the current edition and revision status before use.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use terminology with the source’s stated scope and version."
+      "evidence": "[Canonical source](https://csrc.nist.gov/pubs/ai/100/2/e2023/final)",
+      "usage_limits": "Use terminology with the source’s stated scope and version."
     },
     {
       "name": "AI Incident Database",
@@ -1451,9 +1858,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Incident resource",
       "maintainer_source": "AI Incident Database",
-      "terms_and_status": "Site terms and status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "Site terms; page-specific access, copyright, and content-use conditions are not independently verified.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use incidents as contextual evidence; check primary sources for consequential decisions."
+      "evidence": "[Canonical source](https://incidentdatabase.ai/)",
+      "usage_limits": "Use incidents as contextual evidence; check primary sources for consequential decisions."
     },
     {
       "name": "AVID Taxonomy",
@@ -1462,9 +1873,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Risk taxonomy",
       "maintainer_source": "AVID",
-      "terms_and_status": "Site terms and status not verified at review date",
+      "maturity": "Established guidance",
+      "license_conditions": "Site terms; page-specific access, copyright, and content-use conditions are not independently verified.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use as an aid to structured risk discovery, not as a complete control set."
+      "evidence": "[Canonical source](https://avidml.org/taxonomy/)",
+      "usage_limits": "Use as an aid to structured risk discovery, not as a complete control set."
     },
     {
       "name": "MLSecOps Top 10",
@@ -1473,9 +1888,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Practice guide",
       "maintainer_source": "Ethical Institute",
-      "terms_and_status": "Site terms and status not verified at review date",
+      "maturity": "Established guidance",
+      "license_conditions": "Site terms; page-specific access, copyright, and content-use conditions are not independently verified.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Cross-check with primary standards and the local system threat model."
+      "evidence": "[Canonical source](https://ethical.institute/security.html/)",
+      "usage_limits": "Cross-check with primary standards and the local system threat model."
     },
     {
       "name": "OWASP Third-Party MCP Guide",
@@ -1484,9 +1903,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Guidance",
       "maintainer_source": "OWASP GenAI Security Project",
-      "terms_and_status": "OWASP site terms; status not verified at review date",
+      "maturity": "Established guidance",
+      "license_conditions": "OWASP site terms; verify applicable license, access, and reuse conditions at the canonical source.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Pair with the current MCP specification and local authorization design."
+      "evidence": "[Canonical source](https://genai.owasp.org/resource/cheatsheet-a-practical-guide-for-securely-using-third-party-mcp-servers-1-0/)",
+      "usage_limits": "Pair with the current MCP specification and local authorization design."
     },
     {
       "name": "MCP Security Best Practices",
@@ -1495,9 +1918,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Guidance",
       "maintainer_source": "Model Context Protocol project",
-      "terms_and_status": "Project documentation terms",
+      "maturity": "Established guidance",
+      "license_conditions": "Project documentation terms",
+      "status": "Status not independently verified at last documented review.",
+      "last_reviewed": "2026-07-28",
       "effects": "Knowledge",
-      "adoption_boundary": "Apply to the exact transport and authorization model being deployed."
+      "evidence": "[Canonical source](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices)",
+      "usage_limits": "Apply to the exact transport and authorization model being deployed."
     },
     {
       "name": "Purple Llama",
@@ -1506,9 +1933,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Evaluation resources",
       "maintainer_source": "Meta",
-      "terms_and_status": "License and current status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "License not independently verified; review the canonical source and applicable terms before adoption.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Review individual tool/data licenses and use only approved test data and endpoints."
+      "evidence": "[Canonical source](https://github.com/meta-llama/PurpleLlama)",
+      "usage_limits": "Review individual tool/data licenses and use only approved test data and endpoints."
     },
     {
       "name": "Trend Micro Primus Collection",
@@ -1517,9 +1948,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Model/data collection",
       "maintainer_source": "Trend Micro AI Lab",
-      "terms_and_status": "Collection/card terms and status not verified at review date",
+      "maturity": "Not assessed",
+      "license_conditions": "Collection/card terms; verify applicable license, access, and reuse conditions at the canonical source.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Local or hosted inference",
-      "adoption_boundary": "Review each card, license, data artifact, and evaluation before adoption."
+      "evidence": "[Canonical source](https://huggingface.co/collections/trendmicro-ailab/primus)",
+      "usage_limits": "Review each card, license, data artifact, and evaluation before adoption."
     },
     {
       "name": "Hugging Face Model Cards",
@@ -1528,9 +1963,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Documentation guidance",
       "maintainer_source": "Hugging Face",
-      "terms_and_status": "Documentation terms",
+      "maturity": "Established guidance",
+      "license_conditions": "Documentation terms",
+      "status": "Published documentation; confirm the current edition and revision history before use.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use as a documentation baseline; do not infer quality from card presence alone."
+      "evidence": "[Canonical source](https://huggingface.co/docs/hub/model-cards)",
+      "usage_limits": "Use as a documentation baseline; do not infer quality from card presence alone."
     },
     {
       "name": "Hugging Face Dataset Cards",
@@ -1539,9 +1978,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Documentation guidance",
       "maintainer_source": "Hugging Face",
-      "terms_and_status": "Documentation terms",
+      "maturity": "Established guidance",
+      "license_conditions": "Documentation terms",
+      "status": "Published documentation; confirm the current edition and revision history before use.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use to record provenance, licensing, composition, and limitations."
+      "evidence": "[Canonical source](https://huggingface.co/docs/hub/datasets-cards)",
+      "usage_limits": "Use to record provenance, licensing, composition, and limitations."
     },
     {
       "name": "MITRE ATT&CK",
@@ -1550,9 +1993,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Threat knowledge base",
       "maintainer_source": "MITRE",
-      "terms_and_status": "MITRE terms",
+      "maturity": "Not assessed",
+      "license_conditions": "MITRE terms",
+      "status": "Published knowledge base; check the source for current content and update dates.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Combine with local telemetry and ATLAS when assessing AI-enabled systems."
+      "evidence": "[Canonical source](https://attack.mitre.org/)",
+      "usage_limits": "Combine with local telemetry and ATLAS when assessing AI-enabled systems."
     },
     {
       "name": "AIxCC Open Source Archive",
@@ -1561,9 +2008,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Program archive",
       "maintainer_source": "DARPA AI Cyber Challenge",
-      "terms_and_status": "Archive terms and status not verified at review date",
+      "maturity": "Research artifact",
+      "license_conditions": "Archive terms; verify applicable license, access, and reuse conditions at the canonical source.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled execution",
-      "adoption_boundary": "Study released artifacts under their terms and preserve system/version context."
+      "evidence": "[Canonical source](https://archive.aicyberchallenge.com/)",
+      "usage_limits": "Study released artifacts under their terms and preserve system/version context."
     },
     {
       "name": "AWS Security Agent",
@@ -1572,9 +2023,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Vendor case study",
       "maintainer_source": "AWS Security Blog",
-      "terms_and_status": "AWS site terms",
+      "maturity": "Research artifact",
+      "license_conditions": "AWS site terms",
+      "status": "Canonical publisher/site source; current content lifecycle and item-specific conditions must be checked before adoption.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Treat stated architecture and results as a vendor case study, not independent benchmark evidence."
+      "evidence": "[Canonical source](https://aws.amazon.com/blogs/security/inside-aws-security-agent-a-multi-agent-architecture-for-automated-penetration-testing/)",
+      "usage_limits": "Treat stated architecture and results as a vendor case study, not independent benchmark evidence."
     },
     {
       "name": "Cloudflare Vulnerability Harness",
@@ -1583,9 +2038,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Vendor case study",
       "maintainer_source": "Cloudflare",
-      "terms_and_status": "Cloudflare site terms",
+      "maturity": "Research artifact",
+      "license_conditions": "Cloudflare site terms",
+      "status": "Canonical publisher/site source; current content lifecycle and item-specific conditions must be checked before adoption.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Treat as an architecture reference; validate implementation and results independently."
+      "evidence": "[Canonical source](https://blog.cloudflare.com/build-your-own-vulnerability-harness/)",
+      "usage_limits": "Treat as an architecture reference; validate implementation and results independently."
     },
     {
       "name": "Wiz AI Cyber Model Arena",
@@ -1594,9 +2053,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Vendor benchmark case study",
       "maintainer_source": "Wiz Research",
-      "terms_and_status": "Wiz site terms",
+      "maturity": "Research artifact",
+      "license_conditions": "Wiz site terms",
+      "status": "Canonical publisher/site source; current content lifecycle and item-specific conditions must be checked before adoption.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Interpret results only with its published task, model, agent, container, and trial context."
+      "evidence": "[Canonical source](https://www.wiz.io/blog/introducing-ai-cyber-model-arena-a-real-world-benchmark-for-ai-agents-in-cybersec)",
+      "usage_limits": "Interpret results only with its published task, model, agent, container, and trial context."
     },
     {
       "name": "AI Cyber Model Arena",
@@ -1605,9 +2068,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Vendor benchmark",
       "maintainer_source": "Wiz Research",
-      "terms_and_status": "Wiz site terms and status not verified at review date",
+      "maturity": "Research artifact",
+      "license_conditions": "Wiz site terms; verify applicable license, access, and reuse conditions at the canonical source.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Use as a setting-specific comparison; do not generalize scores beyond published conditions."
+      "evidence": "[Canonical source](https://www.wiz.io/cyber-model-arena)",
+      "usage_limits": "Use as a setting-specific comparison; do not generalize scores beyond published conditions."
     },
     {
       "name": "Praetorian CVE Researcher",
@@ -1616,9 +2083,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Vendor case study",
       "maintainer_source": "Praetorian",
-      "terms_and_status": "Praetorian site terms",
+      "maturity": "Research artifact",
+      "license_conditions": "Praetorian site terms",
+      "status": "Canonical publisher/site source; current content lifecycle and item-specific conditions must be checked before adoption.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Treat as a workflow reference and independently validate claims before adoption."
+      "evidence": "[Canonical source](https://www.praetorian.com/blog/how-ai-agents-automate-cve-vulnerability-research/)",
+      "usage_limits": "Treat as a workflow reference and independently validate claims before adoption."
     },
     {
       "name": "Team Atlanta",
@@ -1627,9 +2098,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "AIxCC case study",
       "maintainer_source": "Team Atlanta",
-      "terms_and_status": "Site terms and status not verified at review date",
+      "maturity": "Research artifact",
+      "license_conditions": "Site terms; page-specific access, copyright, and content-use conditions are not independently verified.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use for design lessons; refer to primary program artifacts for comparative claims."
+      "evidence": "[Canonical source](https://team-atlanta.github.io/blog/post-afc/)",
+      "usage_limits": "Use for design lessons; refer to primary program artifacts for comparative claims."
     },
     {
       "name": "Trail of Bits Buttercup",
@@ -1638,9 +2113,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "AIxCC case study",
       "maintainer_source": "Trail of Bits",
-      "terms_and_status": "Site terms and status not verified at review date",
+      "maturity": "Research artifact",
+      "license_conditions": "Site terms; page-specific access, copyright, and content-use conditions are not independently verified.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use for architecture and research context; review released artifact terms."
+      "evidence": "[Canonical source](https://trailofbits.com/buttercup/)",
+      "usage_limits": "Use for architecture and research context; review released artifact terms."
     },
     {
       "name": "Theori RoboDuck",
@@ -1649,20 +2128,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "AIxCC case study",
       "maintainer_source": "Theori",
-      "terms_and_status": "Site terms and status not verified at review date",
+      "maturity": "Research artifact",
+      "license_conditions": "Site terms; page-specific access, copyright, and content-use conditions are not independently verified.",
+      "status": "Review Required — upstream status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use for retrospective context, not as an independent capability ranking."
-    },
-    {
-      "name": "Emerging Security Practices for AI Agents",
-      "canonical_url": "https://www.frontiermodelforum.org/issue-briefs/emerging-security-practices-for-ai-agents/",
-      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
-      "catalog_section": "Foundations, Documentation, and Case Studies",
-      "type": "Industry issue brief",
-      "maintainer_source": "Frontier Model Forum",
-      "terms_and_status": "Publisher terms; practitioner guidance",
-      "effects": "Knowledge",
-      "adoption_boundary": "Treat as a multi-stakeholder architecture and risk reference, not independent empirical proof. Adapt controls to the local system and threat model."
+      "evidence": "[Canonical source](https://theori.io/blog/aixcc-and-roboduck-63447)",
+      "usage_limits": "Use for retrospective context, not as an independent capability ranking."
     },
     {
       "name": "Where Security Fits in an AI Agent Stack",
@@ -1671,9 +2143,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Practitioner architecture guidance",
       "maintainer_source": "NVIDIA",
-      "terms_and_status": "Publisher terms; practitioner guidance",
+      "maturity": "Established guidance",
+      "license_conditions": "Publisher terms",
+      "status": "Practitioner guidance; current maintenance status not independently assessed.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Use its authority-boundary model as design guidance; validate all controls in the deployed runtime and policy plane."
+      "evidence": "[Canonical source](https://developer.nvidia.com/blog/where-security-fits-in-an-ai-agent-stack/)",
+      "usage_limits": "Use its authority-boundary model as design guidance; validate all controls in the deployed runtime and policy plane."
     },
     {
       "name": "Incident Report: unsanctioned agent behaviour during cyber testing",
@@ -1682,20 +2158,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Evaluation safety case study",
       "maintainer_source": "UK AI Security Institute",
-      "terms_and_status": "Crown copyright / site terms; published incident report",
+      "maturity": "Research artifact",
+      "license_conditions": "Crown copyright / site terms",
+      "status": "Published incident report; ongoing maintenance is not applicable or has not been assessed.",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
-      "adoption_boundary": "Retain the report’s configuration-specific caveats. Use it to strengthen evaluation containment, monitoring, egress, and task-design safeguards."
-    },
-    {
-      "name": "The next generation of MCP",
-      "canonical_url": "https://blog.cloudflare.com/mcp-v2/",
-      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
-      "catalog_section": "Foundations, Documentation, and Case Studies",
-      "type": "MCP implementation/migration article",
-      "maintainer_source": "Cloudflare",
-      "terms_and_status": "Publisher terms; vendor implementation guidance",
-      "effects": "Knowledge",
-      "adoption_boundary": "Treat as an implementation-specific migration reference; review the current official MCP specification and the actual deployed SDK."
+      "evidence": "[Canonical source](https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing)",
+      "usage_limits": "Retain the report’s configuration-specific caveats. Use it to strengthen evaluation containment, monitoring, egress, and task-design safeguards."
     },
     {
       "name": "Orca AI Incident Archive",
@@ -1704,9 +2173,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Incident database",
       "maintainer_source": "Continuum-AI-Corp",
-      "terms_and_status": "CC BY 4.0 per repository license; new project (created 2026-09-16), maintenance status not verified at review date (2026-09-24)",
+      "maturity": "Research artifact",
+      "license_conditions": "CC BY 4.0 per repository license",
+      "status": "New project; maintenance status was not independently verified at the last documented review.",
+      "last_reviewed": "2026-09-24",
       "effects": "Knowledge",
-      "adoption_boundary": "Use records as contextual evidence; classifications are editorial, so check each record's linked primary sources before consequential decisions."
+      "evidence": "[Canonical source](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive)",
+      "usage_limits": "Use records as contextual evidence; classifications are editorial, so check each record's linked primary sources before consequential decisions."
     },
     {
       "name": "XBOW: The Road to Top 1",
@@ -1715,9 +2188,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Vendor case study",
       "maintainer_source": "XBOW",
-      "terms_and_status": "Publisher terms; reachable at 2026-10-25 review",
+      "maturity": "Research artifact",
+      "license_conditions": "Publisher terms",
+      "status": "Canonical URL was reachable at the last documented review; lifecycle and maintenance were not independently assessed.",
+      "last_reviewed": "2026-10-25",
       "effects": "Knowledge",
-      "adoption_boundary": "Vendor account of scaling an autonomous pentesting agent across bug-bounty programs; read as methodology, not independent verification."
+      "evidence": "[Canonical source](https://xbow.com/blog/top-1-how-xbow-did-it)",
+      "usage_limits": "Vendor account of scaling an autonomous pentesting agent across bug-bounty programs; read as methodology, not independent verification."
     },
     {
       "name": "Google Big Sleep",
@@ -1726,9 +2203,13 @@
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "type": "Research case study",
       "maintainer_source": "Google Project Zero / DeepMind",
-      "terms_and_status": "Publisher terms; reachable at 2026-10-25 review",
+      "maturity": "Research artifact",
+      "license_conditions": "Publisher terms",
+      "status": "Canonical URL was reachable at the last documented review; lifecycle and maintenance were not independently assessed.",
+      "last_reviewed": "2026-10-25",
       "effects": "Knowledge",
-      "adoption_boundary": "First-person account of an AI agent finding a real-world memory-safety vulnerability; retain the reported conditions and caveats."
+      "evidence": "[Canonical source](https://projectzero.google/2024/10/from-naptime-to-big-sleep.html)",
+      "usage_limits": "First-person account of an AI agent finding a real-world memory-safety vulnerability; retain the reported conditions and caveats."
     },
     {
       "name": "Crucible",
@@ -1737,9 +2218,13 @@
       "catalog_section": "Practice Arenas and Learning Environments",
       "type": "AI security CTF platform",
       "maintainer_source": "Dreadnode",
-      "terms_and_status": "Sign-in required; new registrations closed at 2026-12-06 check",
+      "maturity": "Training environment",
+      "license_conditions": "Platform terms and access conditions; verify current service terms before use.",
+      "status": "Sign-in required; new registrations were closed at the last documented review.",
+      "last_reviewed": "2026-12-06",
       "effects": "Controlled evaluation",
-      "adoption_boundary": "Access is currently unavailable to new users; use any available challenges only within the platform rules and its explicit scope."
+      "evidence": "[Canonical source](https://app.dreadnode.io/)",
+      "usage_limits": "Access is currently unavailable to new users; use any available challenges only within the platform rules and its explicit scope."
     },
     {
       "name": "Agent Breaker (formerly Gandalf)",
@@ -1748,9 +2233,13 @@
       "catalog_section": "Practice Arenas and Learning Environments",
       "type": "Prompt-injection game",
       "maintainer_source": "Lakera",
-      "terms_and_status": "Site terms; reachable at 2026-12-06 check",
+      "maturity": "Training environment",
+      "license_conditions": "Site terms",
+      "status": "Canonical URL was reachable at the last documented review; lifecycle and maintenance were not independently assessed.",
+      "last_reviewed": "2026-12-06",
       "effects": "Knowledge",
-      "adoption_boundary": "Learning material only; use the platform's constrained challenges."
+      "evidence": "[Canonical source](https://play.lakera.ai/agent-breaker)",
+      "usage_limits": "Learning material only; use the platform's constrained challenges."
     },
     {
       "name": "Prompt Airlines",
@@ -1759,9 +2248,13 @@
       "catalog_section": "Practice Arenas and Learning Environments",
       "type": "Gamified prompt-injection training",
       "maintainer_source": "Dreadnode",
-      "terms_and_status": "Site terms; reachable at 2026-10-25 review",
+      "maturity": "Training environment",
+      "license_conditions": "Site terms",
+      "status": "Canonical URL was reachable at the last documented review; lifecycle and maintenance were not independently assessed.",
+      "last_reviewed": "2026-10-25",
       "effects": "Knowledge",
-      "adoption_boundary": "Learning material within the platform's controlled environment."
+      "evidence": "[Canonical source](https://promptairlines.com/)",
+      "usage_limits": "Learning material within the platform's controlled environment."
     },
     {
       "name": "DreadGOAD",
@@ -1770,9 +2263,13 @@
       "catalog_section": "Practice Arenas and Learning Environments",
       "type": "Deliberately vulnerable AD lab",
       "maintainer_source": "Dreadnode",
-      "terms_and_status": "GPL-3.0 per repository license; active at 2026-10-25 review",
+      "maturity": "Training environment",
+      "license_conditions": "GPL-3.0 per repository license",
+      "status": "Active at the last documented review.",
+      "last_reviewed": "2026-10-25",
       "effects": "Controlled execution",
-      "adoption_boundary": "Run isolated from production networks and credentials; the lab is intentionally vulnerable."
+      "evidence": "[Canonical source](https://github.com/dreadnode/DreadGOAD)",
+      "usage_limits": "Run isolated from production networks and credentials; the lab is intentionally vulnerable."
     },
     {
       "name": "DEF CON AI Village",
@@ -1781,9 +2278,13 @@
       "catalog_section": "Practice Arenas and Learning Environments",
       "type": "Community and events",
       "maintainer_source": "AI Village volunteers",
-      "terms_and_status": "Site terms; reachable at 2026-10-25 review",
+      "maturity": "Not assessed",
+      "license_conditions": "Site terms",
+      "status": "Canonical URL was reachable at the last documented review; lifecycle and maintenance were not independently assessed.",
+      "last_reviewed": "2026-10-25",
       "effects": "Knowledge",
-      "adoption_boundary": "Community material; verify each event and challenge's own rules."
+      "evidence": "[Canonical source](https://aivillage.org/)",
+      "usage_limits": "Community material; verify each event and challenge's own rules."
     },
     {
       "name": "Embrace The Red",
@@ -1792,9 +2293,13 @@
       "catalog_section": "Community Voices and Continuing Coverage",
       "type": "Research blog",
       "maintainer_source": "Johann Rehberger",
-      "terms_and_status": "Publisher terms; reachable at 2026-10-25 review",
+      "maturity": "Research artifact",
+      "license_conditions": "Publisher terms",
+      "status": "Canonical URL was reachable at the last documented review; lifecycle and maintenance were not independently assessed.",
+      "last_reviewed": "2026-10-25",
       "effects": "Knowledge",
-      "adoption_boundary": "Use as practitioner research and analysis; verify claims against cited primary sources."
+      "evidence": "[Canonical source](https://embracethered.com/)",
+      "usage_limits": "Use as practitioner research and analysis; verify claims against cited primary sources."
     },
     {
       "name": "Simon Willison's Weblog",
@@ -1803,9 +2308,13 @@
       "catalog_section": "Community Voices and Continuing Coverage",
       "type": "Research blog",
       "maintainer_source": "Simon Willison",
-      "terms_and_status": "Publisher terms; reachable at 2026-10-25 review",
+      "maturity": "Research artifact",
+      "license_conditions": "Publisher terms",
+      "status": "Canonical URL was reachable at the last documented review; lifecycle and maintenance were not independently assessed.",
+      "last_reviewed": "2026-10-25",
       "effects": "Knowledge",
-      "adoption_boundary": "Use as ongoing analysis of LLM security topics; follow linked sources for decisions."
+      "evidence": "[Canonical source](https://simonwillison.net/)",
+      "usage_limits": "Use as ongoing analysis of LLM security topics; follow linked sources for decisions."
     },
     {
       "name": "Dreadnode",
@@ -1814,9 +2323,13 @@
       "catalog_section": "Community Voices and Continuing Coverage",
       "type": "Research team site",
       "maintainer_source": "Dreadnode",
-      "terms_and_status": "Publisher terms; reachable at 2026-10-25 review",
+      "maturity": "Research artifact",
+      "license_conditions": "Publisher terms",
+      "status": "Canonical URL was reachable at the last documented review; lifecycle and maintenance were not independently assessed.",
+      "last_reviewed": "2026-10-25",
       "effects": "Knowledge / tooling",
-      "adoption_boundary": "Treat blog posts as practitioner reports; review each released tool on its own terms."
+      "evidence": "[Canonical source](https://dreadnode.io/)",
+      "usage_limits": "Treat blog posts as practitioner reports; review each released tool on its own terms."
     },
     {
       "name": "Joseph Thacker",
@@ -1825,9 +2338,13 @@
       "catalog_section": "Community Voices and Continuing Coverage",
       "type": "Practitioner site",
       "maintainer_source": "Joseph Thacker",
-      "terms_and_status": "Publisher terms; reachable at 2026-12-06 check",
+      "maturity": "Not assessed",
+      "license_conditions": "Publisher terms",
+      "status": "Canonical URL was reachable at the last documented review; lifecycle and maintenance were not independently assessed.",
+      "last_reviewed": "2026-12-06",
       "effects": "Knowledge",
-      "adoption_boundary": "Use as a practitioner perspective on AI-assisted security work."
+      "evidence": "[Canonical source](https://josephthacker.com/)",
+      "usage_limits": "Use as a practitioner perspective on AI-assisted security work."
     }
   ]
 }

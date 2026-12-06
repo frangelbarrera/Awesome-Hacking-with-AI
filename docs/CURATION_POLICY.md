@@ -14,7 +14,8 @@ A resource may be included when it makes a clear contribution to AI for security
 | Neutral description | Concise description of function and scope, without unverified superlatives. |
 | Ownership | Maintainer, author, organization, or publication venue when available. |
 | License or terms | Software/data/model license or access terms, when applicable. |
-| Status | Active, experimental, archived, historical, or unknown, with a verification date. |
+| Maturity | A conservative, controlled label for guidance, research, training, experimental, archived, historical, or unassessed material. |
+| Status and last-reviewed date | Upstream lifecycle/access state and the ISO date of the last documented source review. Reachability is not proof of maintenance. |
 | Safety context | Permission model, intended authorized use, risks, and meaningful safeguards for tools or integrations. |
 | Evidence | Source for performance, compatibility, security controls, or other material claims. |
 
@@ -27,9 +28,11 @@ Use the following metadata as a review checklist. A short README row does not ne
 | Name and canonical URL | All entries | Prevents duplicate, stale, or unofficial references. |
 | Type and category | All entries | Keeps tools, benchmarks, papers, and datasets discoverable without conflation. |
 | Neutral summary | All entries | Explains use without turning the list into advertising. |
-| Maintainer and license | Software, models, data, MCP | Supports provenance and reuse decisions. |
-| Status and verification date | All entries | Makes maintenance state explicit. |
-| Evidence link | Claims and benchmarks | Connects claims to methods, data, and limitations. |
+| Maintainer and license / conditions | Software, models, data, MCP, and publisher content | Supports provenance, access, and reuse decisions; unknown terms remain explicitly unknown. |
+| Maturity | All entries | Uses the controlled catalog labels without implying a safety or quality certification. |
+| Status and last-reviewed date | All entries | Makes lifecycle/access state and its source-review date explicit. |
+| Evidence link | All entries; especially claims and benchmarks | Connects records to canonical sources, documentation, methods, data, and limitations. |
+| Usage limits | All entries | Records authorization, scope, isolation, data-handling, and adoption boundaries. |
 | Environment and dependencies | Tools, agents, MCP | Makes operational cost and risk visible. |
 | Permissions and effects | Agents, tools, MCP | Distinguishes read, write, execution, network, and data access. |
 | Controls and limitations | Agents, models, MCP | Records isolation, approvals, logs, privacy, and known gaps. |
