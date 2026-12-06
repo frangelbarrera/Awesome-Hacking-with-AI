@@ -28,12 +28,121 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - name: Check documentation links
+        id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --accept 200,429 --exclude 'genai\.owasp\.org' --exclude 'dl\.acm\.org' README.md CONTRIBUTING.md SECURITY.md docs .github
+          args: >-
+            --no-progress --verbose --accept 200,429
+            --exclude 'genai\.owasp\.org'
+            --exclude 'dl\.acm\.org'
+            --root-dir "$(pwd)"
+            './*.md' LICENSE docs .github
+          format: json
+          jobSummary: false
+          output: lychee/results.json
           fail: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Summarize link-check details
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          from pathlib import Path
+
+          report = Path("lychee/results.json")
+          if not report.is_file():
+              print("Lychee JSON report was not created; inspect the preceding step logs.")
+              raise SystemExit(0)
+
+          data = json.loads(report.read_text(encoding="utf-8"))
+
+          def map_items(name):
+              for source, items in (data.get(name) or {}).items():
+                  for item in items:
+                      yield source, item
+
+          rate_limited_urls = sorted({
+              str(item.get("url", ""))
+              for _, item in map_items("success_map")
+              if str((item.get("status") or {}).get("code", "")) == "429"
+          })
+          redirects = list(map_items("redirect_map"))
+          excluded = list(map_items("excluded_map"))
+
+          summary = [
+              "## Link audit details",
+              "",
+              f"- Total link occurrences: {data.get('total', 0)}",
+              f"- Unique URLs: {data.get('unique', 0)}",
+              f"- Successful responses: {data.get('successful', 0)}",
+              f"- Redirected responses: {data.get('redirects', 0)}",
+              f"- Excluded responses: {data.get('excludes', 0)}",
+              f"- HTTP 429 responses accepted for manual recheck: {len(rate_limited_urls)} unique URL(s)",
+              f"- Errors / timeouts: {data.get('errors', 0)} / {data.get('timeouts', 0)}",
+              "",
+              "### Redirect chains",
+          ]
+
+          if redirects:
+              for source, item in sorted(redirects, key=lambda pair: (str(pair[1].get("origin", "")), str(pair[0]))):
+                  hops = item.get("redirects") or []
+                  chain = [str(item.get("origin", ""))]
+                  chain.extend(
+                      f"{hop.get('url', '')} [{hop.get('code', 'status unknown')}]"
+                      for hop in hops
+                  )
+                  summary.append(f"- {source}: " + " → ".join(chain))
+          else:
+              summary.append("- None.")
+
+          summary.extend(["", "### Excluded URLs"])
+          allowed_patterns = (
+              re.compile(r"^https?://(?:[^/]+\.)?genai\.owasp\.org(?:/|$)", re.IGNORECASE),
+              re.compile(r"^https?://(?:[^/]+\.)?dl\.acm\.org(?:/|$)", re.IGNORECASE),
+          )
+          unexpected_exclusions = []
+          if excluded:
+              for source, item in sorted(excluded, key=lambda pair: (str(pair[1].get("url", "")), str(pair[0]))):
+                  url = str(item.get("url", ""))
+                  summary.append(f"- {url} (source: {source})")
+                  if not any(pattern.search(url) for pattern in allowed_patterns):
+                      unexpected_exclusions.append(url)
+          else:
+              summary.append("- None.")
+
+          summary.extend(["", "### HTTP 429 responses"])
+          if rate_limited_urls:
+              summary.extend(f"- {url}" for url in rate_limited_urls)
+          else:
+              summary.append("- None observed.")
+
+          host_stats = data.get("host_stats") or {}
+          limited_hosts = [
+              (host, stats.get("rate_limited", 0))
+              for host, stats in host_stats.items()
+              if stats.get("rate_limited", 0)
+          ]
+          if limited_hosts:
+              summary.extend(["", "429 responses by host:"])
+              summary.extend(f"- {host}: {count}" for host, count in sorted(limited_hosts))
+
+          if unexpected_exclusions:
+              summary.extend(["", "### Unexpected exclusions", *[f"- {url}" for url in sorted(set(unexpected_exclusions))]])
+
+          text = "\n".join(summary) + "\n"
+          print(text)
+          with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf-8") as handle:
+              handle.write(text)
+
+          if rate_limited_urls:
+              print(f"::warning::Lychee accepted {len(rate_limited_urls)} URL(s) returning HTTP 429; review the URLs in the job summary.")
+          if unexpected_exclusions:
+              print(f"::error::Found {len(set(unexpected_exclusions))} URL(s) excluded outside the two documented domains.")
+              raise SystemExit(1)
+          PY
       - name: Validate catalog coverage
         run: python3 scripts/validate_catalog_coverage.py
       - name: Verify generated catalog freshness
