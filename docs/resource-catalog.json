@@ -22,6 +22,21 @@
       "usage_limits": "Use the current edition; retain version and review date in local policy."
     },
     {
+      "name": "OWASP GenAI Security Project",
+      "canonical_url": "https://genai.owasp.org/",
+      "catalog_source": "docs/RESOURCE_CATALOG.md",
+      "catalog_section": "Primary Guidance and Threat Knowledge",
+      "type": "Guidance portal / project",
+      "maintainer_source": "OWASP GenAI Security Project",
+      "maturity": "Established guidance",
+      "license_conditions": "OWASP project/site terms; individual publications, tools, datasets, and assets may carry separate licenses and reuse conditions.",
+      "status": "Active OWASP flagship project; individual resources and editions have their own status and lifecycle.",
+      "last_reviewed": "2026-12-06",
+      "effects": "Knowledge / resource discovery",
+      "evidence": "[Official project portal](https://genai.owasp.org/); [OWASP Foundation project record](https://owasp.org/projects/genai-security); [Project repository](https://github.com/genai-security-project)",
+      "usage_limits": "Use as a discovery portal; cite the specific resource and edition, and verify its own license, publication date, and applicability before operational adoption."
+    },
+    {
       "name": "NIST AI RMF",
       "canonical_url": "https://airc.nist.gov/airmf-resources/",
       "catalog_source": "docs/RESOURCE_CATALOG.md",
@@ -91,7 +106,7 @@
       "maturity": "Established guidance",
       "license_conditions": "Specification / project terms",
       "status": "Versioned",
-      "last_reviewed": "2026-07-28",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
       "evidence": "[Official specification](https://modelcontextprotocol.io/specification/2026-07-28)",
       "usage_limits": "Match implementation behavior to the exact protocol version; record lifecycle and migration choices."
@@ -110,21 +125,6 @@
       "effects": "Knowledge",
       "evidence": "[OWASP project](https://owasp.org/projects/mcp-top-10)",
       "usage_limits": "Treat as evolving guidance; pair with the current protocol security guidance."
-    },
-    {
-      "name": "OWASP GenAI Security Project",
-      "canonical_url": "https://genai.owasp.org/",
-      "catalog_source": "docs/RESOURCE_CATALOG.md",
-      "catalog_section": "Primary Guidance and Threat Knowledge",
-      "type": "Guidance portal / project",
-      "maintainer_source": "OWASP GenAI Security Project",
-      "maturity": "Established guidance",
-      "license_conditions": "OWASP project/site terms; individual publications, tools, datasets, and assets may carry separate licenses and reuse conditions.",
-      "status": "Active OWASP flagship project; individual resources and editions have their own status and lifecycle.",
-      "last_reviewed": "2026-12-06",
-      "effects": "Knowledge / resource discovery",
-      "evidence": "[Official project portal](https://genai.owasp.org/); [OWASP Foundation project record](https://owasp.org/projects/genai-security); [Project repository](https://github.com/genai-security-project)",
-      "usage_limits": "Use as a discovery portal; cite the specific resource and edition, and verify its own license, publication date, and applicability before operational adoption."
     },
     {
       "name": "Promptfoo",
@@ -1921,7 +1921,7 @@
       "maturity": "Established guidance",
       "license_conditions": "Project documentation terms",
       "status": "Status not independently verified at last documented review.",
-      "last_reviewed": "2026-07-28",
+      "last_reviewed": "2026-08-26",
       "effects": "Knowledge",
       "evidence": "[Canonical source](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices)",
       "usage_limits": "Apply to the exact transport and authorization model being deployed."
