@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -36,7 +37,7 @@ FIELDS = [
     "evidence",
     "usage_limits",
 ]
-LINK = __import__("re").compile(r"\[([^\]]+)\]\((https?://[^)]+)\)")
+LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)]+)\)")
 
 
 def parse_cells(line: str) -> list[str]:
