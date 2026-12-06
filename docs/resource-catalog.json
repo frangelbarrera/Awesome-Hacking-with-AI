@@ -273,7 +273,7 @@
       "status": "Active at review time; v2.1.0 released 2026-11-30.",
       "last_reviewed": "2026-12-06",
       "effects": "Local source analysis and analyzer execution; external model-provider calls, configuration-dependent",
-      "evidence": "[Project repository](https://github.com/arm/metis); [v2.1.0 release](https://github.com/arm/metis/releases/tag/v2.1.0)",
+      "evidence": "[Project repository](https://github.com/arm/metis)",
       "usage_limits": "Run untrusted repositories in an isolated, least-privilege environment; source comments and documentation can carry prompt injection. Review provider data flows; Metis is not a sandbox, and AI findings require independent validation."
     },
     {
