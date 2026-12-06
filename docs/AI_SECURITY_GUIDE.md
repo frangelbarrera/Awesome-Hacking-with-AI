@@ -19,7 +19,7 @@ Before choosing a scanner or writing a test, document the application’s assets
 
 ## 2. Threat Modeling for LLM, RAG, and Agentic Systems
 
-Threat models should identify assets, attackers, preconditions, abuse paths, controls, and residual risk. MITRE ATLAS provides an AI-specific knowledge base of tactics, techniques, mitigations, and case studies; OWASP maintains active resources for generative AI and agentic systems.[3] [4]
+Threat models should identify assets, attackers, preconditions, abuse paths, controls, and residual risk. MITRE ATLAS provides an AI-specific knowledge base of tactics, techniques, mitigations, and case studies; OWASP maintains active resources for generative AI and agentic systems.[3] [4] For agentic applications, use the OWASP Top 10 for Agentic Applications 2026 as a system-level threat taxonomy; treat the OWASP Agentic Skills Top 10 as a draft public-review checklist for extension packages, not a finalized standard.[9] [10]
 
 | Surface | Typical risk questions | Control direction |
 |---|---|---|
@@ -129,3 +129,5 @@ A secure AI application should be able to answer “yes” to the following ques
 [6]: https://developer.nvidia.com/blog/where-security-fits-in-an-ai-agent-stack/ "Where Security Fits in an AI Agent Stack"
 [7]: https://www.frontiermodelforum.org/issue-briefs/emerging-security-practices-for-ai-agents/ "Emerging Security Practices for AI Agents"
 [8]: https://github.com/OWASP/AISVS "OWASP AI Security Verification Standard"
+[9]: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/ "OWASP Top 10 for Agentic Applications 2026"
+[10]: https://owasp.org/projects/agentic-skills-top-10 "OWASP Agentic Skills Top 10 (public-review draft)"

@@ -104,8 +104,8 @@ def render() -> str:
         entries.extend(collect(source))
 
     urls = [entry["canonical_url"] for entry in entries]
-    if len(entries) != 156:
-        raise ValueError(f"Expected 156 canonical resource records; found {len(entries)}")
+    if len(entries) != 160:
+        raise ValueError(f"Expected 160 canonical resource records; found {len(entries)}")
     if len(set(urls)) != len(urls):
         raise ValueError("Duplicate canonical resource URLs found in Markdown sources")
 
@@ -135,4 +135,4 @@ if __name__ == "__main__":
         print("Machine-readable catalog is current.")
     else:
         OUTPUT.write_text(rendered, encoding="utf-8")
-        print(f"Wrote {OUTPUT.relative_to(ROOT)} with 156 unified records.")
+        print(f"Wrote {OUTPUT.relative_to(ROOT)} with 160 unified records.")

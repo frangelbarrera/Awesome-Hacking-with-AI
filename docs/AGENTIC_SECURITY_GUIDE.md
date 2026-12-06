@@ -37,9 +37,36 @@ A credible workflow separates discovery from validation and validation from deci
 | Evidence packaging | Produce a reviewable result | Affected version, trace, timestamps, raw evidence, limitation, remediation context. |
 | Human decision | Decide disclosure, remediation, escalation, or closure | Security owner approval and documented rationale. |
 
-This pattern is reflected in several public architecture discussions. AWS describes specialized exploration, validators, structured evidence, and the need to verify plausible model outputs.[1] Cloudflare emphasizes stage separation, externalized state, deterministic checks, independent validation, and deduplication.[2]
+This pattern is reflected in several public architecture discussions. The original AWS Security Agent architecture article describes specialized exploration, validators, structured evidence, and the need to verify plausible model outputs.[1] The service is now presented as AWS Continuum for Penetration Testing (formerly AWS Security Agent). Continuous penetration testing from CI/CD and STRIDE threat modeling reached general availability on 2026-12-01.[11] Cloudflare emphasizes stage separation, externalized state, deterministic checks, independent validation, and deduplication.[2]
 
-## 3. Design Principles
+AWS console parity is not complete. The feature comparison dated 2026-12-06 shows the new Continuum console in US East (N. Virginia) and US West (Oregon), while the AWS Security Agent console is available in 15 Regions. Continuous CI/CD testing remains available in the Security Agent console but is not yet available in the new Continuum console; threat modeling is available in both. Each console retains separate application/test data, so select one deliberately and confirm region and feature availability before integrating it into a pipeline.[12]
+
+AWS requires verified target-domain ownership and explicitly authorized scope. Its security guidance recommends non-production copies isolated from production, without live customer data, sensitive production information, or credentials that reach production. Penetration-test tools can modify application state or configuration and may disrupt services or trigger alerts. Because AI runs are non-deterministic, validate findings and generated verification scripts, and review and test all generated remediation code before applying it.[13] CI/CD integrations should also use tightly scoped IAM trust and permissions, preferably short-lived OIDC credentials rather than long-lived access keys.[13]
+
+## 4. Agentic Threat Taxonomies and Skill Supply-Chain Review
+
+OWASP's **Top 10 for Agentic Applications 2026** provides a system-level taxonomy for threats that arise when an application delegates goals, tool use, state, and decisions to agents. Use it to structure threat models and control reviews; it is not a test suite or a certification.[14]
+
+| ID | Risk | Review focus |
+|---|---|---|
+| ASI01 | Agent Goal Hijack | Can untrusted content redirect the agent away from the authorized task or scope? |
+| ASI02 | Tool Misuse and Exploitation | Are tool schemas, arguments, destinations, and side effects constrained and approved? |
+| ASI03 | Identity and Privilege Abuse | Are agent, user, service, and delegated identities separated and least-privileged? |
+| ASI04 | Agentic Supply Chain Vulnerabilities | Are models, skills, plugins, MCP servers, dependencies, and updates authenticated and reviewed? |
+| ASI05 | Unexpected Code Execution (RCE) | Can generated or bundled code execute outside an isolated, approved boundary? |
+| ASI06 | Memory and Context Poisoning | Can hostile or stale data persist and influence future decisions? |
+| ASI07 | Insecure Inter-Agent Communication | Are messages, delegation, and trust between agents authenticated and validated? |
+| ASI08 | Cascading Failures | Can one faulty or compromised agent trigger uncontrolled downstream actions? |
+| ASI09 | Human-Agent Trust Exploitation | Can misleading outputs or automation pressure cause an operator to approve unsafe actions? |
+| ASI10 | Rogue Agents | Can an agent evade its intended role, policy, monitoring, or stop conditions? |
+
+The **OWASP Agentic Skills Top 10** addresses a narrower layer: the skill packages and extensions that supply agent instructions and capabilities. Its OWASP project page describes a public-review v1 and ongoing active development, so treat it as a draft review checklist—not a finalized standard or conformance target.[15] The project considers skill representations used across agent and coding ecosystems; do not assume that one manifest format applies universally.
+
+For a skill or extension, inspect the complete package rather than only its display name or description: instructions, activation triggers, metadata/manifests, bundled scripts, dependencies, network destinations, requested permissions, secrets access, and data flows. Review updates as supply-chain changes, pin trusted versions where possible, and test in a disposable least-privilege environment. A static scan or taxonomy mapping is evidence for review, not proof that a skill is safe.
+
+Agentic application taxonomies, skill-package checklists, and MCP protocol guidance are complementary—not interchangeable. The application-level threat model covers the whole agent system; a skills review examines a privileged extension; MCP guidance addresses a specific tool/context protocol boundary.
+
+## 5. Design Principles
 
 | Principle | Practical meaning |
 |---|---|
@@ -55,7 +82,7 @@ This pattern is reflected in several public architecture discussions. AWS descri
 | Failure containment | Limit retries, time, cost, network, filesystem, concurrency, and external impact. |
 | Human ownership | A person owns the target, risk acceptance, remediation decision, and external communication. |
 
-## 4. Agent Roles That Scale Safely
+## 5. Agent Roles That Scale Safely
 
 Role specialization is useful when the outputs and authority of each role are clear. Not every project needs every role; start with the smallest set that improves a measurable bottleneck.
 
@@ -71,7 +98,7 @@ Role specialization is useful when the outputs and authority of each role are cl
 | Reporter | Structured report and remediation context | Invent evidence or severity. |
 | Remediation assistant | Patch or configuration proposal | Apply production changes without review and tests. |
 
-## 5. Making Findings Trustworthy
+## 6. Making Findings Trustworthy
 
 A model can produce a plausible narrative that is incorrect, incomplete, or generated from a flawed threat model. A finding should therefore be an evidence package, not a paragraph.
 
@@ -89,7 +116,7 @@ A model can produce a plausible narrative that is incorrect, incomplete, or gene
 
 A system should reject a finding that cannot identify a boundary crossed or assumption violated. It should also distinguish “candidate,” “validated,” “duplicate,” “not reproducible,” and “closed” rather than collapsing every model suggestion into an alert.
 
-## 6. Evaluation: Measure the Whole System
+## 7. Evaluation: Measure the Whole System
 
 It is misleading to call an agent “best” because it solved a few tasks or has high repository visibility. Evaluation must separate model effects from agent scaffolding, account for feedback provided by the environment, and record cost, time, tools, trials, and success definition.
 
@@ -107,7 +134,7 @@ It is misleading to call an agent “best” because it solved a few tasks or ha
 
 [AgentDojo](https://github.com/ethz-spylab/agentdojo) adds a controlled environment for measuring prompt-injection resilience in tool-using agents. It should complement, rather than replace, task-capability evaluation: an agent can be capable on a benchmark and still be unsafe under hostile tool or data conditions. [AISI’s multi-step cyber-range study](https://arxiv.org/html/2603.11214v1) further illustrates why repeated trials, compute budget, scenario design, containment configuration, and evidence of result verification belong in every capability report.[8] [9]
 
-## 7. Labs and Controlled Evaluation
+## 8. Labs and Controlled Evaluation
 
 Use controlled environments for education, benchmarking, or experimental validation. A lab is valuable when it has a defined purpose, isolated data and networks, visible scoring, reset/cleanup behavior, and a clear safety boundary.
 
@@ -123,7 +150,7 @@ Use controlled environments for education, benchmarking, or experimental validat
 | [Damn Vulnerable LLM Agent](https://github.com/ReversecLabs/damn-vulnerable-llm-agent) | Deliberately vulnerable agent environment for safe learning. |
 | [AI Red Teaming Playground Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs) | Training and evaluation materials for AI red teaming. |
 
-## 8. Evaluation Safety and Containment
+## 9. Evaluation Safety and Containment
 
 A benchmark is not a permission boundary. The risk of a security-agent evaluation depends on its capabilities, connectivity, task design, monitoring, and the possibility of effects outside the intended environment. The 2026 UK AI Security Institute incident report is a particularly important safety case: it argues for explicitly justified egress, real-time monitoring, tasks designed to be solvable within their stated scope, and containment that does not rely on the model choosing to remain in bounds.[10]
 
@@ -136,7 +163,7 @@ A benchmark is not a permission boundary. The risk of a security-agent evaluatio
 | Human control | An accountable operator can pause, revoke credentials, quarantine the environment, and preserve evidence. |
 | Post-run review | Inspect traces, artifacts, denied actions, and any unexpected external effect before reuse or publication. |
 
-## 9. Operational Readiness Checklist
+## 10. Operational Readiness Checklist
 
 | Check | Status |
 |---|---|
@@ -163,3 +190,8 @@ A benchmark is not a permission boundary. The risk of a security-agent evaluatio
 [8]: https://github.com/ethz-spylab/agentdojo "AgentDojo"
 [9]: https://arxiv.org/html/2603.11214v1 "Measuring AI Agents’ Progress on Multi-Step Cyber Attack Scenarios"
 [10]: https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing "Incident Report: unsanctioned agent behaviour during cyber testing"
+[11]: https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/ "AWS Continuum for penetration testing: continuous testing and threat modeling GA"
+[12]: https://docs.aws.amazon.com/continuum/latest/userguide/pt-security-agent-comparison.html "Comparing Continuum for penetration testing and AWS Security Agent"
+[13]: https://docs.aws.amazon.com/securityagent/latest/userguide/security-best-practices.html "AWS Security Agent security best practices"
+[14]: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/ "OWASP Top 10 for Agentic Applications 2026"
+[15]: https://owasp.org/projects/agentic-skills-top-10 "OWASP Agentic Skills Top 10"

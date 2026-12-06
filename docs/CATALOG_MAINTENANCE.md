@@ -19,7 +19,7 @@ Both Markdown source files use one identical ten-column schema:
 - **Evidence** must contain at least one canonical or primary-source link. Keep specific license, documentation, or paper links when they support the record. Performance and security claims require evidence beyond a generic project homepage.
 - **Usage limits** state the key authorization, scope, isolation, data-handling, or adoption boundary. A generic “use responsibly” is insufficient.
 
-The 156 catalog records correspond one-to-one with the 156 canonical resource URLs promoted in the README. Evidence links are supporting references, not additional resource records. Supplement-only context links are kept outside the canonical tables until promoted into the README.
+The 160 catalog records correspond one-to-one with the 160 canonical resource URLs promoted in the README. Evidence links are supporting references, not additional resource records. Supplement-only context links are kept outside the canonical tables until promoted into the README.
 
 ## 1. Update Procedure
 
@@ -32,7 +32,7 @@ python3 scripts/validate_catalog_integrity.py
 python3 scripts/validate_catalog_coverage.py
 ```
 
-The first command regenerates `docs/resource-catalog.json`. The remaining commands verify that the committed JSON exactly matches the Markdown source tables, that every record has the same complete metadata schema, that the 156 canonical resource URLs match the 156 promoted README resource URLs, and that required fields, dates, maturity labels, evidence links, and URL uniqueness are valid.
+The first command regenerates `docs/resource-catalog.json`. The remaining commands verify that the committed JSON exactly matches the Markdown source tables, that every record has the same complete metadata schema, that the 160 canonical resource URLs match the 160 promoted README resource URLs, and that required fields, dates, maturity labels, evidence links, and URL uniqueness are valid.
 
 | Source artifact | Role | Editing rule |
 |---|---|---|

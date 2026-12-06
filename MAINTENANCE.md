@@ -17,8 +17,8 @@ This register makes the repository’s curation cadence visible. It is a mainten
 |---|---|---|---|
 | Repository documentation and internal references | 2026-10-25 | Internal references, navigation, and specification citations reviewed; dead links repaired | 2026-11-25 |
 | External-link availability | 2026-10-25 | Availability check completed; repaired the OWASP AI guide reference, replaced a removed upstream MCP collection, and fixed the link-check workflow | 2026-11-01 |
-| High-risk agents, MCP servers, models, datasets, and labs | 2026-10-25 | Catalog metadata extended and re-verified for new agent, MCP, practice-lab, and case-study entries; pre-adoption upstream review remains mandatory | 2026-11-25 |
-| Standards, protocol, and benchmark sources | 2026-08-26 | Canonical sources recorded; check for new editions or supersession | 2026-11-26 |
+| High-risk agents, MCP servers, models, datasets, and labs | 2026-12-06 | Targeted review: Arm Metis v2.1.0, NemoClaw alpha, and AWS Continuum console/region differences. This is not a full inventory re-verification; pre-adoption review remains mandatory. | 2027-01-06 |
+| Standards, protocol, and benchmark sources | 2026-12-06 | OWASP Agentic Applications 2026 reviewed; Agentic Skills Top 10 recorded as public-review v1 draft. Other standards and protocols were not re-audited in this targeted update. | 2027-03-06 |
 | Full curation, evidence, and dual-use review | 2026-08-26 | Baseline policy and catalog review completed | 2027-02-26 |
 
 ## Maintainer Continuity

@@ -72,6 +72,7 @@ Security work involving AI benefits from a shared vocabulary, a lifecycle view, 
 | Resource | Type | Why it matters |
 |---|---|---|
 | [OWASP GenAI LLM Top 10](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) | Guidance | Current OWASP guidance for LLM and generative AI application risks; the former site is maintained as a historical entry point.[1] |
+| [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) | Agentic-system threat model | OWASP's 2026 taxonomy for risks across agent goals, tools, identity, supply chain, execution, memory, inter-agent communication, cascading failures, human trust, and rogue agents.[31] |
 | [OWASP AI Exchange](https://owaspai.org/) | Guidance | Security and privacy reference for AI systems — threat models, controls, and testing guidance; maintained as the successor to the OWASP AI Security and Privacy Guide. |
 | [NIST AI RMF](https://airc.nist.gov/airmf-resources/) | Framework | Voluntary framework organized around **Govern**, **Map**, **Measure**, and **Manage**.[2] |
 | [NCSC Secure AI System Development](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development) | Lifecycle guidance | Secure design, development, deployment, and operation/maintenance for AI systems.[3] |
@@ -92,6 +93,7 @@ An AI application is more than a model. Prompts, retrieval sources, vector store
 | Resource | Category | Description |
 |---|---|---|
 | [OWASP GenAI Security Project](https://genai.owasp.org/) | Community guidance | Active home for LLM, agentic AI, red teaming, incident response, and data-security resources. |
+| [OWASP Agentic Skills Top 10 (draft)](https://owasp.org/projects/agentic-skills-top-10) | Agent-skill supply-chain guidance | OWASP public-review v1 draft for risks in agent skill packages and extensions; it remains under active development and is not a finalized standard.[32] |
 | [Promptfoo](https://github.com/promptfoo/promptfoo) | Testing framework | Declarative evaluation, red teaming, and regression testing for LLM applications, agents, and RAG systems. |
 | [Garak](https://github.com/NVIDIA/garak) | LLM probing | Open-source LLM vulnerability scanner for systematic model-behavior probing. |
 | [PyRIT](https://github.com/Azure/PyRIT) | AI risk assessment | Microsoft framework for identifying and mitigating generative-AI risks. |
@@ -100,6 +102,7 @@ An AI application is more than a model. Prompts, retrieval sources, vector store
 | [Open Prompt Injection](https://github.com/liu00222/Open-Prompt-Injection) | Benchmark | Benchmark resources for studying prompt injection and defenses. |
 | [Agentic Radar](https://github.com/splx-ai/agentic-radar) | Agent security | CLI scanner for issues in agentic workflows. |
 | [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) | Skill and extension security | Scanner for agent skills and related supply-chain, permission, prompt-injection, and data-flow risks. Treat optional model-assisted analysis as an explicit data-handling decision.[21] |
+| [NVIDIA NemoClaw](https://github.com/NVIDIA/NemoClaw) | Agent runtime sandbox stack | Alpha reference stack built on OpenShell for policy-controlled agent execution, including filesystem, process, and network boundaries. Review the supported agent and policy coverage; it is not a production security guarantee. |
 | [Skill Scanner](https://github.com/cisco-ai-defense/skill-scanner) | Skills security | Cisco AI Defense scanner for agent-skill packages covering supply-chain and injection risks before installation; complements SkillSpector in pre-install review. |
 | [Agent Threat Rules](https://github.com/Agent-Threat-Rule/agent-threat-rules) | Detection-rule format | Machine-readable agent-threat detection rules and reference implementations. The upstream format is a working draft; assess maturity and test coverage before enforcement.[22] |
 | [OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard) | Memory security | OWASP project for detecting and preventing agent memory poisoning. |
@@ -158,6 +161,7 @@ The high-value role of AI in AppSec is improving discovery, triage, validation, 
 | [VLoc Bench](https://github.com/cisco-foundation-ai/vulnerability-localization-benchmark) | Localization | Benchmark for repository navigation, vulnerability localization, and patch verification. |
 | [Vulnhalla](https://github.com/cyberark/Vulnhalla) | CodeQL triage | LLM-assisted triage for vulnerability-hunting workflows. |
 | [VulnHuntr](https://github.com/protectai/vulnhuntr) | Code review | Open-source vulnerability-hunting assistance for codebases. |
+| [Arm Metis](https://github.com/arm/metis) | Agentic code review | Arm Product Security's source-aware AI code-review framework with finding-validation workflows; v2.1.0 was released on 2026-11-30. Treat results as advisory, not as a sandbox or substitute for deterministic evidence and human review. |
 | [Semgrep](https://github.com/semgrep/semgrep) | Static analysis | Deterministic companion to AI-assisted code review. |
 | [CodeQL](https://github.com/github/codeql) | Code analysis | Semantic code analysis and query ecosystem. |
 | [OSS-Fuzz](https://github.com/google/oss-fuzz) | Fuzzing | Continuous fuzzing for critical open-source projects. |
@@ -177,6 +181,7 @@ There is no universal “best” security agent. Capability depends on task, tar
 
 | Resource | Role | Curation note |
 |---|---|---|
+| [AWS Continuum for Penetration Testing (formerly AWS Security Agent)](https://docs.aws.amazon.com/continuum/latest/userguide/penetration-testing.html) | Managed application-security agent | Managed autonomous testing for verified web/API domains and STRIDE threat modeling. Continuous CI/CD tests and threat modeling reached GA on 2026-12-01; feature availability differs by console, so check the comparison before enabling a pipeline.[30][33] |
 | [PentAGI](https://github.com/vxcontrol/pentagi) | Authorized pentesting agent | Multi-agent system for complex security testing with sandboxing, multiple providers, knowledge-graph integrations, and observability. Review current permissions and deployment boundaries. |
 | [PentestGPT](https://github.com/GreyDGL/PentestGPT) | Human-guided testing | GPT-empowered assistance for penetration-testing research and authorized workflows. |
 | [HackingBuddyGPT](https://github.com/ipa-lab/hackingBuddyGPT) | Research agent | LLM-assisted security agent and benchmark resources. |
@@ -307,7 +312,6 @@ Case studies are useful when read for design choices and stated limitations, not
 
 | Source | Focus | Lesson |
 |---|---|---|
-| [AWS Security Agent](https://aws.amazon.com/blogs/security/inside-aws-security-agent-a-multi-agent-architecture-for-automated-penetration-testing/) | Multi-agent testing | Baseline coverage, specialized workers, validation, structured evidence, and explicit recognition that plausible findings require rigorous validation.[9] |
 | [Cloudflare Vulnerability Harness](https://blog.cloudflare.com/build-your-own-vulnerability-harness/) | Fleet-scale code security | External state, narrow agent context, separate hunting and validation, deduplication, and reproducible evidence before triage.[10] |
 | [Wiz AI Cyber Model Arena](https://www.wiz.io/blog/introducing-ai-cyber-model-arena-a-real-world-benchmark-for-ai-agents-in-cybersec) | Evaluation design | Separate model effects from agent effects, use ground truth, repeat trials, and isolate environments.[17] |
 | [Praetorian CVE Researcher](https://www.praetorian.com/blog/how-ai-agents-automate-cve-vulnerability-research/) | CVE automation | Research, technology correlation, detection design, critique, validation, and human review as distinct phases.[19] |
@@ -394,6 +398,10 @@ Every proposed entry should include a canonical URL, resource type, neutral desc
 [27]: https://arxiv.org/html/2603.11214v1 "Measuring AI Agents’ Progress on Multi-Step Cyber Attack Scenarios"
 [28]: https://developer.nvidia.com/blog/where-security-fits-in-an-ai-agent-stack/ "Where Security Fits in an AI Agent Stack"
 [29]: https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing "Incident Report: unsanctioned agent behaviour during cyber testing"
+[30]: https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/ "AWS Continuum continuous penetration testing and threat modeling GA"
+[31]: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/ "OWASP Top 10 for Agentic Applications 2026"
+[32]: https://owasp.org/projects/agentic-skills-top-10 "OWASP Agentic Skills Top 10"
+[33]: https://docs.aws.amazon.com/continuum/latest/userguide/pt-security-agent-comparison.html "Comparing Continuum for penetration testing and AWS Security Agent"
 
 ## Content review policy
 

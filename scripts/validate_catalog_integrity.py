@@ -66,8 +66,8 @@ if not isinstance(entries, list):
     fail("entries must be an array")
 if document.get("entry_count") != len(entries):
     fail(f"entry_count={document.get('entry_count')} does not match entries={len(entries)}")
-if len(entries) != 156:
-    fail(f"expected 156 canonical records; found {len(entries)}")
+if len(entries) != 160:
+    fail(f"expected 160 canonical records; found {len(entries)}")
 
 seen_urls: set[str] = set()
 seen_names: set[str] = set()

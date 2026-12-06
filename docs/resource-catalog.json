@@ -4,7 +4,7 @@
     "docs/RESOURCE_CATALOG.md",
     "docs/RESOURCE_CATALOG_SUPPLEMENT.md"
   ],
-  "entry_count": 156,
+  "entry_count": 160,
   "entries": [
     {
       "name": "OWASP GenAI LLM Top 10",
@@ -20,6 +20,36 @@
       "effects": "Knowledge",
       "evidence": "[Official project](https://genai.owasp.org/)",
       "usage_limits": "Use the current edition; retain version and review date in local policy."
+    },
+    {
+      "name": "OWASP Top 10 for Agentic Applications 2026",
+      "canonical_url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+      "catalog_source": "docs/RESOURCE_CATALOG.md",
+      "catalog_section": "Primary Guidance and Threat Knowledge",
+      "type": "Agentic-application risk taxonomy",
+      "maintainer_source": "OWASP GenAI Security Project",
+      "maturity": "Established guidance",
+      "license_conditions": "OWASP project/site terms; verify reuse terms for the specific publication.",
+      "status": "2026 edition published 2025-12-09; versioned OWASP guidance.",
+      "last_reviewed": "2026-12-06",
+      "effects": "Knowledge",
+      "evidence": "[Official OWASP resource](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/); [OWASP GenAI project](https://genai.owasp.org/)",
+      "usage_limits": "Use to structure agentic-application threat models and control reviews; it is a taxonomy, not an implementation test suite or certification."
+    },
+    {
+      "name": "OWASP Agentic Skills Top 10 (draft)",
+      "canonical_url": "https://owasp.org/projects/agentic-skills-top-10",
+      "catalog_source": "docs/RESOURCE_CATALOG.md",
+      "catalog_section": "Primary Guidance and Threat Knowledge",
+      "type": "Agent-skill risk checklist / draft taxonomy",
+      "maintainer_source": "OWASP",
+      "maturity": "Experimental",
+      "license_conditions": "CC BY-SA 4.0 per OWASP project page",
+      "status": "Public-review v1; OWASP project page describes active development / New Project Proposal as of 2026-12-06; not a final standard.",
+      "last_reviewed": "2026-12-06",
+      "effects": "Knowledge / skill-package review",
+      "evidence": "[OWASP project page](https://owasp.org/projects/agentic-skills-top-10); [Project repository](https://github.com/OWASP/www-project-agentic-skills-top-10)",
+      "usage_limits": "Treat only as a draft checklist; independently inspect skill instructions, manifests, bundled scripts, dependencies, permissions, and data flows. Do not claim conformance to a final standard."
     },
     {
       "name": "OWASP GenAI Security Project",
@@ -230,6 +260,21 @@
       "effects": "Read / detection, configuration-dependent",
       "evidence": "[Project README](https://github.com/Agent-Threat-Rule/agent-threat-rules)",
       "usage_limits": "Begin in advisory mode. Review rule maturity, false positives, relevant inputs, and enforcement behavior before blocking or automated response."
+    },
+    {
+      "name": "Arm Metis",
+      "canonical_url": "https://github.com/arm/metis",
+      "catalog_source": "docs/RESOURCE_CATALOG.md",
+      "catalog_section": "AI-Application Security Evaluation",
+      "type": "Agentic code-review framework",
+      "maintainer_source": "Arm Product Security Team",
+      "maturity": "Not assessed",
+      "license_conditions": "Apache-2.0 per repository license",
+      "status": "Active at review time; v2.1.0 released 2026-11-30.",
+      "last_reviewed": "2026-12-06",
+      "effects": "Local source analysis and analyzer execution; external model-provider calls, configuration-dependent",
+      "evidence": "[Project repository](https://github.com/arm/metis); [v2.1.0 release](https://github.com/arm/metis/releases/tag/v2.1.0)",
+      "usage_limits": "Run untrusted repositories in an isolated, least-privilege environment; source comments and documentation can carry prompt injection. Review provider data flows; Metis is not a sandbox, and AI findings require independent validation."
     },
     {
       "name": "Agent Scan (formerly mcp-scan)",
@@ -982,6 +1027,21 @@
       "usage_limits": "Confirm exact harness and event coverage in the support matrix. Local protection does not require Cloud; review integration permissions and any optional cloud data sharing before enabling them."
     },
     {
+      "name": "NVIDIA NemoClaw",
+      "canonical_url": "https://github.com/NVIDIA/NemoClaw",
+      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
+      "catalog_section": "AI-System Security and Evaluation",
+      "type": "Agent-runtime sandbox reference stack",
+      "maintainer_source": "NVIDIA",
+      "maturity": "Experimental",
+      "license_conditions": "Apache-2.0 per repository license",
+      "status": "Alpha project; community issue handling is best-effort. Agent Configs are the recommended path for new use; legacy runtime experience is experimental.",
+      "last_reviewed": "2026-12-06",
+      "effects": "Process, filesystem, and network policy enforcement around supported agent runtimes; managed inference and persisted state, configuration-dependent",
+      "evidence": "[Project repository](https://github.com/NVIDIA/NemoClaw)",
+      "usage_limits": "Treat as an alpha reference stack, not a guarantee of containment or a substitute for host security. Validate agent compatibility and policy coverage; deny by default, restrict egress and host access, keep production secrets out, and audit runtime effects before any operational use."
+    },
+    {
       "name": "Vulnhalla",
       "canonical_url": "https://github.com/cyberark/Vulnhalla",
       "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
@@ -1085,6 +1145,21 @@
       "effects": "Knowledge / read",
       "evidence": "[Canonical source](https://docs.oasis-open.org/sarif/sarif/v2.1.0/csprd01/sarif-v2.1.0-csprd01.html)",
       "usage_limits": "Use for interoperable result exchange; validate producer/consumer version compatibility."
+    },
+    {
+      "name": "AWS Continuum for Penetration Testing (formerly AWS Security Agent)",
+      "canonical_url": "https://docs.aws.amazon.com/continuum/latest/userguide/penetration-testing.html",
+      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
+      "catalog_section": "Authorized Security Agents and Security Automation",
+      "type": "Managed application-security service",
+      "maintainer_source": "Amazon Web Services",
+      "maturity": "Stable",
+      "license_conditions": "Proprietary AWS managed service; AWS service terms, IAM permissions, regional availability, and account pricing apply.",
+      "status": "Continuous penetration testing and STRIDE threat modeling reached GA on 2026-12-01. The Continuum console is limited to US East (N. Virginia) and US West (Oregon); AWS Security Agent console is available in 15 Regions. CI/CD continuous testing is available in the AWS Security Agent console, not the new Continuum console, as of 2026-12-06.",
+      "last_reviewed": "2026-12-06",
+      "effects": "External testing of verified target domains; CI/CD-triggered pentests; STRIDE threat modeling from design documents or source code; authenticated testing and application-state effects, configuration-dependent",
+      "evidence": "[Continuum penetration-testing guide](https://docs.aws.amazon.com/continuum/latest/userguide/penetration-testing.html); [GA announcement](https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/); [Console comparison](https://docs.aws.amazon.com/continuum/latest/userguide/pt-security-agent-comparison.html); [AWS Security Agent best practices](https://docs.aws.amazon.com/securityagent/latest/userguide/security-best-practices.html); [Original multi-agent architecture article](https://aws.amazon.com/blogs/security/inside-aws-security-agent-a-multi-agent-architecture-for-automated-penetration-testing/)",
+      "usage_limits": "Test only verified domains and explicitly authorized non-production copies; exclude live customer/sensitive data and production credentials. Restrict destinations and IAM/OIDC permissions, cap task-hours/cost, and validate findings, generated verification scripts, and remediation code before action."
     },
     {
       "name": "Zen-AI-Pentest",
@@ -2015,21 +2090,6 @@
       "effects": "Controlled execution",
       "evidence": "[Canonical source](https://archive.aicyberchallenge.com/)",
       "usage_limits": "Study released artifacts under their terms and preserve system/version context."
-    },
-    {
-      "name": "AWS Security Agent",
-      "canonical_url": "https://aws.amazon.com/blogs/security/inside-aws-security-agent-a-multi-agent-architecture-for-automated-penetration-testing/",
-      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
-      "catalog_section": "Foundations, Documentation, and Case Studies",
-      "type": "Vendor case study",
-      "maintainer_source": "AWS Security Blog",
-      "maturity": "Research artifact",
-      "license_conditions": "AWS site terms",
-      "status": "Canonical publisher/site source; current content lifecycle and item-specific conditions must be checked before adoption.",
-      "last_reviewed": "2026-08-26",
-      "effects": "Knowledge",
-      "evidence": "[Canonical source](https://aws.amazon.com/blogs/security/inside-aws-security-agent-a-multi-agent-architecture-for-automated-penetration-testing/)",
-      "usage_limits": "Treat stated architecture and results as a vendor case study, not independent benchmark evidence."
     },
     {
       "name": "Cloudflare Vulnerability Harness",
