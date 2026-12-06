@@ -4,7 +4,7 @@
     "docs/RESOURCE_CATALOG.md",
     "docs/RESOURCE_CATALOG_SUPPLEMENT.md"
   ],
-  "entry_count": 155,
+  "entry_count": 157,
   "entries": [
     {
       "name": "OWASP GenAI LLM Top 10",
@@ -356,6 +356,19 @@
       "effects": "External query",
       "adoption_boundary": "Do not submit sensitive samples or data without approval; protect API credentials and comply with provider terms.",
       "evidence": "[Project repository](https://github.com/w0h1v/mcp-virustotal)"
+    },
+    {
+      "name": "HACK THE MIRROR",
+      "canonical_url": "https://github.com/frangelbarrera/HACK-THE-MIRROR",
+      "catalog_source": "docs/RESOURCE_CATALOG.md",
+      "catalog_section": "MCP Servers and Security-Workflow Integrations",
+      "type": "Defensive assessment platform / MCP server",
+      "maintainer_source": "Frangel Barrera (project maintainer)",
+      "terms": "MIT",
+      "status": "Alpha 0.3.0; active at 2026-12-06",
+      "effects": "Offline evidence and simulation analysis; bounded live TCP connect checks only under explicit operator authorization",
+      "adoption_boundary": "Prefer offline or passive assessment for OT/ICS and other safety-critical systems. Live checks require a local policy, exact target and port scope, method, time window, and operator approval; no exploitation or write operations are implemented.",
+      "evidence": "[Project README](https://github.com/frangelbarrera/HACK-THE-MIRROR) and [Security Policy](https://github.com/frangelbarrera/HACK-THE-MIRROR/blob/main/SECURITY.md)"
     },
     {
       "name": "Primus",
@@ -783,6 +796,17 @@
       "adoption_boundary": "Run on your own workstation; it makes no network requests. Treat every finding as already exposed to the model provider and rotate it; review findings before redacting."
     },
     {
+      "name": "HOL Guard",
+      "canonical_url": "https://github.com/hashgraph-online/hol-guard",
+      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
+      "catalog_section": "AI-System Security and Evaluation",
+      "type": "Agent runtime security and policy enforcement",
+      "maintainer_source": "Hashgraph Online",
+      "terms_and_status": "Apache-2.0; active at 2026-12-06",
+      "effects": "Local reads and policy enforcement across supported harness hooks; optional cloud synchronization",
+      "adoption_boundary": "Confirm exact harness and event coverage in the support matrix. Local protection does not require Cloud; review integration permissions and any optional cloud data sharing before enabling them."
+    },
+    {
       "name": "Vulnhalla",
       "canonical_url": "https://github.com/cyberark/Vulnhalla",
       "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
@@ -869,17 +893,6 @@
       "terms_and_status": "License and current status not verified at review date",
       "effects": "Execution and network effects, configuration-dependent",
       "adoption_boundary": "Written authorization, an allowlisted lab or target scope, isolated credentials, and explicit approval for actions."
-    },
-    {
-      "name": "CyberStrikeAI",
-      "canonical_url": "https://github.com/AIPentest/CyberStrikeAI",
-      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
-      "catalog_section": "Authorized Security Agents and Security Automation",
-      "type": "Security automation platform",
-      "maintainer_source": "AIPentest",
-      "terms_and_status": "Apache-2.0 per repository license; active at 2026-10-25 review",
-      "effects": "Execution and network effects, configuration-dependent",
-      "adoption_boundary": "Review roles, integrations, egress, and tool permissions before any authorized use."
     },
     {
       "name": "OpenHack",

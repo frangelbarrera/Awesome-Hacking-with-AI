@@ -183,7 +183,6 @@ There is no universal “best” security agent. Capability depends on task, tar
 | [Shannon](https://github.com/KeygraphHQ/shannon) | Web and API security | Autonomous application-security project; assess any performance claim in its stated test setting. |
 | [Strix](https://github.com/usestrix/strix) | Application security | Agents for dynamic code analysis and validation. |
 | [Zen-AI-Pentest](https://github.com/SHAdd0WTAka/Zen-Ai-Pentest) | Framework | Multi-agent security testing framework; its tool integrations are privileged operations. |
-| [CyberStrikeAI](https://github.com/AIPentest/CyberStrikeAI) | Platform | AI-native tool orchestration, roles, and lifecycle management. |
 | [BugTraceAI](https://github.com/BugTraceAI/BugTraceAI) | Authorized security agent | Active Apache-2.0 open-source platform maintained by BugTraceAI for authorized security testing with multi-agent orchestration, independent validation, evidence capture, and reporting. Review tool permissions, scope, and isolation before use. |
 | [OpenHack](https://github.com/openhackai/OpenHack) | Code security | Multi-agent source-code scanner and validation system. |
 | [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) | MCP toolkit for authorized testing | MCP server that exposes a broad catalog of offensive security tools to AI agents. Every tool invocation is privileged execution, so restrict it to an approved lab with an explicit tool allowlist. |
