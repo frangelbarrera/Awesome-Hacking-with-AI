@@ -15,9 +15,9 @@ This register makes the repository’s curation cadence visible. It is a mainten
 
 | Area | Last review | Status | Next due |
 |---|---|---|---|
-| Repository documentation and internal references | 2026-10-25 | Internal references, navigation, and specification citations reviewed; dead links repaired | 2026-11-25 |
+| Repository documentation and internal references | 2026-12-06 | Contributor intake, PR template, catalog workflow, and dynamic record-count validation updated; README promotion now requires a complete catalog record and generated JSON. | 2027-01-06 |
 | External-link availability | 2026-10-25 | Availability check completed; repaired the OWASP AI guide reference, replaced a removed upstream MCP collection, and fixed the link-check workflow | 2026-11-01 |
-| High-risk agents, MCP servers, models, datasets, and labs | 2026-12-06 | Targeted review: Arm Metis v2.1.0, NemoClaw alpha, and AWS Continuum console/region differences. This is not a full inventory re-verification; pre-adoption review remains mandatory. | 2027-01-06 |
+| High-risk agents, MCP servers, models, datasets, and labs | 2026-12-06 | Phase 4 intake review: RedAmon, Ironheights, DevLab MCP Scanner, mcp-launch-audit, ScanMalware MCP, and the indirect prompt-injection lab. Added explicit execution, data-flow, approval, hosted-service, and research-scope limits. This is not a full inventory re-verification; pre-adoption review remains mandatory. | 2027-01-06 |
 | Standards, protocol, and benchmark sources | 2026-12-06 | OWASP Agentic Applications 2026 reviewed; Agentic Skills Top 10 recorded as public-review v1 draft. Other standards and protocols were not re-audited in this targeted update. | 2027-03-06 |
 | Full curation, evidence, and dual-use review | 2026-08-26 | Baseline policy and catalog review completed | 2027-02-26 |
 

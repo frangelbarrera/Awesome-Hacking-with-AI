@@ -11,10 +11,12 @@ Please read the [Curation Policy](docs/CURATION_POLICY.md) before opening an iss
 1. Fork the repository and create a focused branch.
 2. Check the relevant README section and guides to avoid duplicates.
 3. Add the resource to the most specific existing category. Propose a category only when it represents a durable gap.
-4. Use a neutral, concise description that explains the resource’s purpose and limits.
-5. Verify the canonical URL, maintainer, license or terms, current status, and the facts in the description.
-6. Include the source for quantitative, compatibility, maintenance, security, or benchmark claims.
-7. Open a pull request using the provided template.
+4. Add or update the matching ten-field record in `docs/RESOURCE_CATALOG.md` or `docs/RESOURCE_CATALOG_SUPPLEMENT.md` before promoting the resource in the README.
+5. Use a neutral, concise description that explains the resource’s purpose and limits.
+6. Verify the canonical URL, maintainer, license or terms, current status, and the facts in the description.
+7. Include the source for quantitative, compatibility, maintenance, security, or benchmark claims.
+8. Regenerate `docs/resource-catalog.json` with `python3 scripts/export_catalog.py`; do not edit the generated JSON by hand.
+9. Run the exporter check, catalog integrity validator, and catalog coverage validator before opening the pull request.
 
 A good contribution helps a reader answer: **What is this? Who maintains it? What problem does it address? What evidence supports material claims? What are its limits or safety implications?**
 
@@ -23,6 +25,7 @@ A good contribution helps a reader answer: **What is this? Who maintains it? Wha
 | Field | Required for | Notes |
 |---|---|---|
 | Canonical URL | All entries | Prefer the upstream project, publisher, DOI, or official documentation. |
+| Catalog metadata | Every resource promoted in README | A matching row with all ten canonical fields is mandatory in one of the Markdown catalogs; regenerate the JSON artifact in the same change. README-only resource additions are incomplete. |
 | Type and category | All entries | Examples: guide, standard, paper, dataset, model, benchmark, lab, tool, agent, or MCP server. |
 | Neutral description | All entries | Avoid unverified superlatives, marketing language, and ambiguous claims. |
 | Maintainer and license | Software, models, datasets, MCP | Include when the information is published by the source. |
