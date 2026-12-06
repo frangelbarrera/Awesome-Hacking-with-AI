@@ -4,6 +4,14 @@ on:
   schedule:
     - cron: '0 0 * * 0'
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '**/*.md'
+      - 'docs/resource-catalog.json'
+      - 'scripts/**/*.py'
+      - '.github/workflows/links.yml'
   pull_request:
     paths:
       - '**/*.md'
