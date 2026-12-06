@@ -4,7 +4,7 @@
     "docs/RESOURCE_CATALOG.md",
     "docs/RESOURCE_CATALOG_SUPPLEMENT.md"
   ],
-  "entry_count": 160,
+  "entry_count": 166,
   "entries": [
     {
       "name": "OWASP GenAI LLM Top 10",
@@ -380,6 +380,21 @@
       "effects": "Execution and network effects, configuration-dependent",
       "evidence": "[Archive notice](https://github.com/aliasrobotics/cai)",
       "usage_limits": "Historical research only. Do not adopt as a production dependency; the project states that it receives no further fixes or patches."
+    },
+    {
+      "name": "RedAmon",
+      "canonical_url": "https://github.com/samugit83/redamon",
+      "catalog_source": "docs/RESOURCE_CATALOG.md",
+      "catalog_section": "Authorized Security Agents and Frameworks",
+      "type": "Authorized penetration-testing agent framework",
+      "maintainer_source": "Samuele Giampieri (project author; self-submission)",
+      "maturity": "Not assessed",
+      "license_conditions": "MIT per repository; integrated third-party tools may carry additional licenses and conditions.",
+      "status": "Active at 2026-12-06 review; operational safeguards are configuration-dependent.",
+      "last_reviewed": "2026-12-06",
+      "effects": "Network queries and command execution against configured targets; local container/data operations; configured LLM-provider calls.",
+      "evidence": "[Canonical repository](https://github.com/samugit83/redamon); [MIT license](https://github.com/samugit83/redamon/blob/master/LICENSE); [AI agent guide](https://www.redamon.org/docs/ai-agent-guide); [Project settings registry](https://www.redamon.org/docs/project-settings-registry); [Rules of Engagement](https://www.redamon.org/docs/rules-of-engagement)",
+      "usage_limits": "Use only under written authorization and a narrowly allowlisted scope. High-impact approval/tool-confirmation controls default to enabled but are configuration-dependent and may be disabled by a role with sufficient privileges. Review actual project settings and permissions; the RoE workflow does not replace target authorization. Harden Docker/network exposure and review third-party licenses and model-provider data flows."
     },
     {
       "name": "Burp Suite MCP Server",
@@ -815,6 +830,21 @@
       "effects": "Controlled evaluation",
       "evidence": "[Canonical source](https://github.com/liu00222/Open-Prompt-Injection)",
       "usage_limits": "Use only as an evaluation resource; do not generalize results outside its task design."
+    },
+    {
+      "name": "Indirect prompt injection lab",
+      "canonical_url": "https://github.com/Excession-Labs/prompt-injection-lab",
+      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
+      "catalog_section": "AI-System Security and Evaluation",
+      "type": "Indirect prompt-injection research lab and dataset",
+      "maintainer_source": "Excession Labs",
+      "maturity": "Research artifact",
+      "license_conditions": "MIT per project repository; verify data-specific reuse conditions before redistribution.",
+      "status": "Experimental research artifact; reported results are project-authored and not independently reproduced.",
+      "last_reviewed": "2026-12-06",
+      "effects": "Controlled evaluation against a mock support agent; test dataset and trials.",
+      "evidence": "[Canonical repository](https://github.com/Excession-Labs/prompt-injection-lab); [Research write-up](https://airedteamingservices.com/research/indirect-prompt-injection-lab/)",
+      "usage_limits": "The mock-agent task and separately evaluated defenses do not establish production risk or combined-system effectiveness; reproduce with local test data and do not generalize beyond the documented experiment."
     },
     {
       "name": "OWASP Agent Memory Guard",
@@ -1417,6 +1447,21 @@
       "usage_limits": "Review tool permissions, scope, and isolation before use; validate findings independently."
     },
     {
+      "name": "Ironheights",
+      "canonical_url": "https://github.com/Frank-Masciopinto/ironheights",
+      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
+      "catalog_section": "Authorized Security Agents and Security Automation",
+      "type": "Agent-skill security scanner and local CLI",
+      "maintainer_source": "Frank Masciopinto (project author; self-submission)",
+      "maturity": "Experimental",
+      "license_conditions": "Apache-2.0 per repository license.",
+      "status": "Active, pre-1.0 at the 2026-12-06 review.",
+      "last_reviewed": "2026-12-06",
+      "effects": "Local static analysis; optional sandbox execution, local file changes, and external model queries.",
+      "evidence": "[Canonical repository](https://github.com/Frank-Masciopinto/ironheights); [Official project site](https://www.ironheights.dev); [Apache-2.0 license](https://github.com/Frank-Masciopinto/ironheights/blob/main/LICENSE)",
+      "usage_limits": "Default scans are local/static and read skill files as data; this does not certify safety. Optional sandbox/review commands can execute skill code or transmit skill text to a configured model. Baseline/quarantine commands write or move local files; static rules can miss runtime-fetched behavior and produce false positives. Use disposable isolation and review flags before use."
+    },
+    {
       "name": "OpenCTI",
       "canonical_url": "https://github.com/OpenCTI-Platform/opencti",
       "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
@@ -1880,6 +1925,51 @@
       "effects": "External query",
       "evidence": "[Canonical source](https://github.com/salemalem/npmscan-mcp-plugin)",
       "usage_limits": "Read-only: sends package names, versions, and manifest or lockfile contents to npmscan.com; no credentials required. Treat findings as advisory and have a person approve any dependency removal or upgrade."
+    },
+    {
+      "name": "mcp-launch-audit",
+      "canonical_url": "https://github.com/zColdWater/mcp-launch-audit",
+      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
+      "catalog_section": "Additional MCP Discovery and Review Resources",
+      "type": "MCP pre-launch web and DNS security scanner",
+      "maintainer_source": "zColdWater / ShipBastion",
+      "maturity": "Not assessed",
+      "license_conditions": "MIT per repository; hosted API is a separate service subject to provider terms.",
+      "status": "Active at the 2026-12-06 review; hosted endpoint documented by provider.",
+      "last_reviewed": "2026-12-06",
+      "effects": "Read-only external HTTP GET/HEAD, DNS/RDAP and public-registry queries; hosted-service processing.",
+      "evidence": "[Canonical repository](https://github.com/zColdWater/mcp-launch-audit); [Hosted MCP endpoint](https://api.shipbastion.com/mcp); [Privacy policy](https://shipbastion.com/privacy?lang=en); [Terms](https://shipbastion.com/terms?lang=en); [API documentation](https://shipbastion.com/docs)",
+      "usage_limits": "Use only on domains you own or are authorized to assess. Queries go to the hosted service; optional AI-visibility checks may send a brand name to external providers. Results may be incomplete or wrong and are not a penetration test, certification, or legal advice."
+    },
+    {
+      "name": "ScanMalware MCP",
+      "canonical_url": "https://github.com/scanmalware/mcp-server",
+      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
+      "catalog_section": "Additional MCP Discovery and Review Resources",
+      "type": "Hosted URL-scan archive and phishing-analysis MCP server",
+      "maintainer_source": "ScanMalware / Triop AB",
+      "maturity": "Not assessed",
+      "license_conditions": "Apache-2.0 for the MCP wrapper; hosted scanning service and archive are separate and not open source.",
+      "status": "Active at the 2026-12-06 review; keyless hosted endpoint.",
+      "last_reviewed": "2026-12-06",
+      "effects": "External lookups; remote URL submission and vote writes; AI analysis of submitted page content.",
+      "evidence": "[Canonical repository](https://github.com/scanmalware/mcp-server); [Privacy policy](https://scanmalware.com/privacy/); [API documentation](https://scanmalware.com/api-docs)",
+      "usage_limits": "Calls send lookup arguments and client metadata to ScanMalware. MCP request logs include tool, arguments, IP, user-agent and client name (about ten months at current volume); submitted URLs, pages and analyses are retained in a long-term archive; URL and page text are sent to an AI service in China for verdicts. Public scans are visible/searchable and may be posted socially. Avoid confidential URLs; treat returned titles, OCR and scripts as untrusted. Require human approval for submit_scan and submit_scan_report."
+    },
+    {
+      "name": "DevLab MCP Scanner",
+      "canonical_url": "https://github.com/devlab-group/mcp-scanner",
+      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
+      "catalog_section": "Additional MCP Discovery and Review Resources",
+      "type": "MCP security scanner",
+      "maintainer_source": "DevLab",
+      "maturity": "Not assessed",
+      "license_conditions": "Apache-2.0 per repository license.",
+      "status": "Active at the 2026-12-06 review.",
+      "last_reviewed": "2026-12-06",
+      "effects": "Local static analysis of source and packages; optional live-server authentication checks; stdio mode starts the target locally.",
+      "evidence": "[Canonical repository](https://github.com/devlab-group/mcp-scanner); [Apache-2.0 license](https://github.com/devlab-group/mcp-scanner/blob/master/LICENSE)",
+      "usage_limits": "Prefer source/package analysis for unknown targets. Stdio mode launches the server with caller privileges; run only trusted targets or isolate it. SAFE means all required checks completed without coverage gaps; partial/unknown results are not a pass."
     },
     {
       "name": "MCP Registry",

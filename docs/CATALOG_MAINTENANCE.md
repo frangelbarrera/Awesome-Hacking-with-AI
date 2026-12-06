@@ -19,7 +19,7 @@ Both Markdown source files use one identical ten-column schema:
 - **Evidence** must contain at least one canonical or primary-source link. Keep specific license, documentation, or paper links when they support the record. Performance and security claims require evidence beyond a generic project homepage.
 - **Usage limits** state the key authorization, scope, isolation, data-handling, or adoption boundary. A generic “use responsibly” is insufficient.
 
-The 160 catalog records correspond one-to-one with the 160 canonical resource URLs promoted in the README. Evidence links are supporting references, not additional resource records. Supplement-only context links are kept outside the canonical tables until promoted into the README.
+The catalog records correspond one-to-one with the canonical resource URLs promoted in the README. The current total is derived from the source tables and is not hard-coded in the exporter or validators. Evidence links are supporting references, not additional resource records. Supplement-only context links are kept outside the canonical tables until promoted into the README.
 
 ## 1. Update Procedure
 
@@ -32,7 +32,7 @@ python3 scripts/validate_catalog_integrity.py
 python3 scripts/validate_catalog_coverage.py
 ```
 
-The first command regenerates `docs/resource-catalog.json`. The remaining commands verify that the committed JSON exactly matches the Markdown source tables, that every record has the same complete metadata schema, that the 160 canonical resource URLs match the 160 promoted README resource URLs, and that required fields, dates, maturity labels, evidence links, and URL uniqueness are valid.
+The first command regenerates `docs/resource-catalog.json`. The remaining commands verify that the committed JSON exactly matches the Markdown source tables, that every record has the same complete metadata schema, that the canonical resource URLs match the promoted README resource URLs, and that required fields, dates, maturity labels, evidence links, and URL uniqueness are valid.
 
 | Source artifact | Role | Editing rule |
 |---|---|---|
@@ -61,7 +61,7 @@ Use cautious labels when evidence is incomplete. **Review Required** means the r
 
 | Change event | Required action |
 |---|---|
-| New README resource | Add a catalog row before or in the same change; run all four commands above. |
+| New README resource | Add a complete ten-field catalog row before or in the same change; promote the README entry only with its matching row and regenerated JSON. Run all four commands above. |
 | License/status evidence found | Update the row, retain the evidence link, identify the review date in the change record, and regenerate JSON. |
 | Upstream archive, transfer, or major release | Update status and canonical URL; check dependent documentation and links. |
 | Security concern or dual-use issue | Follow `SECURITY.md`; avoid publishing sensitive details before responsible review. |

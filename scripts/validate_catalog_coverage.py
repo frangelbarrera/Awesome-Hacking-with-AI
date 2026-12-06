@@ -71,11 +71,7 @@ if missing or extra:
         print("\n".join(f"- {url}" for url in extra))
     sys.exit(1)
 
-if len(required) != 160 or len(catalog_urls) != 160:
-    print(
-        f"Catalog coverage failed: expected 160 README resources and 160 canonical records; "
-        f"found {len(required)} and {len(catalog_urls)}."
-    )
-    sys.exit(1)
-
-print("Catalog coverage passed: all 160 README resources have exactly one canonical catalog record.")
+print(
+    f"Catalog coverage passed: all {len(required)} promoted README resource URLs "
+    "have exactly one canonical catalog record."
+)

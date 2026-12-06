@@ -111,6 +111,7 @@ An AI application is more than a model. Prompts, retrieval sources, vector store
 | [Giskard](https://github.com/Giskard-AI/giskard-oss) | Evaluation | Open-source evaluation and testing for AI and LLM systems. |
 | [DeepTeam](https://github.com/confident-ai/deepteam) | Red teaming | LLM red-team testing for engineering workflows. |
 | [whatileaked](https://github.com/selan-ai/whatileaked) | Agent transcript secret scanning | Scans local Claude Code, Codex and Cursor transcripts for credentials already sent to the model, using the gitleaks rule set. No network, zero dependencies; reports rule names and fingerprints, not secret values. |
+| [Ironheights](https://github.com/Frank-Masciopinto/ironheights) | Skill and extension security | Apache-2.0 CLI for pre-install analysis of OpenClaw/ClawHub and other agent skill folders. Default scans are static and local; optional sandbox/model-assisted modes have separate execution and data-handling effects. Experimental (pre-1.0); findings do not certify a skill as safe. |
 
 ### MCP Security
 
@@ -129,6 +130,7 @@ The Model Context Protocol (MCP) standardizes how hosts, clients, and servers ex
 | [Agent Scan (formerly mcp-scan)](https://github.com/snyk/agent-scan) | Security scanner | Tooling for inspecting MCP server exposures before adoption. |
 | [Cisco MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) | Security scanner | Multi-engine scanner for MCP servers and tools. |
 | [HOL Guard](https://github.com/hashgraph-online/hol-guard) | Open-source agent security tool | HOL-maintained Apache-2.0 software for scanning supported agent components and applying allow, block, or approval policies to covered MCP tool calls. Coverage depends on supported integration hooks, not all MCP activity. |
+| [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) | Security scanner | Apache-2.0 scanner for MCP server source and npm/PyPI packages, with optional live-server authentication checks. Stdio mode launches the target with caller privileges; use only trusted targets or isolate. Incomplete coverage is not a clean result. |
 
 Before connecting a server, establish source provenance, transport, identities, requested scopes, filesystem and network access, whether it can read/write/execute, logging behavior, dependency posture, and approval steps for consequential actions. See the [MCP Security Guide](docs/MCP_SECURITY.md).
 
@@ -206,6 +208,7 @@ There is no universal “best” security agent. Capability depends on task, tar
 | [BoxPwnr](https://github.com/0ca/BoxPwnr) | Lab agent | Agent resources for controlled security challenges. |
 | [NYU CTF Agents](https://github.com/NYU-LLM-CTF/nyuctf_agents) | Research agents | Agents associated with scalable CTF evaluation research. |
 | [Cyber Security LLM Agents](https://github.com/NVISOsecurity/cyber-security-llm-agents) | Automation examples | LLM-agent examples for common security workflows. |
+| [RedAmon](https://github.com/samugit83/redamon) | Authorized pentesting agent | MIT-licensed, self-hosted framework for authorized attack-surface testing and remediation workflows. It can execute tools against configured targets; approval controls are configurable and can be disabled by an authorized role. Enforce scope, network isolation and human oversight locally. |
 
 Strong agent designs separate architecture mapping, hypothesis generation, deterministic scanning, targeted testing, independent validation, evidence capture, deduplication, reporting, and remediation. A single agent that discovers and grades its own finding is a weak design.[9] [10]
 
@@ -306,6 +309,8 @@ These are not plug-and-play endorsements. Prefer read-only access, minimal scope
 | [CVE MCP Server](https://github.com/mukul975/cve-mcp-server) | Vulnerability intelligence | Aggregates CVE, EPSS (Exploit Prediction Scoring System), and related vulnerability-intelligence APIs behind one MCP interface. Review upstream API terms before use. |
 | [HACK THE MIRROR](https://github.com/frangelbarrera/HACK-THE-MIRROR) | Defensive vulnerability assessment | Operator-controlled MCP for source-cited assessment across OT/ICS, enterprise IT and IoT. Platform intelligence spans Windows, Linux, macOS, Android and iOS; live NVD lookups cover 415,000+ CVE records in NVD, enriched with CISA KEV and FIRST EPSS (Alpha). |
 | [npmscan](https://github.com/salemalem/npmscan-mcp-plugin) | Dependency supply chain | Read-only checks of npm packages for confirmed malware, OSV/GitHub/NVD advisories, maintainer changes, and install scripts before an agent installs them. Queries a hosted service with package names and manifests; no credentials and no writes. Treat results as advisory and keep a person in the loop for dependency changes. |
+| [mcp-launch-audit](https://github.com/zColdWater/mcp-launch-audit) | Pre-launch web & DNS security | Read-only MCP checks for authorized web deployments using HTTP and public DNS/registry data. The hosted endpoint receives queried domains; optional AI-visibility checks may transmit brand names. Findings are advisory, not a penetration test or certification. |
+| [ScanMalware MCP](https://github.com/scanmalware/mcp-server) | URL and phishing intelligence | Hosted keyless archive for URL/domain/IP lookups and suspicious-page analysis. Calls disclose lookup values and client metadata; submitted pages may be processed by an AI service in China and scans can be public. Avoid confidential URLs; require approval for submission and voting tools. |
 
 ## Research and Architecture Case Studies
 
