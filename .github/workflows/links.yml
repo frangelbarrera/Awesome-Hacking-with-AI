@@ -149,6 +149,8 @@ jobs:
           PY
       - name: Validate catalog coverage
         run: python3 scripts/validate_catalog_coverage.py
+      - name: Validate README quality
+        run: python3 scripts/validate_readme_quality.py
       - name: Verify generated catalog freshness
         run: python3 scripts/export_catalog.py --check
       - name: Validate generated catalog integrity

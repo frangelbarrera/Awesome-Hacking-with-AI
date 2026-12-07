@@ -16,6 +16,24 @@
 
 This repository is for security practitioners, AI engineers, researchers, educators, and authorized red teams. It is deliberately broad: the aim is to explain **what a resource does, why it matters, what evidence supports it, and where it belongs in a responsible workflow**.
 
+## Reference Map
+
+Use this README as the primary catalogue. The sections below are intentionally visible here so that readers can discover practical resources without first opening the technical documentation. The `docs/` directory contains the deeper guides, review policies, schemas, maintenance procedures, and generated artifacts that support this catalogue.
+
+| Need | Primary README section | Supporting material |
+|---|---|---|
+| Establish an AI-security vocabulary and risk model | [Foundations, Governance, and Threat Taxonomies](#foundations-governance-and-threat-taxonomies) | [Curation Policy](docs/CURATION_POLICY.md) |
+| Secure an LLM, RAG, agent, skill, or memory system | [Security for AI Systems](#security-for-ai-systems) | [AI Security Guide](docs/AI_SECURITY_GUIDE.md) and [Agentic Security Guide](docs/AGENTIC_SECURITY_GUIDE.md) |
+| Review or build an MCP integration | [MCP Security](#mcp-security) and [MCP Servers for Security Workflows](#mcp-servers-for-security-workflows) | [MCP Security Guide](docs/MCP_SECURITY.md) and [MCP review checklist](docs/PRE_ADOPTION_REVIEW.md) |
+| Use AI in authorized security work | [AI for Security](#ai-for-security) | [Authorized Security Agents](#authorized-security-agents) and [Pre-Adoption Review](docs/PRE_ADOPTION_REVIEW.md) |
+| Select models, datasets, or benchmarks | [Models, Data, and Adaptation](#models-data-and-adaptation) and [Benchmarks, Cyber Ranges, and Evaluation](#benchmarks-cyber-ranges-and-evaluation) | [Models, Data, and Evaluation Guide](docs/MODELS_DATA_AND_EVALUATION.md) |
+| Learn and practise safely | [Practice Arenas, CTFs, and Learning Labs](#practice-arenas-ctfs-and-learning-labs) and [Learning Path](#learning-path) | [Benchmarking and Evidence Guide](docs/BENCHMARKING_AND_EVIDENCE.md) |
+| Follow field developments | [Research and Architecture Case Studies](#research-and-architecture-case-studies) and [Community Voices and Continuing Coverage](#community-voices-and-continuing-coverage) | [Maintenance Register](MAINTENANCE.md) |
+
+### Editorial Status Legend
+
+The catalogue distinguishes **Established guidance**, **Stable**, **Research artifact**, **Training environment**, **Experimental**, **Archived**, **Historical**, and **Not assessed**. These labels describe the evidence available to the repository; they are not product certifications. A resource marked **Review Required** needs local authorization, dependency and license review, permission analysis, isolation, and human approval before operational use. See the [catalogue schema](docs/CATALOG_SCHEMA.md) and [curation policy](docs/CURATION_POLICY.md).
+
 ## Responsible Use
 
 All practical security work must be explicitly authorized, legally compliant, and proportionate to the agreed scope. This repository supports research, education, hardening, validation, detection, remediation, disclosure, and authorized testing. It does not provide instructions for unauthorized access, evading protections, deploying malware, operating command-and-control, impersonating people, or targeting third-party systems.
