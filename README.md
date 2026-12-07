@@ -1,6 +1,3 @@
-# Awesome Hacking with AI
-
----
 
 <div align="center">
 
