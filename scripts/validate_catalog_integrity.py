@@ -20,6 +20,8 @@ REQUIRED_FIELDS = {
     "canonical_url",
     "catalog_source",
     "catalog_section",
+    "taxonomy_id",
+    "taxonomy_label",
     "type",
     "maintainer_source",
     "maturity",
@@ -29,6 +31,19 @@ REQUIRED_FIELDS = {
     "effects",
     "evidence",
     "usage_limits",
+}
+TAXONOMY_IDS = {
+    "foundations",
+    "ai-system-security",
+    "authorized-security",
+    "mcp",
+    "models-data",
+    "benchmarks",
+    "safe-labs",
+    "application-security",
+    "security-operations",
+    "research-learning",
+    "community",
 }
 MATURITY_VALUES = {
     "Established guidance",
@@ -56,8 +71,8 @@ try:
 except json.JSONDecodeError as error:
     fail(f"invalid JSON: {error}")
 
-if document.get("schema_version") != "2.0":
-    fail("unsupported schema_version; expected 2.0")
+if document.get("schema_version") != "2.1":
+    fail("unsupported schema_version; expected 2.1")
 if set(document.get("generated_from", [])) != EXPECTED_SOURCES:
     fail("generated_from does not list the canonical catalog Markdown sources")
 
@@ -66,6 +81,9 @@ if not isinstance(entries, list):
     fail("entries must be an array")
 if document.get("entry_count") != len(entries):
     fail(f"entry_count={document.get('entry_count')} does not match entries={len(entries)}")
+taxonomy_counts = document.get("taxonomy_counts")
+if not isinstance(taxonomy_counts, dict):
+    fail("taxonomy_counts must be an object")
 
 seen_urls: set[str] = set()
 seen_names: set[str] = set()
@@ -89,6 +107,8 @@ for index, entry in enumerate(entries, start=1):
 
     if entry["catalog_source"] not in EXPECTED_SOURCES:
         fail(f"entry {index} has an unknown catalog_source")
+    if entry["taxonomy_id"] not in TAXONOMY_IDS:
+        fail(f"entry {index} has unsupported taxonomy_id: {entry['taxonomy_id']!r}")
     if entry["maturity"] not in MATURITY_VALUES:
         fail(f"entry {index} has unsupported maturity: {entry['maturity']!r}")
 
@@ -117,6 +137,12 @@ for index, entry in enumerate(entries, start=1):
         evidence_parsed = urlparse(evidence_url)
         if evidence_parsed.scheme not in {"http", "https"} or not evidence_parsed.netloc:
             fail(f"entry {index} has an invalid evidence URL: {evidence_url!r}")
+
+actual_taxonomy_counts: dict[str, int] = {}
+for entry in entries:
+    actual_taxonomy_counts[entry["taxonomy_id"]] = actual_taxonomy_counts.get(entry["taxonomy_id"], 0) + 1
+if taxonomy_counts != dict(sorted(actual_taxonomy_counts.items())):
+    fail("taxonomy_counts does not match entry classifications")
 
 print(
     f"Catalog integrity passed: {len(entries)} records; "

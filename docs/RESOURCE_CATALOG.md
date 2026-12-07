@@ -2,6 +2,8 @@
 
 This catalog supplements the discovery tables in the README. It gives selected high-impact resources normalized metadata so readers can distinguish a canonical project link from a maintained, authorized, and appropriate deployment choice.
 
+Each record receives one stable primary category in the generated JSON export; the category is derived from the source section and documented in the [Repository Taxonomy](TAXONOMY.md). Cross-cutting facets remain visible in the README without duplicating canonical records.
+
 > **Catalog scope:** every resource URL promoted in the README has one canonical metadata record in the Markdown catalogs. Record totals are derived from the source tables rather than fixed in validation logic. The 2026-12-06 Phase 3 update is a targeted source review of the new OWASP, Arm, NVIDIA, and AWS entries; it does not reset historical dates or re-attest every other resource's license, release, or maintenance claim. “Active” is bounded to the stated review date and is not a warranty.
 
 ## Reading the Catalog

@@ -9,6 +9,7 @@ This document defines the minimum metadata expected for a resource promoted in t
 | `name` | Reader-facing resource name, matching the canonical link text. |
 | `canonical_url` | Official project, publisher, DOI, model card, dataset, or author-controlled URL. |
 | `type` | Controlled resource kind such as guidance, framework, tool, agent, MCP server, model, dataset, benchmark, lab, incident, course, book, or community. |
+| `taxonomy_id` / `taxonomy_label` | Stable primary category derived from the catalog section; see [Repository Taxonomy](TAXONOMY.md). |
 | `maintainer_source` | Owner, maintainer, publisher, author, or organization responsible for the source. |
 | `maturity` | Conservative evidence label; never a substitute for a security assessment. |
 | `license_conditions` | Published license, terms, access restrictions, or an explicit statement that they require review. |
@@ -47,4 +48,4 @@ Entries with execution, write, network, credential, sensitive-data, or third-par
 
 ## Source-of-truth rule
 
-The Markdown tables are edited deliberately and reviewed as human-readable records. `docs/resource-catalog.json` is generated output and must never be hand-edited. A generated artifact is current only when `scripts/export_catalog.py --check` passes.
+The Markdown tables are edited deliberately and reviewed as human-readable records. `docs/resource-catalog.json` is generated output with schema version `2.1` and must never be hand-edited. A generated artifact is current only when `scripts/export_catalog.py --check` passes.

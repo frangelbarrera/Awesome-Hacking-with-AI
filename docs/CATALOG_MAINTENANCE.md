@@ -10,7 +10,7 @@ The Markdown catalogs are the human-readable source of truth for promoted resour
 
 Both Markdown source files use one identical ten-column schema:
 
-`Resource`, `Type`, `Maintainer / source`, `Maturity`, `License / conditions`, `Status`, `Last reviewed`, `Effects`, `Evidence`, and `Usage limits`.
+`Resource`, `Type`, `Maintainer / source`, `Maturity`, `License / conditions`, `Status`, `Last reviewed`, `Effects`, `Evidence`, and `Usage limits`. The generated JSON additionally records one stable `taxonomy_id` and `taxonomy_label` derived from the source section; see the [Repository Taxonomy](TAXONOMY.md).
 
 - **Maturity** is a controlled, conservative label: `Established guidance`, `Stable`, `Research artifact`, `Training environment`, `Experimental`, `Archived`, `Historical`, or `Not assessed`. It must not be inferred from popularity or stars.
 - **License / conditions** records the actual published license or applicable site, publisher, model-card, dataset-card, and access conditions. Unknown terms must say they are not independently verified; do not use “no license” unless the source explicitly says so.
@@ -30,9 +30,10 @@ python3 scripts/export_catalog.py
 python3 scripts/export_catalog.py --check
 python3 scripts/validate_catalog_integrity.py
 python3 scripts/validate_catalog_coverage.py
+python3 scripts/validate_readme_quality.py
 ```
 
-The first command regenerates `docs/resource-catalog.json`. The remaining commands verify that the committed JSON exactly matches the Markdown source tables, that every record has the same complete metadata schema, that the canonical resource URLs match the promoted README resource URLs, and that required fields, dates, maturity labels, evidence links, and URL uniqueness are valid.
+The first command regenerates `docs/resource-catalog.json`. The remaining commands verify that the committed JSON exactly matches the Markdown source tables, that every record has the same complete metadata schema and taxonomy, that the canonical resource URLs match the promoted README resource URLs, and that required fields, dates, maturity labels, evidence links, and URL uniqueness are valid.
 
 | Source artifact | Role | Editing rule |
 |---|---|---|

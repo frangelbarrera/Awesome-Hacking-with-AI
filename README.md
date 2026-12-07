@@ -32,7 +32,7 @@ Use this README as the primary catalogue. The sections below are intentionally v
 
 ### Editorial Status Legend
 
-The catalogue distinguishes **Established guidance**, **Stable**, **Research artifact**, **Training environment**, **Experimental**, **Archived**, **Historical**, and **Not assessed**. These labels describe the evidence available to the repository; they are not product certifications. A resource marked **Review Required** needs local authorization, dependency and license review, permission analysis, isolation, and human approval before operational use. See the [catalogue schema](docs/CATALOG_SCHEMA.md) and [curation policy](docs/CURATION_POLICY.md).
+The catalogue distinguishes **Established guidance**, **Stable**, **Research artifact**, **Training environment**, **Experimental**, **Archived**, **Historical**, and **Not assessed**. These labels describe the evidence available to the repository; they are not product certifications. A resource marked **Review Required** needs local authorization, dependency and license review, permission analysis, isolation, and human approval before operational use. See the [catalogue schema](docs/CATALOG_SCHEMA.md), [repository taxonomy](docs/TAXONOMY.md), and [curation policy](docs/CURATION_POLICY.md).
 
 ## Responsible Use
 

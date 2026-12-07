@@ -14,6 +14,24 @@ SOURCES = [
     ROOT / "docs" / "RESOURCE_CATALOG_SUPPLEMENT.md",
 ]
 OUTPUT = ROOT / "docs" / "resource-catalog.json"
+TAXONOMY = {
+    "Primary Guidance and Threat Knowledge": ("foundations", "Foundations and threat knowledge"),
+    "AI-System Security and Evaluation": ("ai-system-security", "Security for AI systems"),
+    "AI-Application Security Evaluation": ("ai-system-security", "Security for AI systems"),
+    "Authorized Security Agents and Frameworks": ("authorized-security", "Authorized AI for security"),
+    "Authorized Security Agents and Security Automation": ("authorized-security", "Authorized AI for security"),
+    "MCP Servers and Security-Workflow Integrations": ("mcp", "MCP and agent protocols"),
+    "Additional MCP Discovery and Review Resources": ("mcp", "MCP and agent protocols"),
+    "Models, Data, and Research Artifacts": ("models-data", "Models, data, and adaptation"),
+    "Models, Data, and Benchmarks": ("models-data", "Models, data, and adaptation"),
+    "Benchmarks and Controlled Environments": ("benchmarks", "Benchmarks and evaluation"),
+    "Intentionally Vulnerable Learning Environments": ("safe-labs", "Safe labs and learning environments"),
+    "Application Security, Code Analysis, and Vulnerability Research": ("application-security", "Application and vulnerability security"),
+    "Threat Intelligence, Detection, and Security Operations": ("security-operations", "Threat intelligence and security operations"),
+    "Foundations, Documentation, and Case Studies": ("research-learning", "Research and learning"),
+    "Practice Arenas and Learning Environments": ("safe-labs", "Safe labs and learning environments"),
+    "Community Voices and Continuing Coverage": ("community", "Articles, books, courses, and communities"),
+}
 HEADERS = [
     "Resource",
     "Type",
@@ -65,11 +83,19 @@ def parse_table(source: Path, heading: str, header: list[str], rows: list[str]) 
                 f"{source.relative_to(ROOT)} / {heading}: row {row_number} "
                 "does not begin with a canonical Resource link"
             )
+        try:
+            taxonomy_id, taxonomy_label = TAXONOMY[heading]
+        except KeyError as error:
+            raise ValueError(
+                f"{source.relative_to(ROOT)} / {heading}: section has no taxonomy mapping"
+            ) from error
         entry = {
             "name": match.group(1),
             "canonical_url": match.group(2),
             "catalog_source": str(source.relative_to(ROOT)),
             "catalog_section": heading,
+            "taxonomy_id": taxonomy_id,
+            "taxonomy_label": taxonomy_label,
         }
         entry.update(dict(zip(FIELDS, cells[1:], strict=True)))
         entries.append(entry)
@@ -107,10 +133,15 @@ def render() -> str:
     if len(set(urls)) != len(urls):
         raise ValueError("Duplicate canonical resource URLs found in Markdown sources")
 
+    taxonomy_counts: dict[str, int] = {}
+    for entry in entries:
+        taxonomy_counts[entry["taxonomy_id"]] = taxonomy_counts.get(entry["taxonomy_id"], 0) + 1
+
     document = {
-        "schema_version": "2.0",
+        "schema_version": "2.1",
         "generated_from": [str(source.relative_to(ROOT)) for source in SOURCES],
         "entry_count": len(entries),
+        "taxonomy_counts": dict(sorted(taxonomy_counts.items())),
         "entries": entries,
     }
     return json.dumps(document, indent=2, ensure_ascii=False) + "\n"
