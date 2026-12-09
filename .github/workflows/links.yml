@@ -32,7 +32,7 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
-            --no-progress --verbose --accept 200,429
+            --no-progress --verbose --accept 200,202,429
             --exclude '^https?://genai\.owasp\.org/?$'
             --exclude '^https?://genai\.owasp\.org/resource/cheatsheet-a-practical-guide-for-securely-using-third-party-mcp-servers-1-0/?$'
             --exclude '^https?://genai\.owasp\.org/resource/owasp-genai-llm-top-10-2026/?$'
