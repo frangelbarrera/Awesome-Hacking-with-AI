@@ -42,6 +42,8 @@ jobs:
             --exclude '^https?://www\.oecd\.org/en/publications/defining-ai-incidents-and-related-terms_d1a8d965-en\.html/?$'
             --exclude '^https?://www\.oreilly\.com/library/view/security-with-ai/9781492043133/?$'
             --exclude '^https?://www\.oreilly\.com/library/view/security-with-ai/9781492043133/copyright-page01\.html/?$'
+            --exclude '^https?://online\.stanford\.edu/courses/xacs134-ai-security/?$'
+            --exclude '^https?://csrc\.nist\.gov/pubs/ai/100/2/e2023/final/?$'
             --root-dir "$(pwd)"
             './*.md' LICENSE docs .github
           format: json
@@ -116,6 +118,8 @@ jobs:
               re.compile(r"^https?://www\.oecd\.org/en/publications/defining-ai-incidents-and-related-terms_d1a8d965-en\.html/?$", re.IGNORECASE),
               re.compile(r"^https?://www\.oreilly\.com/library/view/security-with-ai/9781492043133/?$", re.IGNORECASE),
               re.compile(r"^https?://www\.oreilly\.com/library/view/security-with-ai/9781492043133/copyright-page01\.html/?$", re.IGNORECASE),
+              re.compile(r"^https?://online\.stanford\.edu/courses/xacs134-ai-security/?$", re.IGNORECASE),
+              re.compile(r"^https?://csrc\.nist\.gov/pubs/ai/100/2/e2023/final/?$", re.IGNORECASE),
           )
           unexpected_exclusions = []
           if excluded:
