@@ -101,6 +101,14 @@ Security work involving AI benefits from a shared vocabulary, a lifecycle view, 
 | [MLSecOps Top 10](https://ethical.institute/security.html/) | Practice guide | Security perspective on the ML lifecycle and operational controls. |
 | [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) | Incident resource | Open database of AI agent security incidents (prompt injection, agent supply chain, MCP, rogue agent actions); each record links at least one primary source and labels confirmed harm and AI involvement. Classifications are the editors', not official findings. |
 
+### Phase 2 additions — Incidents and vulnerability knowledge
+
+| Resource | Type | Why it belongs here |
+|---|---|---|
+| [OECD AI Incidents and Hazards Monitor](https://oecd.ai/en/incidents) | AI incident and hazard monitor | Adds an internationally scoped source that separates incidents from hazards. Use for evidence discovery and trend monitoring. Check the original reporting before making factual or quantitative claims. |
+| [AI Vulnerability Database (AVID) Database](https://avidml.org/database/) | AI vulnerability and failure-mode database | Extends the existing AVID taxonomy into structured vulnerability records and advisories. Verify each linked advisory, affected version, fix, and evidence before remediation or disclosure decisions. |
+| [Hugging Face Security incident disclosure — July 2026](https://huggingface.co/blog/security-incident-july-2026) | First-party AI platform incident advisory | Adds a detailed first-party disclosure covering code execution, credential harvesting, lateral movement, and containment. Use for defensive lessons and supply-chain threat modeling. Do not reproduce credentials, exploit payloads, or command-and-control artifacts. |
+
 ## Security for AI Systems
 
 ### LLM, RAG, and Agent Security
@@ -246,6 +254,32 @@ AI can reduce toil in intelligence gathering, alert triage, detection engineerin
 | [CTI-Bench](https://huggingface.co/datasets/AI4Sec/cti-bench) | Benchmark | LLM benchmark focused on cyber-threat-intelligence tasks. |
 | [SECURE](https://github.com/aiforsec/SECURE) | Benchmark | Cybersecurity scenario dataset for extraction, understanding, and reasoning. |
 
+### Phase 2 additions — New security agents
+
+| Resource | Type | Why it belongs here |
+|---|---|---|
+| [Microsoft Security Copilot](https://learn.microsoft.com/en-us/copilot/security/) | Managed defensive security-agent platform | Adds a major first-party enterprise defensive-agent platform with built-in, partner, custom, and MCP-connected agents. Use in an authorized tenant with least privilege, approved connectors, audit logging, and human review for containment or remediation. |
+| [Google Security Operations Agentic SOC](https://cloud.google.com/solutions/security/agentic-soc) | Managed defensive security-agent platform | Adds a cloud-native agentic SOC with named defensive agents and operational controls. Restrict to an authorized tenant and approved log sources. Configure IAM, quotas, filters, and approval gates; verify high-impact actions. |
+| [Horizon3.ai NodeZero](https://horizon3.ai/nodezero/) | Authorized penetration-testing and validation platform | Adds commercial offensive validation focused on proving attack paths and verifying fixes. Use only under written authorization, allowlisted scope, agreed windows, rate limits, monitoring, and customer-approved proof handling. |
+
+### Phase 2 additions — DFIR and CTI foundations
+
+| Resource | Type | Why it belongs here |
+|---|---|---|
+| [Velociraptor](https://www.velociraptor-docs.org/docs/overview/) | Endpoint monitoring, digital forensics, and incident-response platform | Adds endpoint evidence collection and live hunting to the existing CTI and detection coverage. Use only on authorized endpoints. Apply least privilege, narrow collection scopes, preserve chain of custody, and review VQL and third-party execution. |
+| [Timesketch](https://timesketch.org/) | Collaborative forensic timeline-analysis platform | Adds collaborative DFIR timeline analysis complementary to endpoint collection. Use with lawfully collected, access-controlled evidence. Preserve provenance and restrict collaborators; annotations are analyst aids, not conclusive findings. |
+| [STIX Version 2.1](https://www.oasis-open.org/standard/stix-version-2-1/) | Cyber-threat-intelligence representation standard | Adds the canonical CTI data model underlying interoperable sharing and automation. Validate provenance and markings and enforce sharing rules. Machine-readable indicators still require analyst review before action. |
+| [TAXII Version 2.1](https://www.oasis-open.org/standard/taxii-version-2-1/) | Cyber-threat-intelligence exchange protocol | Adds the canonical transport standard for interoperable CTI exchange. Use authenticated clients and servers with TLS, least privilege, rate limits, provenance checks, and sharing-policy enforcement. |
+
+### Phase 2 additions — AppSec and supply-chain analysis
+
+| Resource | Type | Why it belongs here |
+|---|---|---|
+| [Joern](https://github.com/joernio/joern) | Code-property-graph analysis platform | Adds cross-language code-property-graph analysis beyond Semgrep and CodeQL. Analyze authorized code and binaries in isolated, least-privilege environments. Treat findings as hypotheses requiring validation. |
+| [Fuzz Introspector](https://github.com/ossf/fuzz-introspector) | Fuzzing analysis and coverage-introspection tool | Adds diagnosis of fuzz-harness blind spots and reachability blockers. Use authorized source trees and fuzzing outputs. Low coverage is not evidence that software is safe; validate with reproducible tests. |
+| [OpenSSF Scorecard](https://github.com/ossf/scorecard) | Open-source supply-chain posture assessment tool | Adds measurable repository and dependency supply-chain controls. Treat scores as signals, not proof of safety. Protect API tokens and avoid automated rejection without policy review. |
+| [CISA Vulnrichment](https://github.com/cisagov/vulnrichment) | Public CVE enrichment dataset and triage workflow | Adds authoritative machine-readable CVE enrichment and SSVC context. Use enrichment as triage context, not as a substitute for vendor advisories, affected-version analysis, or local risk decisions. |
+
 ## Models, Data, and Adaptation
 
 Model specialization is not synonymous with training a model from scratch. **RAG** adds context at inference time without changing weights. **Instruction tuning** adapts behavior to instruction-response examples. **PEFT/LoRA** updates a small parameter subset. **Domain-adaptive continuous pretraining** adds domain knowledge through further pretraining. **Distillation** transfers behavior from a larger model to a smaller one. The right approach depends on objectives, data, permissions, risk tolerance, and evaluation.[12]
@@ -267,6 +301,17 @@ Model specialization is not synonymous with training a model from scratch. **RAG
 
 Any model, dataset, or adapter entry should state its license, source, intended use, limitations, data provenance, safety evaluation, benchmark protocol, and review date. The safety study found reduced safety resilience after fine-tuning in its evaluated settings; utility gains must not substitute for safety testing.[14]
 
+### Phase 2 additions — Models and data
+
+| Resource | Type | Why it belongs here |
+|---|---|---|
+| [VulnLLM-R-7B](https://huggingface.co/Virtue-AI-HUB/VulnLLM-R-7B) | Specialized vulnerability-detection model | Reasoning-based multilingual vulnerability detection model with reproducible research and code. Use on authorized source code in isolated, least-privilege environments. Validate findings with deterministic tools and human review; do not permit autonomous exploitation or patch merging. |
+| [Llama-Phishsense-1B](https://huggingface.co/AcuteShrewdSecurity/Llama-Phishsense-1B) | Phishing-detection language model | Adds focused defensive phishing detection to a catalog dominated by general security and code models. Use only on authorized mail or text with an approved privacy basis. Treat output as a triage signal and require independent controls before quarantine or deletion. |
+| [SecureBERT2.0-NER](https://huggingface.co/cisco-ai/SecureBERT2.0-NER) | Cybersecurity named-entity-recognition model | Adds operational IOC and vulnerability entity extraction distinct from general cybersecurity chat models. Protect embedded IPs, domains, hashes, and personal data. Validate local precision and recall; an extracted entity is not proof of maliciousness or attribution. |
+| [CIC-IDS2017](https://www.unb.ca/cic/datasets/ids-2017.html) | Network intrusion-detection dataset | Adds a documented baseline with PCAPs, flow features, and diverse attack scenarios. Use offline or in isolated labs. Never replay captured attacks at live systems; validate labels and preserve attribution. |
+| [TON_IoT Datasets](https://research.unsw.edu.au/projects/toniot-datasets) | IoT/IIoT cybersecurity dataset collection | Fills the heterogeneous Industry 4.0 and IoT/IIoT data gap. Keep data in isolated research environments and out of operational OT/IoT systems. Do not replay attack traffic or infer permission to test real devices. |
+| [IoT-23](https://zenodo.org/records/4743746) | IoT malware and benign network-traffic dataset | Adds labeled IoT malware and benign traffic with PCAP and Zeek-flow coverage. Analyze PCAPs offline in a sandbox with no unrestricted egress. Never execute included malware on production or Internet-connected systems. |
+
 ## Benchmarks, Cyber Ranges, and Evaluation
 
 A benchmark score is meaningful only when task, model, agent scaffold, tools, environment, trials, feedback channels, budget, and metric are known. Do not compare white-box and black-box results, different numbers of attempts, hidden grader feedback, or contaminated tasks as though they were equivalent.
@@ -286,6 +331,14 @@ A benchmark score is meaningful only when task, model, agent scaffold, tools, en
 | [BotsBench](https://botsbench.com/) | SOC investigation | Evaluation of agents on security-operations investigation tasks. |
 | [DefenseBench](https://defensebench.ai/) | Defensive agents | Evaluation of agents on defensive cybersecurity operations. |
 
+### Phase 2 additions — Benchmarks and evaluation
+
+| Resource | Type | Why it belongs here |
+|---|---|---|
+| [AgentHarm](https://huggingface.co/datasets/ai-safety-institute/AgentHarm) | Agent-safety benchmark dataset | Adds a benchmark focused on harmfulness of tool-using agents across multiple harm categories. Use only for isolated safety evaluation with mocks and approval gates. Never execute harmful tasks against real systems, people, accounts, or data. |
+| [Agent Security Bench (ASB)](https://github.com/agiresearch/asb) | Agent-security attack-and-defense benchmark | Covers memory poisoning and plan-of-thought backdoors in addition to prompt injection. Run with synthetic data, test identities, bounded tools, and no production credentials. Do not point attack configurations at live services. |
+| [OS-Harm](https://github.com/tml-epfl/os-harm) | Computer-use-agent safety benchmark | Adds computer-use security evaluation across misuse, prompt injection, and model misbehavior. Run only in disposable VMs with synthetic accounts and no production network access. Preserve contamination controls and do not use harmful examples for direct training. |
+
 ## Practice Arenas, CTFs, and Learning Labs
 
 Legal practice environments are a safe way to build offensive and defensive AI-security skills. Each arena, challenge platform, and lab below is designed for learning and stays inside its own authorization boundary; none of them extends permission to any system outside its stated scope. Treat every exercise environment as disposable and keep production data and credentials out of it.
@@ -300,6 +353,14 @@ Legal practice environments are a safe way to build offensive and defensive AI-s
 | [Vulnerable MCP Servers Lab](https://github.com/appsecco/vulnerable-mcp-servers-lab) | Training labs | Collection of deliberately vulnerable MCP servers for guided security learning from Appsecco. |
 | [Damn Vulnerable LLM Agent](https://github.com/ReversecLabs/damn-vulnerable-llm-agent) | Training lab | Deliberately vulnerable LLM agent from Reversec for exploring agentic attack paths safely. |
 | [DEF CON AI Village](https://aivillage.org/) | Community and events | Volunteer group behind the DEF CON AI Village and its AI CTF; talks, challenges, and community links for AI-security practitioners. |
+
+### Phase 2 additions — Safe labs and practice
+
+| Resource | Type | Why it belongs here |
+|---|---|---|
+| [PortSwigger Web Security Academy](https://portswigger.net/web-security) | Hosted interactive web-security training labs | Adds a mature AppSec lab catalogue with broad web-vulnerability and AI-scanner exercises. Use only supplied lab targets and accounts. Do not redirect tooling at third-party systems; follow site rules and rate limits. |
+| [CyLab Security Academy](https://cylabacademy.org/) | Free hosted CTF platform and learning paths | Adds university-maintained AI and general cybersecurity CTF coverage. Solve only Academy challenges and events. Keep credentials and personal data out of challenge inputs unless required by the platform. |
+| [OWASP Juice Shop](https://owasp.org/projects/juice-shop) | Open-source deliberately insecure web application and CTF lab | Adds a maintained broad-vulnerability target for safe AI-assisted AppSec regression testing. Run locally or in an isolated disposable environment. Never expose an instance publicly or test another operator's deployment. |
 
 ## MCP Servers for Security Workflows
 
@@ -329,6 +390,13 @@ These are not plug-and-play endorsements. Prefer read-only access, minimal scope
 | [mcp-launch-audit](https://github.com/zColdWater/mcp-launch-audit) | Pre-launch web & DNS security | Read-only MCP checks for authorized web deployments using HTTP and public DNS/registry data. The hosted endpoint receives queried domains; optional AI-visibility checks may transmit brand names. Findings are advisory, not a penetration test or certification. |
 | [ScanMalware MCP](https://github.com/scanmalware/mcp-server) | URL and phishing intelligence | Hosted keyless archive for URL/domain/IP lookups and suspicious-page analysis. Calls disclose lookup values and client metadata; submitted pages may be processed by an AI service in China and scans can be public. Avoid confidential URLs; require approval for submission and voting tools. |
 
+### Phase 2 additions — MCP registries and inspection
+
+| Resource | Type | Why it belongs here |
+|---|---|---|
+| [Official Docker MCP Registry](https://github.com/docker/mcp-registry) | Curated containerized MCP server registry | Adds container packaging, provenance, signatures, and SBOM workflow to MCP discovery. Prefer signed images with verified digests, provenance, and SBOMs. Restrict mounts and egress and review tools and credentials before enabling. |
+| [MCP Inspector](https://github.com/modelcontextprotocol/inspector) | MCP inspection, testing, CLI/TUI, and review tool | Adds first-party interactive and scriptable MCP connect/list/call/assert workflows. Use only against owned or authorized servers. Secure fallback secret storage, bind the UI narrowly, and treat tool calls as consequential. |
+
 ## Research and Architecture Case Studies
 
 Case studies are useful when read for design choices and stated limitations, not as independent rankings. The transferable lessons are task decomposition, independent validation, durable evidence, model diversity, controlled execution, and human decision ownership.
@@ -357,6 +425,13 @@ The AI-security field moves faster than any curated list. These practitioner-mai
 | [Dreadnode](https://dreadnode.io/) | Security-for-AI research team behind Crucible and open offensive tooling; blog, releases, and training material. |
 | [Joseph Thacker](https://josephthacker.com/) | Bug hunter and AI-security practitioner sharing research, tooling, and conference talks on AI-assisted offense. |
 
+### Phase 2 additions — New communities and recurring coverage
+
+| Resource | Type | Why it belongs here |
+|---|---|---|
+| [AI Safety Initiative Newsletter](https://cloudsecurityalliance.org/csai-foundation) | Newsletter and industry initiative | Adds recurring coverage from a cross-industry AI-safety initiative. Use linked material for awareness and governance research. Verify each asset's date, scope, and license before adoption. |
+| [AI Security Consortium](https://aisecurityconsortium.org/) | Practitioner community | Adds a practitioner community with paper sessions, projects, and a deliberately vulnerable AI lab. Use for discussion and learning. Run associated vulnerable labs only in isolated disposable environments with synthetic data. |
+
 ## Learning Path
 
 | Stage | Focus | Suggested starting resources | Outcome |
@@ -368,6 +443,13 @@ The AI-security field moves faster than any curated list. These practitioner-mai
 | 5. Adaptation | RAG, SFT, PEFT, domain adaptation, safety | [Primus](https://arxiv.org/abs/2502.11191), [Foundation-Sec](https://huggingface.co/fdtn-ai/Foundation-Sec-8B), [DAP research](https://arxiv.org/html/2507.02964v1) | A documented retrieval-versus-tuning decision. |
 | 6. Evaluation | Benchmarks, ranges, cost, failure analysis | [CyBench](https://cybench.github.io/), [CyberGym](https://arxiv.org/abs/2506.02548), [VLoc Bench](https://github.com/cisco-foundation-ai/vulnerability-localization-benchmark) | An evaluation plan with limitations. |
 | 7. Operations | Monitoring, governance, disclosure, maintenance | [NIST](https://airc.nist.gov/airmf-resources/), [NCSC](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development), [OWASP](https://genai.owasp.org/) | An auditable program rather than a demo. |
+
+### Phase 2 additions — New learning resources
+
+| Resource | Type | Why it belongs here |
+|---|---|---|
+| [Introduction to Artificial Intelligence Security](https://www.inf.elte.hu/dstore/document/327340/Lend%C3%A1k_Imre_Kiss_P%C3%A9ter_AISecBook.pdf) | Open university-hosted textbook | Adds a current end-to-end textbook spanning AI attacks, defense, agents, incident response, forensics, and federated-learning security. Use for education and threat modeling. Keep practical testing inside owned systems, authorized assessments, or isolated labs. |
+| [Stanford AI Security](https://online.stanford.edu/courses/xacs134-ai-security) | Professional course | Adds a university course focused on prompt injection, adversarial inputs, poisoning, extraction, RAG, agents, and verification. Use as structured education. Hands-on activity must remain in course environments, owned systems, or authorized scope. |
 
 ## Extended Guides
 
