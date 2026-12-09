@@ -4,7 +4,7 @@
     "docs/RESOURCE_CATALOG.md",
     "docs/RESOURCE_CATALOG_SUPPLEMENT.md"
   ],
-  "entry_count": 214,
+  "entry_count": 215,
   "taxonomy_counts": {
     "ai-system-security": 29,
     "application-security": 12,
@@ -12,7 +12,7 @@
     "benchmarks": 13,
     "community": 7,
     "foundations": 13,
-    "mcp": 28,
+    "mcp": 29,
     "models-data": 25,
     "research-learning": 29,
     "safe-labs": 14,
@@ -2823,6 +2823,23 @@
       "effects": "Local static analysis of source and packages; optional live-server authentication checks; stdio mode starts the target locally.",
       "evidence": "[Canonical repository](https://github.com/devlab-group/mcp-scanner); [Apache-2.0 license](https://github.com/devlab-group/mcp-scanner/blob/master/LICENSE)",
       "usage_limits": "Prefer source/package analysis for unknown targets. Stdio mode launches the server with caller privileges; run only trusted targets or isolate it. SAFE means all required checks completed without coverage gaps; partial/unknown results are not a pass."
+    },
+    {
+      "name": "Scavenger Security Labs",
+      "canonical_url": "https://api.leanupjs.org",
+      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
+      "catalog_section": "Additional MCP Discovery and Review Resources",
+      "taxonomy_id": "mcp",
+      "taxonomy_label": "MCP and agent protocols",
+      "type": "Hosted security audit MCP server & x402 API",
+      "maintainer_source": "Scavenger Security Labs",
+      "maturity": "Not assessed",
+      "license_conditions": "Proprietary hosted service; review provider terms and privacy policy before use.",
+      "status": "Active at the 2026-12-09 review (`v1.6.0`); 7 live Base USDC x402 endpoints documented.",
+      "last_reviewed": "2026-12-09",
+      "effects": "Read-only external queries against npm, PyPI, OSV, DNS/TLS, target MCP endpoints, and public EVM/Solana RPCs; paid tool calls send target identifiers and x402 payment payloads to the hosted endpoint.",
+      "evidence": "[Canonical homepage](https://api.leanupjs.org); [Hosted MCP endpoint](https://api.leanupjs.org/mcp); [API documentation](https://api.leanupjs.org/docs); [Privacy policy](https://api.leanupjs.org/privacy-policy); [Terms](https://api.leanupjs.org/terms)",
+      "usage_limits": "Do not submit confidential internal URLs or private package names. Paid tool invocations settle in Base USDC via x402 ($0.01-$0.05 per call); discovery endpoints (`/health`, `/.well-known/mcp.json`, `/docs`) are free and read-only. Findings are advisory and not a formal audit or certification."
     },
     {
       "name": "MCP Registry",
