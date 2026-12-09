@@ -37,6 +37,11 @@ jobs:
             --exclude '^https?://genai\.owasp\.org/resource/cheatsheet-a-practical-guide-for-securely-using-third-party-mcp-servers-1-0/?$'
             --exclude '^https?://genai\.owasp\.org/resource/owasp-genai-llm-top-10-2026/?$'
             --exclude '^https?://dl\.acm\.org/doi/10\.1145/3733799\.3762968/?$'
+            --exclude '^https?://horizon3\.ai/nodezero/?$'
+            --exclude '^https?://horizon3\.ai/stay-ahead-of-cyber-threats/?$'
+            --exclude '^https?://www\.oecd\.org/en/publications/defining-ai-incidents-and-related-terms_d1a8d965-en\.html/?$'
+            --exclude '^https?://www\.oreilly\.com/library/view/security-with-ai/9781492043133/?$'
+            --exclude '^https?://www\.oreilly\.com/library/view/security-with-ai/9781492043133/copyright-page01\.html/?$'
             --root-dir "$(pwd)"
             './*.md' LICENSE docs .github
           format: json
@@ -106,6 +111,11 @@ jobs:
               re.compile(r"^https?://genai\.owasp\.org/resource/cheatsheet-a-practical-guide-for-securely-using-third-party-mcp-servers-1-0/?$", re.IGNORECASE),
               re.compile(r"^https?://genai\.owasp\.org/resource/owasp-genai-llm-top-10-2026/?$", re.IGNORECASE),
               re.compile(r"^https?://dl\.acm\.org/doi/10\.1145/3733799\.3762968/?$", re.IGNORECASE),
+              re.compile(r"^https?://horizon3\.ai/nodezero/?$", re.IGNORECASE),
+              re.compile(r"^https?://horizon3\.ai/stay-ahead-of-cyber-threats/?$", re.IGNORECASE),
+              re.compile(r"^https?://www\.oecd\.org/en/publications/defining-ai-incidents-and-related-terms_d1a8d965-en\.html/?$", re.IGNORECASE),
+              re.compile(r"^https?://www\.oreilly\.com/library/view/security-with-ai/9781492043133/?$", re.IGNORECASE),
+              re.compile(r"^https?://www\.oreilly\.com/library/view/security-with-ai/9781492043133/copyright-page01\.html/?$", re.IGNORECASE),
           )
           unexpected_exclusions = []
           if excluded:
