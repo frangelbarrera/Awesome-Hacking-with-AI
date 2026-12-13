@@ -143,6 +143,7 @@ An AI application is more than a model. Prompts, retrieval sources, vector store
 | [DeepTeam](https://github.com/confident-ai/deepteam) | Red teaming | LLM red-team testing for engineering workflows. |
 | [whatileaked](https://github.com/selan-ai/whatileaked) | Agent transcript secret scanning | Scans local Claude Code, Codex and Cursor transcripts for credentials already sent to the model, using the gitleaks rule set. No network, zero dependencies; reports rule names and fingerprints, not secret values. |
 | [Ironheights](https://github.com/Frank-Masciopinto/ironheights) | Skill and extension security | Apache-2.0 CLI for pre-install analysis of OpenClaw/ClawHub and other agent skill folders. Default scans are static and local; optional sandbox/model-assisted modes have separate execution and data-handling effects. Experimental (pre-1.0); findings do not certify a skill as safe. |
+| [BrowserBox](https://browserbox.io/go/gh-awesome-hacking-ai?to=evaluate) | Remote browser isolation | Commercial self-hosted remote browser by DOSAYGO that executes untrusted pages and automated browser sessions on a remote host instead of the analyst's endpoint, with persisted policy controls for clipboard, file transfer, navigation, and private-network access. Requires a valid license (evaluation available); source is proprietary, and isolation depends on host and policy configuration rather than serving as a security certification. |
 
 ### MCP Security
 

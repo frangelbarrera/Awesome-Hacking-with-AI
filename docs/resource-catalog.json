@@ -4,9 +4,9 @@
     "docs/RESOURCE_CATALOG.md",
     "docs/RESOURCE_CATALOG_SUPPLEMENT.md"
   ],
-  "entry_count": 214,
+  "entry_count": 215,
   "taxonomy_counts": {
-    "ai-system-security": 29,
+    "ai-system-security": 30,
     "application-security": 12,
     "authorized-security": 30,
     "benchmarks": 13,
@@ -1514,6 +1514,23 @@
       "effects": "Mediation, proxying, sanitization, external queries, and downstream tool effects",
       "evidence": "[Repository](https://github.com/lasso-security/mcp-gateway); [license](https://github.com/lasso-security/mcp-gateway/blob/main/LICENSE); [Lasso Security](https://www.lasso.security/)",
       "usage_limits": "Use an allowlisted configuration in a controlled environment. Review plugin data flows and do not expose the gateway publicly without authentication and network controls."
+    },
+    {
+      "name": "BrowserBox",
+      "canonical_url": "https://browserbox.io/go/gh-awesome-hacking-ai?to=evaluate",
+      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
+      "catalog_section": "AI-System Security and Evaluation",
+      "taxonomy_id": "ai-system-security",
+      "taxonomy_label": "Security for AI systems",
+      "type": "Remote browser isolation platform",
+      "maintainer_source": "DOSAYGO",
+      "maturity": "Not assessed",
+      "license_conditions": "Commercial proprietary software; valid license required for all use including evaluation (free 14-day evaluation for validated organizations and paid 7-day evaluation available at browserbox.io/evaluate; commercial and non-commercial terms in LICENSE.md).",
+      "status": "Active commercial release at review time (compiled native binaries distributed via GitHub Releases; source is proprietary).",
+      "last_reviewed": "2026-12-13",
+      "effects": "Execution, external query, and configuration-dependent file transfer, clipboard, and DevTools access inside the remote browser host.",
+      "evidence": "[GitHub repository](https://github.com/BrowserBox/BrowserBox); [License terms](https://github.com/BrowserBox/BrowserBox/blob/main/LICENSE.md); [Policy documentation](https://docs.browserbox.io/policy/); [Fleet documentation](https://docs.browserbox.io/fleet/); [Commercial licensing](https://dosaygo.com/commerce)",
+      "usage_limits": "Run only on hosts and targets you are authorized to access. BrowserBox isolates web execution onto the remote host, not out of the host network: enforce explicit clipboard, upload/download, navigation, and private-network policies, isolate the BrowserBox host or Fleet seats from sensitive internal networks, and review logging and license-validation egress before operational adoption."
     },
     {
       "name": "Vulnhalla",
