@@ -1,0 +1,12 @@
+# BrowserBox data boundary
+
+The following is based on provider documentation, not independent verification.
+
+- Self-hosted: the browser, profile and loaded pages reside on the operator's machine; the client receives a session stream ([security overview](https://browserbox.io/security)). Optional recording produces frames and metadata on the host; the provider documents that in v21.0.3 `bbx stop` attempts to publish recordings to Cloudflare Pages without a prompt, so read the [recording guide](https://browserbox.io/guides/record-browser-session-audit-evidence) before recording.
+- Logs: policy decisions are logged with sensitive fields redacted ([security overview](https://browserbox.io/security)); denied actions are also written to a persistent trace ([recording guide](https://browserbox.io/guides/record-browser-session-audit-evidence)).
+- License validation: the self-hosted product contacts provider licensing endpoints over HTTPS during operation; restricted networks need explicit allowances ([installation guide](https://docs.browserbox.io/installation/)). The complete data fields sent and their retention are not publicly documented in these sources.
+- Transfers and controls: policy can allow or deny uploads, downloads, copy, paste and DevTools ([policy guide](https://docs.browserbox.io/policy/)). Review those settings and data paths for the deployment.
+- Telemetry: a complete inventory of self-hosted telemetry, destinations and retention is not publicly documented in the sources reviewed. A general retention schedule for session data and logs is also not publicly documented; the recording guide says it describes no retention schedule.
+- Hosted services and websites: these are separate from a customer-operated installation; do not assume their data handling or retention is the same. A complete comparative data-flow and retention specification for them is not publicly documented in the sources reviewed.
+
+Use a dedicated or isolated host, authenticate access, protect session links and other secrets, deny private-network access and egress by default at the operator's network boundary, and explicitly permit required destinations. Review file transfer, clipboard and DevTools before use; these are operator recommendations, not claims about defaults. Session links grant access to their holders ([provider guide](https://browserbox.io/guides/opening-sources-safely-newsroom)).

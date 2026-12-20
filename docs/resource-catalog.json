@@ -4,9 +4,9 @@
     "docs/RESOURCE_CATALOG.md",
     "docs/RESOURCE_CATALOG_SUPPLEMENT.md"
   ],
-  "entry_count": 231,
+  "entry_count": 232,
   "taxonomy_counts": {
-    "ai-system-security": 30,
+    "ai-system-security": 31,
     "application-security": 14,
     "authorized-security": 31,
     "benchmarks": 14,
@@ -1701,6 +1701,23 @@
       "effects": "Local reads and policy enforcement across supported harness hooks; optional cloud synchronization",
       "evidence": "[Canonical source](https://github.com/hashgraph-online/hol-guard)",
       "usage_limits": "Confirm exact harness and event coverage in the support matrix. Local protection does not require Cloud; review integration permissions and any optional cloud data sharing before enabling them."
+    },
+    {
+      "name": "BrowserBox",
+      "canonical_url": "https://browserbox.io",
+      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
+      "catalog_section": "AI-System Security and Evaluation",
+      "taxonomy_id": "ai-system-security",
+      "taxonomy_label": "Security for AI systems",
+      "type": "Remote browser isolation platform",
+      "maintainer_source": "DOSAYGO",
+      "maturity": "Not assessed",
+      "license_conditions": "Proprietary commercial software; a license is required, and evaluations follow the provider's terms.",
+      "status": "Available at review; maintenance not independently assessed.",
+      "last_reviewed": "2026-12-16",
+      "effects": "Remote browsing, network access and configurable file transfer, clipboard and DevTools.",
+      "evidence": "[License](https://github.com/BrowserBox/BrowserBox/blob/main/LICENSE.md); [evaluation](https://browserbox.io/evaluate) (secondary); [security](https://browserbox.io/security); [policy](https://docs.browserbox.io/policy/); [installation](https://docs.browserbox.io/installation/); [data boundary](BROWSERBOX_DATA_BOUNDARY.md)",
+      "usage_limits": "Authorized use only. Use a dedicated or isolated host; operators should deny private-network access and egress by default, allow required destinations explicitly, authenticate access, protect secrets, and review uploads, downloads, clipboard and DevTools before use."
     },
     {
       "name": "NVIDIA NemoClaw",
