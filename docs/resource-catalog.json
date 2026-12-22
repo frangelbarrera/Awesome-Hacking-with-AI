@@ -4,9 +4,9 @@
     "docs/RESOURCE_CATALOG.md",
     "docs/RESOURCE_CATALOG_SUPPLEMENT.md"
   ],
-  "entry_count": 231,
+  "entry_count": 232,
   "taxonomy_counts": {
-    "ai-system-security": 30,
+    "ai-system-security": 31,
     "application-security": 14,
     "authorized-security": 31,
     "benchmarks": 14,
@@ -545,6 +545,23 @@
       "effects": "Local analysis, possible stdio execution, outbound requests, and remote MCP queries",
       "evidence": "[Project repository](https://github.com/snyk/agent-scan)",
       "usage_limits": "Run in a sandbox with consent and bounded egress. Scanning may execute configured stdio commands or contact remote MCP URLs; review DNS-rebinding exposure and validate reports before remediation."
+    },
+    {
+      "name": "Harden Agentic Integrity Foundation (AIF)",
+      "canonical_url": "https://harden.run",
+      "catalog_source": "docs/RESOURCE_CATALOG.md",
+      "catalog_section": "AI-Application Security Evaluation",
+      "taxonomy_id": "ai-system-security",
+      "taxonomy_label": "Security for AI systems",
+      "type": "Commercial runtime control",
+      "maintainer_source": "Harden (vendor; self-submission)",
+      "maturity": "Not assessed",
+      "license_conditions": "Commercial, closed source; free 60-day trial",
+      "status": "Active at review time",
+      "last_reviewed": "2026-12-22",
+      "effects": "Allows or blocks coding agent actions on the developer laptop",
+      "evidence": "[Vendor guide: runtime security for coding agents](https://harden.run/guides/what-is-runtime-security-for-coding-agents)",
+      "usage_limits": "A layer, not a perimeter, and does not replace least privilege. Vendor-published documentation, not independent verification."
     },
     {
       "name": "PentAGI",

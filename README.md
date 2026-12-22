@@ -150,6 +150,7 @@ An AI application is more than a model. Prompts, retrieval sources, vector store
 | [DeepTeam](https://github.com/confident-ai/deepteam) | Red teaming | LLM red-team testing for engineering workflows. |
 | [whatileaked](https://github.com/selan-ai/whatileaked) | Agent transcript secret scanning | Scans local Claude Code, Codex and Cursor transcripts for credentials already sent to the model, using the gitleaks rule set. No network, zero dependencies; reports rule names and fingerprints, not secret values. |
 | [Ironheights](https://github.com/Frank-Masciopinto/ironheights) | Skill and extension security | Apache-2.0 CLI for pre-install analysis of OpenClaw/ClawHub and other agent skill folders. Default scans are static and local; optional sandbox/model-assisted modes have separate execution and data-handling effects. Experimental (pre-1.0); findings do not certify a skill as safe. |
+| [Harden Agentic Integrity Foundation (AIF)](https://harden.run) | Commercial runtime control for coding agents | Checks each command, file edit and push a coding agent proposes at its pre-execution hook, on the developer laptop and outside the agent, before it runs. Decisions are made locally, one policy covers multiple agents, and it starts in watch-only mode. Closed source; free 60-day trial of Full Enterprise access; vendor-published documentation, not independent verification. |
 
 ### MCP Security
 
