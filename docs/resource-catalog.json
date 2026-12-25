@@ -4,7 +4,7 @@
     "docs/RESOURCE_CATALOG.md",
     "docs/RESOURCE_CATALOG_SUPPLEMENT.md"
   ],
-  "entry_count": 231,
+  "entry_count": 232,
   "taxonomy_counts": {
     "ai-system-security": 30,
     "application-security": 14,
@@ -15,7 +15,7 @@
     "mcp": 28,
     "models-data": 27,
     "research-learning": 29,
-    "safe-labs": 15,
+    "safe-labs": 16,
     "security-operations": 14
   },
   "entries": [
@@ -3826,6 +3826,23 @@
       "effects": "Remote defensive-lab interaction",
       "evidence": "[Blue-team labs](https://cyberdefenders.org/blue-team-labs/); [platform](https://cyberdefenders.org/)",
       "usage_limits": "Use only provider-created labs, artifacts, and accounts. Do not pivot from a lab into external infrastructure and follow plan and exam rules."
+    },
+    {
+      "name": "VibeHacking",
+      "canonical_url": "https://github.com/lsszz2100/VibeHacking",
+      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
+      "catalog_section": "Practice Arenas and Learning Environments",
+      "taxonomy_id": "safe-labs",
+      "taxonomy_label": "Safe labs and learning environments",
+      "type": "Open-source security learning repository with browser CTF wargame",
+      "maintainer_source": "lsszz2100 (VibeHacking project)",
+      "maturity": "Training environment",
+      "license_conditions": "MIT license per repository LICENSE",
+      "status": "Active at the last documented review (repository updated 2026-12-24).",
+      "last_reviewed": "2026-12-25",
+      "effects": "Knowledge and controlled browser-based wargame interaction",
+      "evidence": "[Repository](https://github.com/lsszz2100/VibeHacking); [license](https://github.com/lsszz2100/VibeHacking/blob/main/LICENSE); [wargame README](https://github.com/lsszz2100/VibeHacking/blob/main/wargame/README.md)",
+      "usage_limits": "Educational use within the repository's own study material and browser wargame (a simulated target). Do not apply techniques to systems without authorization; run any local lab exercises in isolated environments."
     },
     {
       "name": "Embrace The Red",

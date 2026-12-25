@@ -529,6 +529,7 @@ The AI-security field moves faster than any curated list. These practitioner-mai
 |---|---|---|
 | [Introduction to Artificial Intelligence Security](https://www.inf.elte.hu/dstore/document/327340/Lend%C3%A1k_Imre_Kiss_P%C3%A9ter_AISecBook.pdf) | Open university-hosted textbook | Adds a current end-to-end textbook spanning AI attacks, defense, agents, incident response, forensics, and federated-learning security. Use for education and threat modeling. Keep practical testing inside owned systems, authorized assessments, or isolated labs. |
 | [Stanford AI Security](https://online.stanford.edu/courses/xacs134-ai-security) | Professional course | Adds a university course focused on prompt injection, adversarial inputs, poisoning, extraction, RAG, agents, and verification. Use as structured education. Hands-on activity must remain in course environments, owned systems, or authorized scope. |
+| [VibeHacking](https://github.com/lsszz2100/VibeHacking) | Open-source security learning repository with browser CTF wargame | Adds a free, MIT-licensed security study repository with a browser-based terminal CTF wargame (a simulated target) and an AI CLI tutor mode. Use the repository's own material and wargame for learning; keep hands-on exercises in isolated environments and do not test systems without authorization. |
 
 ### Phase 2 additions — Additional books and courses
 
