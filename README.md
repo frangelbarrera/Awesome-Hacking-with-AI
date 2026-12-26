@@ -44,7 +44,7 @@ For coordinated disclosure guidance, consult the [OWASP Vulnerability Disclosure
 
 ---
 # *Other project by the maintainer*
-> - **[HACK THE MIRROR](https://github.com/frangelbarrera/HACK-THE-MIRROR):** Operator-controlled defensive MCP for IT, IoT and OT/ICS security assessment with NVD, CISA KEV and FIRST EPSS. **Alpha.**
+> - **[Cyber Defense Skills](https://github.com/frangelbarrera/Cyber-Defense-Skills):** Operator-governed defensive cybersecurity assessment for authorized IT, cloud, IoT, and OT/ICS environments, combining evidence-based discovery, threat intelligence, and policy-enforced AI/MCP workflows. **Alpha.**
 ---
 
 ## Contents
@@ -458,7 +458,7 @@ These are not plug-and-play endorsements. Prefer read-only access, minimal scope
 | [MetasploitMCP](https://github.com/GH05TCREW/MetasploitMCP) | Exploitation framework | MCP access to Metasploit operations. Every module invocation is a privileged action; restrict to dedicated labs with explicit approval. |
 | [Shodan MCP](https://github.com/w0h1v/mcp-shodan) | Attack-surface search | Queries Shodan for internet-connected devices, DNS context, and CVE information. External queries only; respect provider terms and API limits. |
 | [CVE MCP Server](https://github.com/mukul975/cve-mcp-server) | Vulnerability intelligence | Aggregates CVE, EPSS (Exploit Prediction Scoring System), and related vulnerability-intelligence APIs behind one MCP interface. Review upstream API terms before use. |
-| [HACK THE MIRROR](https://github.com/frangelbarrera/HACK-THE-MIRROR) | Defensive vulnerability assessment | Operator-controlled MCP for source-cited assessment across OT/ICS, enterprise IT and IoT. Platform intelligence spans Windows, Linux, macOS, Android and iOS; live NVD lookups cover 415,000+ CVE records in NVD, enriched with CISA KEV and FIRST EPSS (Alpha). |
+| [Cyber Defense Skills](https://github.com/frangelbarrera/Cyber-Defense-Skills) | Defensive cybersecurity assessment | Operator-governed platform for authorized IT, cloud, IoT and OT/ICS environments, combining evidence-based discovery, threat intelligence and risk assessment through policy-enforced AI/MCP workflows. Alpha; no exploitation or intentional system changes. |
 | [npmscan](https://github.com/salemalem/npmscan-mcp-plugin) | Dependency supply chain | Read-only checks of npm packages for confirmed malware, OSV/GitHub/NVD advisories, maintainer changes, and install scripts before an agent installs them. Queries a hosted service with package names and manifests; no credentials and no writes. Treat results as advisory and keep a person in the loop for dependency changes. |
 | [mcp-launch-audit](https://github.com/zColdWater/mcp-launch-audit) | Pre-launch web & DNS security | Read-only MCP checks for authorized web deployments using HTTP and public DNS/registry data. The hosted endpoint receives queried domains; optional AI-visibility checks may transmit brand names. Findings are advisory, not a penetration test or certification. |
 | [ScanMalware MCP](https://github.com/scanmalware/mcp-server) | URL and phishing intelligence | Hosted keyless archive for URL/domain/IP lookups and suspicious-page analysis. Calls disclose lookup values and client metadata; submitted pages may be processed by an AI service in China and scans can be public. Avoid confidential URLs; require approval for submission and voting tools. |
