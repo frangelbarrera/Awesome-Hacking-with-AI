@@ -1088,7 +1088,7 @@
       "last_reviewed": "2026-12-26",
       "effects": "Read/local analysis and offline IDS evaluation",
       "evidence": "[Research Data Australia dataset record](https://researchdata.edu.au/the-unsw-nb15-dataset/1957529); [paper](https://ieeexplore.ieee.org/abstract/document/7348942)",
-      "usage_limits": "Use for offline or isolated experiments only. Do not convert attack labels or PCAPs into live activity; honor academic-use and commercial-contact conditions."
+      "usage_limits": "Use for offline or isolated experiments only. Do not convert attack labels or PCAPs into live activity; review dataset terms before reuse."
     },
     {
       "name": "DARPA AI Cyber Challenge",
