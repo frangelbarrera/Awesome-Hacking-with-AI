@@ -4,11 +4,11 @@
     "docs/RESOURCE_CATALOG.md",
     "docs/RESOURCE_CATALOG_SUPPLEMENT.md"
   ],
-  "entry_count": 231,
+  "entry_count": 232,
   "taxonomy_counts": {
     "ai-system-security": 30,
     "application-security": 14,
-    "authorized-security": 31,
+    "authorized-security": 32,
     "benchmarks": 14,
     "community": 7,
     "foundations": 22,
@@ -647,6 +647,23 @@
       "effects": "Execution and network effects against configured applications and APIs",
       "evidence": "[Platform](https://xbow.com/platform); [legal boundaries](https://xbow.com/blog/legal-boundaries-ai-penetration-testing)",
       "usage_limits": "Require written authorization, exact target scope, protected paths, rate limits, logging, stop controls, contract review, data-retention review, and human validation."
+    },
+    {
+      "name": "Barrion",
+      "canonical_url": "https://barrion.io/ai-pentesting",
+      "catalog_source": "docs/RESOURCE_CATALOG.md",
+      "catalog_section": "Authorized Security Agents and Frameworks",
+      "taxonomy_id": "authorized-security",
+      "taxonomy_label": "Authorized AI for security",
+      "type": "Commercial agentic pentesting service",
+      "maintainer_source": "Barrion AB",
+      "maturity": "Not assessed",
+      "license_conditions": "Proprietary service and vendor terms",
+      "status": "Active commercial service; capability and safety claims are according to vendor documentation",
+      "last_reviewed": "2026-12-26",
+      "effects": "Execution and network effects against configured web applications and APIs",
+      "evidence": "[Product page](https://barrion.io/ai-pentesting); [facts](https://barrion.io/facts)",
+      "usage_limits": "Require written authorization, exact target scope, a staging target where possible, rate limits, contract review, data-retention review, and human validation."
     },
     {
       "name": "CAI",
