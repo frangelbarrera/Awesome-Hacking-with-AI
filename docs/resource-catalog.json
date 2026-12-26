@@ -3591,7 +3591,7 @@
     },
     {
       "name": "Introduction to Artificial Intelligence Security",
-      "canonical_url": "https://www.inf.elte.hu/dstore/document/327340/Lend%C3%A1k_Imre_Kiss_P%C3%A9ter_AISecBook.pdf",
+      "canonical_url": "https://inf.elte.hu/karidigitaliskonyvtar",
       "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "taxonomy_id": "research-learning",
@@ -3600,10 +3600,10 @@
       "maintainer_source": "Imre Lendák and Péter Kiss, Eötvös Loránd University",
       "maturity": "Research artifact",
       "license_conditions": "Public PDF; reuse license not stated",
-      "status": "Published 2026-03-26",
-      "last_reviewed": "2026-12-08",
+      "status": "Listed in the ELTE Faculty Digital Library (2025); 14.32 MB PDF",
+      "last_reviewed": "2026-12-26",
       "effects": "Knowledge",
-      "evidence": "[PDF](https://www.inf.elte.hu/dstore/document/327340/Lend%C3%A1k_Imre_Kiss_P%C3%A9ter_AISecBook.pdf); [ELTE](https://www.elte.hu/en)",
+      "evidence": "ELTE Faculty Digital Library listing (2025; title and authors verified)",
       "usage_limits": "Use for education and threat modeling. Keep practical testing inside owned systems, authorized assessments, or isolated labs."
     },
     {
