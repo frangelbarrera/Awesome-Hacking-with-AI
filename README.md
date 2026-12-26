@@ -356,7 +356,7 @@ Any model, dataset, or adapter entry should state its license, source, intended 
 | [SecureBERT2.0-NER](https://huggingface.co/cisco-ai/SecureBERT2.0-NER) | Cybersecurity named-entity-recognition model | Adds operational IOC and vulnerability entity extraction distinct from general cybersecurity chat models. Protect embedded IPs, domains, hashes, and personal data. Validate local precision and recall; an extracted entity is not proof of maliciousness or attribution. |
 | [SecureBERT 2.0 Base](https://huggingface.co/cisco-ai/SecureBERT2.0-base) | Specialized model | Cisco AI ModernBERT-based model for cybersecurity text and code tasks. Apache-2.0 model-card license; pin the revision, review corpus provenance, and validate locally before security decisions. |
 | [CIC-IDS2017](https://www.unb.ca/cic/datasets/ids-2017.html) | Network intrusion-detection dataset | Adds a documented baseline with PCAPs, flow features, and diverse attack scenarios. Use offline or in isolated labs. Never replay captured attacks at live systems; validate labels and preserve attribution. |
-| [TON_IoT Datasets](https://research.unsw.edu.au/projects/toniot-datasets) | IoT/IIoT cybersecurity dataset collection | Fills the heterogeneous Industry 4.0 and IoT/IIoT data gap. Keep data in isolated research environments and out of operational OT/IoT systems. Do not replay attack traffic or infer permission to test real devices. |
+| [TON_IoT Datasets](https://researchdata.edu.au/new-generations-internet-toniot-datasets/1957406) | IoT/IIoT cybersecurity dataset collection | Covers heterogeneous telemetry, operating-system logs, and network data from IoT/IIoT environments. Keep data in isolated research environments; never replay attack traffic against operational devices. |
 | [IoT-23](https://zenodo.org/records/4743746) | IoT malware and benign network-traffic dataset | Adds labeled IoT malware and benign traffic with PCAP and Zeek-flow coverage. Analyze PCAPs offline in a sandbox with no unrestricted egress. Never execute included malware on production or Internet-connected systems. |
 
 ### Phase 2 additions — Second-phase datasets
@@ -364,7 +364,7 @@ Any model, dataset, or adapter entry should state its license, source, intended 
 | Resource | Type | Why it belongs here |
 |---|---|---|
 | [CSE-CIC-IDS2018](https://www.unb.ca/cic/datasets/ids-2018.html) | Network intrusion-detection dataset | Adds a larger documented benchmark with PCAPs, system logs, and labeled flow features. Keep PCAPs, logs, and flows in an isolated research environment. Never replay attack scenarios against live systems; assess leakage, imbalance, and label quality. |
-| [UNSW-NB15](https://research.unsw.edu.au/projects/unsw-nb15-dataset) | Network intrusion-detection dataset | Adds a documented cyber-range capture with ground truth and fixed train/test partitions. Use for offline or isolated experiments only. Do not convert attack labels or PCAPs into live activity; honor academic-use and commercial-contact conditions. |
+| [UNSW-NB15](https://researchdata.edu.au/the-unsw-nb15-dataset/1957529) | Network intrusion-detection dataset | Provides a documented historical network dataset with labeled traffic and fixed train/test partitions. Use for offline or isolated experiments only; never replay captured attack traffic against live systems. |
 
 ## Benchmarks, Cyber Ranges, and Evaluation
 
