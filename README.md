@@ -43,8 +43,9 @@ All practical security work must be explicitly authorized, legally compliant, an
 For coordinated disclosure guidance, consult the [OWASP Vulnerability Disclosure Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.html) and [CERT/CC](https://certcc.github.io/CERT-Guide-to-CVD/).
 
 ---
-# *Other project by the maintainer*
-> - **[Cyber Defense Skills](https://github.com/frangelbarrera/Cyber-Defense-Skills):** Operator-governed defensive cybersecurity assessment for authorized IT, cloud, IoT, and OT/ICS environments, combining evidence-based discovery, threat intelligence, and policy-enforced AI/MCP workflows. **Alpha.**
+> [!TIP]
+ *Other project by the maintainer*
+> - **[Cyber Defense Skills](https://github.com/frangelbarrera/Cyber-Defense-Skills):** Inspired by the new wave of autonomous security agents, built for the defensive side. It gives your AI the checks a defender runs: known vulnerabilities, open ports, file hashes, and collected logs.
 ---
 
 ## Contents
