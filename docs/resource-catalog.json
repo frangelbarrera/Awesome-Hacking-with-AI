@@ -3591,7 +3591,7 @@
     },
     {
       "name": "Introduction to Artificial Intelligence Security",
-      "canonical_url": "https://inf.elte.hu/karidigitaliskonyvtar",
+      "canonical_url": "https://www.inf.elte.hu/karidigitaliskonyvtar",
       "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "taxonomy_id": "research-learning",
@@ -3601,9 +3601,9 @@
       "maturity": "Research artifact",
       "license_conditions": "Public PDF; reuse license not stated",
       "status": "Listed in the ELTE Faculty Digital Library (2025); 14.32 MB PDF",
-      "last_reviewed": "2026-12-26",
+      "last_reviewed": "2026-12-31",
       "effects": "Knowledge",
-      "evidence": "[ELTE Faculty Digital Library record](https://inf.elte.hu/karidigitaliskonyvtar)",
+      "evidence": "[ELTE Faculty Digital Library record](https://www.inf.elte.hu/karidigitaliskonyvtar)",
       "usage_limits": "Use for education and threat modeling. Keep practical testing inside owned systems, authorized assessments, or isolated labs."
     },
     {
@@ -3659,7 +3659,7 @@
     },
     {
       "name": "Crucible",
-      "canonical_url": "https://app.dreadnode.io/",
+      "canonical_url": "https://app.dreadnode.io/dreadnode/environments",
       "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
       "catalog_section": "Practice Arenas and Learning Environments",
       "taxonomy_id": "safe-labs",
@@ -3668,11 +3668,11 @@
       "maintainer_source": "Dreadnode",
       "maturity": "Training environment",
       "license_conditions": "Platform terms and access conditions; verify current service terms before use.",
-      "status": "Sign-in required; new registrations were closed at the last documented review.",
-      "last_reviewed": "2026-12-06",
+      "status": "Crucible challenges are available as tasks in Dreadnode Environments; platform access may require an account.",
+      "last_reviewed": "2026-12-31",
       "effects": "Controlled evaluation",
-      "evidence": "[Canonical source](https://app.dreadnode.io/)",
-      "usage_limits": "Access is currently unavailable to new users; use any available challenges only within the platform rules and its explicit scope."
+      "evidence": "[Dreadnode AIRTBench update](https://www.dreadnode.io/research/the-scaffolding-is-the-red-team-airt-bench-one-year-later/)",
+      "usage_limits": "Use only hosted challenges within the platform's terms and stated scope; do not target external systems."
     },
     {
       "name": "Agent Breaker (formerly Gandalf)",

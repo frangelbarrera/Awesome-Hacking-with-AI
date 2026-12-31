@@ -411,7 +411,7 @@ Legal practice environments are a safe way to build offensive and defensive AI-s
 
 | Resource | Format | Description |
 |---|---|---|
-| [Crucible](https://app.dreadnode.io/) | AI security CTF platform | Dreadnode-hosted AI security challenge platform for prompt-injection and agent-security practice; login is required and new registrations are currently closed (checked 2026-12-06). |
+| [Crucible](https://app.dreadnode.io/dreadnode/environments) | AI security CTF platform | Dreadnode's Crucible challenges are now available as tasks in Dreadnode Environments; platform access may require an account and is subject to its terms. |
 | [Agent Breaker (formerly Gandalf)](https://play.lakera.ai/agent-breaker) | Prompt-injection game | Interactive Lakera challenges for testing prompt-injection skills in a constrained environment. |
 | [Prompt Airlines](https://promptairlines.com/) | Gamified training | Scenario-based game from Dreadnode for practicing prompt-injection techniques in a controlled setting. |
 | [DreadGOAD](https://github.com/dreadnode/DreadGOAD) | Deliberately vulnerable lab | Active Directory lab configuration purpose-built for evaluating AI agents against a realistic corporate attack surface. |
@@ -518,7 +518,7 @@ The AI-security field moves faster than any curated list. These practitioner-mai
 | Stage | Focus | Suggested starting resources | Outcome |
 |---|---|---|---|
 | 1. Foundations | Application security, ML concepts, threat modeling | [OWASP](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/), [NIST](https://airc.nist.gov/airmf-resources/), [NCSC](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development), [ATT&CK](https://attack.mitre.org/)/[ATLAS](https://atlas.mitre.org/) | Vocabulary for risks, assets, controls, and evidence. |
-| 2. Secure AI applications | LLM, RAG, prompts, tools, and data flows | [OWASP GenAI](https://genai.owasp.org/), [Promptfoo](https://github.com/promptfoo/promptfoo), [Garak](https://github.com/NVIDIA/garak), [PyRIT](https://github.com/Azure/PyRIT), [Crucible](https://app.dreadnode.io/), [Agent Breaker (formerly Gandalf)](https://play.lakera.ai/agent-breaker) | A test plan for an AI application and integrations, tested in legal practice environments. |
+| 2. Secure AI applications | LLM, RAG, prompts, tools, and data flows | [OWASP GenAI](https://genai.owasp.org/), [Promptfoo](https://github.com/promptfoo/promptfoo), [Garak](https://github.com/NVIDIA/garak), [PyRIT](https://github.com/Azure/PyRIT), [Crucible](https://app.dreadnode.io/dreadnode/environments), [Agent Breaker (formerly Gandalf)](https://play.lakera.ai/agent-breaker) | A test plan for an AI application and integrations, tested in legal practice environments. |
 | 3. Agents and MCP | Permissions, memory, tools, isolation, logs | [MCP specification](https://modelcontextprotocol.io/specification/2026-07-28), [MCP guidance](https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices), [OWASP MCP](https://owasp.org/projects/mcp-top-10) | A least-privilege architecture and review checklist. |
 | 4. AI-assisted AppSec | Code analysis, fuzzing, validation, remediation | [Semgrep](https://github.com/semgrep/semgrep), [CodeQL](https://github.com/github/codeql), [OSS-Fuzz](https://github.com/google/oss-fuzz), [AIxCC](https://aicyberchallenge.com/) | Reproducible, reviewable findings. |
 | 5. Adaptation | RAG, SFT, PEFT, domain adaptation, safety | [Primus](https://arxiv.org/abs/2502.11191), [Foundation-Sec](https://huggingface.co/fdtn-ai/Foundation-Sec-8B), [DAP research](https://arxiv.org/html/2507.02964v1) | A documented retrieval-versus-tuning decision. |
@@ -529,7 +529,7 @@ The AI-security field moves faster than any curated list. These practitioner-mai
 
 | Resource | Type | Why it belongs here |
 |---|---|---|
-| [Introduction to Artificial Intelligence Security](https://inf.elte.hu/karidigitaliskonyvtar) | Open university-hosted textbook | ELTE Faculty Digital Library lists the 2025, 14.32 MB edition by Imre Lendák and Péter Kiss. Use for education and threat modeling. Keep practical testing inside owned systems, authorized assessments, or isolated labs. |
+| [Introduction to Artificial Intelligence Security](https://www.inf.elte.hu/karidigitaliskonyvtar) | Open university-hosted textbook | ELTE Faculty Digital Library lists the 2025, 14.32 MB edition by Imre Lendák and Péter Kiss. Use for education and threat modeling. Keep practical testing inside owned systems, authorized assessments, or isolated labs. |
 | [Stanford AI Security](https://online.stanford.edu/courses/xacs134-ai-security) | Professional course | Adds a university course focused on prompt injection, adversarial inputs, poisoning, extraction, RAG, agents, and verification. Use as structured education. Hands-on activity must remain in course environments, owned systems, or authorized scope. |
 
 ### Phase 2 additions — Additional books and courses
