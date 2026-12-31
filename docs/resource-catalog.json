@@ -4,11 +4,11 @@
     "docs/RESOURCE_CATALOG.md",
     "docs/RESOURCE_CATALOG_SUPPLEMENT.md"
   ],
-  "entry_count": 230,
+  "entry_count": 231,
   "taxonomy_counts": {
     "ai-system-security": 30,
     "application-security": 14,
-    "authorized-security": 31,
+    "authorized-security": 32,
     "benchmarks": 14,
     "community": 7,
     "foundations": 22,
@@ -681,6 +681,23 @@
       "effects": "Network queries and command execution against configured targets; local container/data operations; configured LLM-provider calls.",
       "evidence": "[Canonical repository](https://github.com/samugit83/redamon); [MIT license](https://github.com/samugit83/redamon/blob/master/LICENSE); [AI agent guide](https://www.redamon.org/docs/ai-agent-guide); [Project settings registry](https://www.redamon.org/docs/project-settings-registry); [Rules of Engagement](https://www.redamon.org/docs/rules-of-engagement)",
       "usage_limits": "Use only under written authorization and a narrowly allowlisted scope. High-impact approval/tool-confirmation controls default to enabled but are configuration-dependent and may be disabled by a role with sufficient privileges. Review actual project settings and permissions; the RoE workflow does not replace target authorization. Harden Docker/network exposure and review third-party licenses and model-provider data flows."
+    },
+    {
+      "name": "CybeDefend",
+      "canonical_url": "https://github.com/CybeDefend/cybedefend",
+      "catalog_source": "docs/RESOURCE_CATALOG.md",
+      "catalog_section": "Authorized Security Agents and Frameworks",
+      "taxonomy_id": "authorized-security",
+      "taxonomy_label": "Authorized AI for security",
+      "type": "Coding-agent AppSec skill",
+      "maintainer_source": "CybeDefend",
+      "maturity": "Experimental",
+      "license_conditions": "AGPL-3.0-only",
+      "status": "Active public repository; v1.1.0 released 2026-12-18",
+      "last_reviewed": "2026-12-31",
+      "effects": "Local source analysis, containerized scanner execution, and test-file writes in the target repository; effects depend on Docker and coding-agent permissions.",
+      "evidence": "[Project repository](https://github.com/CybeDefend/cybedefend); [license](https://github.com/CybeDefend/cybedefend/blob/main/LICENSE); [v1.1.0 release](https://github.com/CybeDefend/cybedefend/releases/tag/v1.1.0)",
+      "usage_limits": "Use only on repositories you own or are authorized to assess. Review Docker permissions, mounted paths, scanner images, and coding-agent file-write access; inspect generated tests and findings before accepting changes."
     },
     {
       "name": "Burp Suite MCP Server",
