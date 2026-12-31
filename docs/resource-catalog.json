@@ -4,7 +4,7 @@
     "docs/RESOURCE_CATALOG.md",
     "docs/RESOURCE_CATALOG_SUPPLEMENT.md"
   ],
-  "entry_count": 231,
+  "entry_count": 230,
   "taxonomy_counts": {
     "ai-system-security": 30,
     "application-security": 14,
@@ -15,7 +15,7 @@
     "mcp": 28,
     "models-data": 27,
     "research-learning": 29,
-    "safe-labs": 15,
+    "safe-labs": 14,
     "security-operations": 14
   },
   "entries": [
@@ -3591,7 +3591,7 @@
     },
     {
       "name": "Introduction to Artificial Intelligence Security",
-      "canonical_url": "https://www.inf.elte.hu/karidigitaliskonyvtar",
+      "canonical_url": "https://www.inf.elte.hu/dstore/document/327340/Lend%C3%A1k_Imre_Kiss_P%C3%A9ter_AISecBook.pdf",
       "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
       "catalog_section": "Foundations, Documentation, and Case Studies",
       "taxonomy_id": "research-learning",
@@ -3603,7 +3603,7 @@
       "status": "Listed in the ELTE Faculty Digital Library (2025); 14.32 MB PDF",
       "last_reviewed": "2026-12-31",
       "effects": "Knowledge",
-      "evidence": "[ELTE Faculty Digital Library record](https://www.inf.elte.hu/karidigitaliskonyvtar)",
+      "evidence": "[Official ELTE PDF](https://www.inf.elte.hu/dstore/document/327340/Lend%C3%A1k_Imre_Kiss_P%C3%A9ter_AISecBook.pdf)",
       "usage_limits": "Use for education and threat modeling. Keep practical testing inside owned systems, authorized assessments, or isolated labs."
     },
     {
@@ -3656,23 +3656,6 @@
       "effects": "Knowledge",
       "evidence": "[Publisher page](https://www.oreilly.com/library/view/security-with-ai/9781492043133/); [copyright page](https://www.oreilly.com/library/view/security-with-ai/9781492043133/copyright-page01.html)",
       "usage_limits": "Use for historical practitioner context and revalidate dated advice against current standards and methods."
-    },
-    {
-      "name": "Crucible",
-      "canonical_url": "https://app.dreadnode.io/dreadnode/environments",
-      "catalog_source": "docs/RESOURCE_CATALOG_SUPPLEMENT.md",
-      "catalog_section": "Practice Arenas and Learning Environments",
-      "taxonomy_id": "safe-labs",
-      "taxonomy_label": "Safe labs and learning environments",
-      "type": "AI security CTF platform",
-      "maintainer_source": "Dreadnode",
-      "maturity": "Training environment",
-      "license_conditions": "Platform terms and access conditions; verify current service terms before use.",
-      "status": "Crucible challenges are available as tasks in Dreadnode Environments; platform access may require an account.",
-      "last_reviewed": "2026-12-31",
-      "effects": "Controlled evaluation",
-      "evidence": "[Dreadnode AIRTBench update](https://www.dreadnode.io/research/the-scaffolding-is-the-red-team-airt-bench-one-year-later/)",
-      "usage_limits": "Use only hosted challenges within the platform's terms and stated scope; do not target external systems."
     },
     {
       "name": "Agent Breaker (formerly Gandalf)",
